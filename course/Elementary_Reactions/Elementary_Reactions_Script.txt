@@ -1,0 +1,51 @@
+Elementary Reactions
+Video 53 of 110  |  AP Chemistry  |  Lesson 5.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the rate law for the elementary step A + 2B → C?
+  A) rate = k[A][B]²   <-- correct
+  B) rate = k[A][B]
+  C) rate = k[C]
+  D) rate = k[A]²[B]
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Most reactions happen in several small steps. Each single step is called an elementary reaction.
+  2. BIG IDEA: An elementary step shows exactly which particles collide at one moment.
+  3. MOLECULARITY: One particle breaking apart is unimolecular. Two particles colliding is bimolecular.
+  4. THE RULE: For an elementary step only, the coefficients become the orders in the rate law.
+  5. EXAMPLE: If two NO2 molecules collide in one step, the rate is k times NO2 squared.
+  6. WATCH OUT: This only works for elementary steps. For an overall reaction, you need experiments.
+  7. AP TIP: Three particles hitting at once almost never happens. That is why termolecular steps are rare.
+  8. REMEMBER: One step, one collision. Its coefficients are its orders.
+
+PRACTICE QUESTIONS (lesson 5.4)
+P1. An elementary step has two molecules colliding. It is called...
+  A) bimolecular   <-- correct
+  B) unimolecular
+  C) termolecular
+  D) zero order
+  Why: Bi means two.
+P2. What is the rate law for the elementary step 2A → B?
+  A) rate = k[A]²   <-- correct
+  B) rate = k[A]
+  C) rate = k[B]
+  D) rate = 2k[A]
+  Why: For an elementary step, the coefficient 2 becomes the order.
+P3. Why are termolecular steps rare?
+  A) Three particles rarely collide at the same moment   <-- correct
+  B) They need a catalyst
+  C) They release too much heat
+  D) They only happen in solids
+  Why: A three-way collision at the right moment is very unlikely.
+P4. The overall reaction 2H₂ + O₂ → 2H₂O. Can you write its rate law from the coefficients?
+  A) No, not unless it is an elementary step   <-- correct
+  B) Yes, always
+  C) Yes, but only at high temperature
+  D) Only for the products
+  Why: Overall reactions need experimental data.
+P5. The elementary step O₃ → O₂ + O is...
+  A) unimolecular, rate = k[O₃]   <-- correct
+  B) bimolecular, rate = k[O₃]²
+  C) termolecular
+  D) zero order
+  Why: One particle breaks apart.

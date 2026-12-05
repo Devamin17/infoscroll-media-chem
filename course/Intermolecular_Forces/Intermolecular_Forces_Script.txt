@@ -1,0 +1,51 @@
+Intermolecular Forces
+Video 21 of 110  |  AP Chemistry  |  Lesson 3.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which molecule can form hydrogen bonds with itself?
+  A) NH₃   <-- correct
+  B) CH₄
+  C) H₂S
+  D) HCl
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Water boils at 100 degrees Celsius. Methane, a molecule about the same size, boils at minus 162. Why?
+  2. BIG IDEA: Intermolecular forces are attractions between molecules. They're much weaker than the bonds inside molecules.
+  3. LONDON: Every molecule has London dispersion forces. Electrons shift for an instant and make a tiny, temporary dipole.
+  4. SIZE MATTERS: More electrons mean stronger London forces. That is why iodine is a solid, but fluorine is a gas.
+  5. DIPOLE-DIPOLE: Polar molecules also have dipole to dipole forces. The positive end of one pulls on the negative end of the next.
+  6. HYDROGEN BONDS: The strongest is hydrogen bonding. It happens when hydrogen is bonded to nitrogen, oxygen, or fluorine.
+  7. WATCH OUT: Hydrogen bonds are between molecules, not inside them. The O H bond inside water is not a hydrogen bond.
+  8. REMEMBER: London forces: every molecule. Dipole forces: polar molecules. Hydrogen bonds: H on N, O, or F.
+
+PRACTICE QUESTIONS (lesson 3.1)
+P1. Which intermolecular force is found in all molecules?
+  A) London dispersion   <-- correct
+  B) Dipole-dipole
+  C) Hydrogen bonding
+  D) Ion-dipole
+  Why: Every molecule has electrons that can shift to make temporary dipoles.
+P2. Which halogen has the strongest London dispersion forces?
+  A) F₂
+  B) Cl₂
+  C) Br₂
+  D) I₂   <-- correct
+  Why: I₂ has the most electrons, so its electron cloud is the easiest to distort.
+P3. What is the strongest intermolecular force in methanol, CH₃OH?
+  A) Hydrogen bonding   <-- correct
+  B) London dispersion
+  C) Dipole-dipole only
+  D) Ionic bonding
+  Why: Methanol has an O–H group, so it hydrogen bonds.
+P4. Why does HF boil at a higher temperature than HCl?
+  A) HF forms hydrogen bonds   <-- correct
+  B) HF is bigger
+  C) HCl is ionic
+  D) HF has more electrons
+  Why: H bonded to F allows hydrogen bonding, which is much stronger than HCl’s dipole forces.
+P5. Ion-dipole forces occur between...
+  A) an ion and a polar molecule   <-- correct
+  B) two nonpolar molecules
+  C) two ions
+  D) two metal atoms
+  Why: For example, Na⁺ attracting the oxygen end of water.

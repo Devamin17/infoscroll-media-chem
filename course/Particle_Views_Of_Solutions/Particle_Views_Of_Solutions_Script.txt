@@ -1,0 +1,51 @@
+Particle Views of Solutions
+Video 30 of 110  |  AP Chemistry  |  Lesson 3.8  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In salt water, which part of a water molecule faces a sodium ion?
+  A) The oxygen end   <-- correct
+  B) The hydrogen end
+  C) Neither end
+  D) Both ends equally
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: If you could zoom in on salt water, what would you actually see?
+  2. BIG IDEA: Salt does not stay as a crystal. It splits into separate sodium ions and chloride ions.
+  3. HYDRATION: Water molecules crowd around each ion. This is called hydration.
+  4. POSITIVE IONS: Water's oxygen end is slightly negative, so it faces the positive sodium ions.
+  5. NEGATIVE IONS: Water's hydrogen ends are slightly positive, so they face the negative chloride ions.
+  6. SUGAR IS DIFFERENT: Sugar is different. It dissolves as whole molecules, not ions.
+  7. AP TIP: In your drawings, keep the ions apart, use the right ratio, and point the correct end of water at each ion. CaCl2 gives two chlorides for every calcium.
+  8. REMEMBER: Ionic compounds split into ions. Water points oxygen toward plus, and hydrogen toward minus.
+
+PRACTICE QUESTIONS (lesson 3.8)
+P1. When CaCl₂ dissolves, the ratio of ions is...
+  A) 1 Ca²⁺ : 2 Cl⁻   <-- correct
+  B) 1 Ca²⁺ : 1 Cl⁻
+  C) 2 Ca²⁺ : 1 Cl⁻
+  D) it stays as CaCl₂ units
+  Why: Each CaCl₂ releases one Ca²⁺ and two Cl⁻.
+P2. Which substance dissolves in water as whole molecules?
+  A) Glucose   <-- correct
+  B) NaCl
+  C) KBr
+  D) MgCl₂
+  Why: Glucose is molecular and does not split into ions.
+P3. The hydrogen ends of water molecules point toward...
+  A) negative ions   <-- correct
+  B) positive ions
+  C) other hydrogens
+  D) nothing in particular
+  Why: The slightly positive H ends are attracted to anions.
+P4. The attraction between Na⁺ and water is called...
+  A) ion-dipole   <-- correct
+  B) London dispersion
+  C) covalent bonding
+  D) metallic bonding
+  Why: An ion attracts the partial charges on a polar molecule.
+P5. How many ions are released when one unit of Na₂SO₄ dissolves?
+  A) 3   <-- correct
+  B) 2
+  C) 7
+  D) 1
+  Why: Two Na⁺ and one SO₄²⁻.

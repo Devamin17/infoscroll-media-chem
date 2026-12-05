@@ -1,0 +1,51 @@
+Mass Spectra of Elements
+Video 3 of 110  |  AP Chemistry  |  Lesson 1.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+An element has two isotopes: mass 10 at 20 percent and mass 11 at 80 percent. Its average atomic mass is closest to...
+  A) 10.2
+  B) 10.5
+  C) 10.8   <-- correct
+  D) 11.0
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Here is a surprise. Not every atom of an element weighs the same.
+  2. BIG IDEA: These versions are called isotopes. They have the same number of protons, but a different number of neutrons.
+  3. HOW IT WORKS: A mass spectrometer sorts atoms by mass. Each isotope shows up as its own peak.
+  4. EXAMPLE: Chlorine has two peaks: about 76 percent at mass 35, and 24 percent at mass 37.
+  5. THE MATH: The average atomic mass is a weighted average. Multiply each mass by its share, then add them up.
+  6. THAT EXPLAINS IT: That's why the periodic table lists chlorine as 35.45, not a whole number.
+  7. AP TIP: The tallest peak is the most common isotope, so the average always lands closer to it.
+  8. REMEMBER: Each peak is an isotope, and its height tells you how common it is.
+
+PRACTICE QUESTIONS (lesson 1.2)
+P1. Isotopes of the same element have different numbers of...
+  A) protons
+  B) neutrons   <-- correct
+  C) electrons (in the neutral atom)
+  D) atomic number
+  Why: Isotopes share the same protons (that is what makes the element) but differ in neutrons, so their masses differ.
+P2. Magnesium shows peaks at 24 (79%), 25 (10%) and 26 (11%). Its average atomic mass is about...
+  A) 24.0
+  B) 24.3   <-- correct
+  C) 25.0
+  D) 25.7
+  Why: 0.79 × 24 + 0.10 × 25 + 0.11 × 26 = 18.96 + 2.50 + 2.86 ≈ 24.3.
+P3. A mass spectrum shows peaks at 63 (69%) and 65 (31%). Which element is it?
+  A) Copper (63.55)   <-- correct
+  B) Zinc (65.38)
+  C) Nickel (58.69)
+  D) Gallium (69.72)
+  Why: 0.69 × 63 + 0.31 × 65 ≈ 63.6, which matches copper.
+P4. Why is chlorine’s atomic mass (35.45) not a whole number?
+  A) Scientists rounded it badly
+  B) It is a weighted average of its isotopes   <-- correct
+  C) Electrons add a lot of mass
+  D) Chlorine has half a proton
+  Why: The listed mass averages the isotopes by how common each is.
+P5. An element has two peaks, at 107 and 109, of almost equal height. Its average mass is closest to...
+  A) 107
+  B) 108   <-- correct
+  C) 109
+  D) 216
+  Why: Equal amounts average out to the middle: about 108 (this is silver, 107.87).

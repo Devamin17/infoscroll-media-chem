@@ -1,0 +1,19 @@
+Comparing Boiling Points
+Video 22 of 110  |  AP Chemistry  |  Lesson 3.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which has the highest boiling point?
+  A) H₂O   <-- correct
+  B) H₂S
+  C) CH₄
+  D) Ne
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Hydrogen sulfide is heavier than water. But water boils at 100 degrees, and hydrogen sulfide at minus 60.
+  2. BIG IDEA: Boiling means pulling molecules away from each other. Stronger forces mean a higher boiling point.
+  3. 3 STEPS: Step one: look for hydrogen bonding. Step two: check if it is polar. Step three: compare size for London forces.
+  4. EXAMPLE: Water has hydrogen bonds. Hydrogen sulfide doesn't, because sulfur is not N, O, or F.
+  5. SIZE WINS: For nonpolar molecules, size wins. Pentane boils higher than propane, because it has more electrons.
+  6. WATCH OUT: A big nonpolar molecule can beat a small polar one. Iodine boils far higher than hydrogen chloride.
+  7. AP TIP: Explain with forces between molecules, not bonds. Boiling doesn't break the bonds inside the molecules.
+  8. REMEMBER: Stronger intermolecular forces mean a higher boiling point and a lower vapor pressure.

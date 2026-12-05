@@ -1,0 +1,51 @@
+Composition of Mixtures
+Video 5 of 110  |  AP Chemistry  |  Lesson 1.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A 50 gram sample contains 40 grams of sugar. What is the mass percent of sugar?
+  A) 40%
+  B) 50%
+  C) 80%   <-- correct
+  D) 125%
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Is that gold ring really pure gold? Chemists can tell by measuring mass percent.
+  2. BIG IDEA: A pure substance always has the same makeup. A mixture can have any amount of each part.
+  3. HOW IT WORKS: Mass percent is the mass of one part, divided by the total mass, times 100.
+  4. EXAMPLE: A 10 gram sample holds 9 grams of salt. That sample is 90 percent salt.
+  5. CHECK PURITY: Pure sodium chloride is always about 39 percent sodium by mass. If your sample shows less, something else is mixed in.
+  6. WATCH OUT: Mass percent is about grams, not about counting atoms. Water is two thirds hydrogen atoms, but only 11 percent hydrogen by mass.
+  7. AP TIP: If a percent comes out lower than expected, the sample likely has an impurity that lacks that element.
+  8. REMEMBER: Pure means fixed percents. Mixtures can vary, and mass percent tells you how much is there.
+
+PRACTICE QUESTIONS (lesson 1.4)
+P1. A 20.0 g mixture contains 5.0 g of NaCl. What is the mass percent of NaCl?
+  A) 5.0%
+  B) 20%
+  C) 25%   <-- correct
+  D) 40%
+  Why: 5.0 ÷ 20.0 × 100 = 25%.
+P2. Which of these is a mixture?
+  A) Salt water   <-- correct
+  B) Pure water
+  C) Table salt
+  D) Carbon dioxide
+  Why: Salt water can have any amount of salt, so its makeup varies.
+P3. Pure NaCl is 39.3% Na. A sample tests at 30% Na. The most likely reason is...
+  A) It has an impurity with no sodium   <-- correct
+  B) It has extra sodium
+  C) The sample is too big
+  D) Sodium evaporated
+  Why: Something without sodium adds mass, lowering the sodium percent.
+P4. What is the mass percent of oxygen in water? (H = 1.008, O = 16.00)
+  A) 33%
+  B) 50%
+  C) 67%
+  D) 88.8%   <-- correct
+  Why: 16.00 ÷ 18.02 × 100 ≈ 88.8%.
+P5. Why can the makeup of a mixture vary?
+  A) Its parts are not bonded in a fixed ratio   <-- correct
+  B) It is made of one kind of molecule
+  C) It always has equal parts
+  D) Mixtures only contain elements
+  Why: Mixture parts are just mixed together, so any amount of each can be present.

@@ -1,0 +1,51 @@
+Properties of Photons
+Video 34 of 110  |  AP Chemistry  |  Lesson 3.12  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which photon has the most energy?
+  A) Ultraviolet   <-- correct
+  B) Red light
+  C) Infrared
+  D) Radio
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Light comes in tiny packets of energy called photons.
+  2. BIG IDEA: A photon's energy depends on its frequency. E equals h times nu.
+  3. WAVELENGTH: Frequency and wavelength are linked. c equals lambda times nu. A short wavelength means a high frequency.
+  4. THE TREND: So short wavelengths, like blue and UV, carry more energy than long ones, like red.
+  5. EXAMPLE: Find the energy of green light at 500 nanometers. First, frequency is c over lambda: 6 times 10 to the 14th hertz.
+  6. THEN: Then multiply by Planck's constant. That gives about 4 times 10 to the negative 19th joules.
+  7. WATCH OUT: Change nanometers to meters before you plug in. One nanometer is 10 to the negative 9th meters.
+  8. REMEMBER: Higher frequency, shorter wavelength, more energy.
+
+PRACTICE QUESTIONS (lesson 3.12)
+P1. What is the energy of a photon with frequency 1.0 × 10¹⁵ Hz? (h = 6.626 × 10⁻³⁴ J·s)
+  A) 6.6 × 10⁻¹⁹ J   <-- correct
+  B) 6.6 × 10⁻⁴⁹ J
+  C) 1.5 × 10⁴⁸ J
+  D) 3.0 × 10⁻¹⁹ J
+  Why: E = hν = 6.626 × 10⁻³⁴ × 1.0 × 10¹⁵ ≈ 6.6 × 10⁻¹⁹ J.
+P2. As wavelength increases, photon energy...
+  A) decreases   <-- correct
+  B) increases
+  C) stays the same
+  D) doubles
+  Why: E = hc/λ, so longer λ means less energy.
+P3. What is the frequency of 300 nm light? (c = 3.00 × 10⁸ m/s)
+  A) 1.0 × 10¹⁵ Hz   <-- correct
+  B) 1.0 × 10⁶ Hz
+  C) 9.0 × 10¹⁶ Hz
+  D) 1.0 × 10⁻¹⁵ Hz
+  Why: ν = c/λ = 3.00 × 10⁸ ÷ 3.00 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+P4. Which wavelength carries the most energy per photon?
+  A) 200 nm   <-- correct
+  B) 400 nm
+  C) 600 nm
+  D) 800 nm
+  Why: The shortest wavelength has the highest energy.
+P5. 1 nanometer equals...
+  A) 10⁻⁹ m   <-- correct
+  B) 10⁻⁶ m
+  C) 10⁻³ m
+  D) 10⁹ m
+  Why: Nano means one billionth.

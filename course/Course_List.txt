@@ -1,0 +1,242 @@
+AP CHEMISTRY - FULL VIDEO COURSE
+Follows the 9 units of the AP Chemistry course framework (effective fall 2024). All scripts are original.
+Each lesson has 1 or 2 videos (about 60-75 s each) plus 5 practice questions.
+Format per line:  <lesson> <video#>  <Folder_Name>  - what it teaches
+Status key: [DONE] made, [ ] not made yet
+
+====================================================================
+UNIT 1. ATOMIC STRUCTURE AND PROPERTIES
+====================================================================
+1.1 Moles and Molar Mass
+  001  What_Is_A_Mole                 - A mole is a counting number: 6.022 x 10^23 particles
+  002  Molar_Mass                     - Grams per mole from the periodic table; grams <-> moles
+1.2 Mass Spectra of Elements
+  003  Mass_Spectra                   - Peaks = isotopes; average atomic mass from abundances
+1.3 Elemental Composition of Pure Substances
+  004  Empirical_Formulas             - Law of definite proportions; simplest whole-number ratio
+1.4 Composition of Mixtures
+  005  Percent_Composition_Of_Mixtures - Mixtures vary; using mass percent to find purity
+1.5 Atomic Structure and Electron Configuration
+  006  Inside_The_Atom                - Protons, neutrons, electrons; Coulomb's law attraction
+  007  Electron_Configuration         - Filling 1s 2s 2p ...; reading it off the periodic table
+1.6 Photoelectron Spectroscopy
+  008  Photoelectron_Spectroscopy     - Reading PES peaks: height = electrons, position = energy
+1.7 Periodic Trends
+  009  Atomic_Radius_Trend            - Shells and effective nuclear charge set atom size
+  010  Ionization_Energy_Trend        - Ionization energy and electronegativity trends
+1.8 Valence Electrons and Ionic Compounds
+  011  Valence_Electrons_And_Ions     - Why Na makes Na+ and Cl makes Cl-; predicting formulas
+
+====================================================================
+UNIT 2. COMPOUND STRUCTURE AND PROPERTIES
+====================================================================
+2.1 Types of Chemical Bonds
+  012  Types_Of_Bonds                 - Ionic, polar covalent, nonpolar covalent, metallic
+2.2 Intramolecular Force and Potential Energy
+  013  Bond_Energy_Curve              - The potential energy well: bond length and bond energy
+2.3 Structure of Ionic Solids
+  014  Ionic_Solids                   - Lattices, charge and size, why salts are hard and brittle
+2.4 Structure of Metals and Alloys
+  015  Metals_And_Alloys              - Sea of electrons; interstitial vs substitutional alloys
+2.5 Lewis Diagrams
+  016  Drawing_Lewis_Structures       - Count valence electrons, bond, fill octets
+  017  Lewis_Structure_Exceptions     - Incomplete octets, expanded octets, odd electrons
+2.6 Resonance and Formal Charge
+  018  Resonance_And_Formal_Charge    - Resonance structures and picking the best one
+2.7 VSEPR and Hybridization
+  019  VSEPR_Shapes                   - Electron domains push apart: linear to octahedral
+  020  Hybridization_And_Pi_Bonds     - sp, sp2, sp3; sigma and pi bonds; polarity
+
+====================================================================
+UNIT 3. PROPERTIES OF SUBSTANCES AND MIXTURES
+====================================================================
+3.1 Intermolecular and Interparticle Forces
+  021  Intermolecular_Forces          - London dispersion, dipole-dipole, hydrogen bonding
+  022  Comparing_Boiling_Points       - Using forces to rank boiling points
+3.2 Properties of Solids
+  023  Types_Of_Solids                - Ionic, molecular, covalent network, metallic solids
+3.3 Solids, Liquids, and Gases
+  024  States_Of_Matter               - Particle spacing and motion in each phase
+3.4 Ideal Gas Law
+  025  Ideal_Gas_Law                  - PV = nRT and what each letter means
+  026  Partial_Pressures              - Dalton's law and mole fractions
+3.5 Kinetic Molecular Theory
+  027  Kinetic_Molecular_Theory       - Speed, temperature, and the Maxwell-Boltzmann curve
+3.6 Deviation from Ideal Gas Law
+  028  Real_Gases                     - When gases stop acting ideal: high pressure, low temp
+3.7 Solutions and Mixtures
+  029  Molarity                       - Moles per liter and making solutions
+3.8 Representations of Solutions
+  030  Particle_Views_Of_Solutions    - Drawing dissolved ions and water orientation
+3.9 Separation of Solutions and Mixtures
+  031  Chromatography_And_Distillation - Separating by polarity and boiling point
+3.10 Solubility
+  032  Like_Dissolves_Like            - Why oil and water don't mix
+3.11 Spectroscopy and the Electromagnetic Spectrum
+  033  Spectroscopy                   - Microwaves rotate, IR vibrates, UV-visible moves electrons
+3.12 Properties of Photons
+  034  Photon_Energy                  - E = h times frequency; wavelength vs energy
+3.13 Beer-Lambert Law
+  035  Beer_Lambert_Law               - Absorbance = a b c; measuring concentration with light
+
+====================================================================
+UNIT 4. CHEMICAL REACTIONS
+====================================================================
+4.1 Introduction for Reactions
+  036  Signs_Of_A_Reaction            - Balancing equations and what counts as evidence
+4.2 Net Ionic Equations
+  037  Net_Ionic_Equations            - Splitting strong electrolytes, cancelling spectators
+  038  Solubility_Rules_In_Practice   - Which ions always stay dissolved (Na+, K+, NH4+, NO3-)
+4.3 Representations of Reactions
+  039  Particle_Diagrams_Of_Reactions - Balanced equations as particle pictures
+4.4 Physical and Chemical Changes
+  040  Physical_Vs_Chemical_Changes   - Breaking bonds vs breaking forces
+4.5 Stoichiometry
+  041  Stoichiometry_Mole_Ratios      - Grams to moles to moles to grams
+  042  Limiting_Reactant              - The ingredient that runs out first
+4.6 Introduction to Titration
+  043  Titration_Basics               - Equivalence point and finding unknown concentration
+4.7 Types of Chemical Reactions
+  044  Types_Of_Reactions             - Acid-base, redox, precipitation
+4.8 Introduction to Acid-Base Reactions
+  045  Bronsted_Lowry_Acids           - Proton donors, acceptors, conjugate pairs
+4.9 Oxidation-Reduction (Redox) Reactions
+  046  Oxidation_Numbers              - Assigning oxidation numbers
+  047  Balancing_Redox                - Who loses electrons, who gains them; half-reactions
+
+====================================================================
+UNIT 5. KINETICS
+====================================================================
+5.1 Reaction Rates
+  048  Reaction_Rates                 - What changes rate: concentration, temperature, surface area
+5.2 Introduction to Rate Law
+  049  Rate_Laws                      - rate = k[A]^m[B]^n
+  050  Finding_Reaction_Order         - Using experiment tables to find orders
+5.3 Concentration Changes Over Time
+  051  Integrated_Rate_Laws           - Which graph is straight: zero, first, second order
+  052  Half_Life                      - First-order half-life is constant
+5.4 Elementary Reactions
+  053  Elementary_Reactions           - Molecularity and rate laws from single steps
+5.5 Collision Model
+  054  Collision_Model                 - Right energy and right orientation
+5.6 Reaction Energy Profile
+  055  Activation_Energy              - Energy profiles and activation energy
+5.7 Introduction to Reaction Mechanisms
+  056  Reaction_Mechanisms            - Steps, intermediates, and catalysts in mechanisms
+5.8 Reaction Mechanism and Rate Law
+  057  Rate_Determining_Step          - The slow step sets the rate law
+5.9 Pre-Equilibrium Approximation
+  058  Pre_Equilibrium                - Fast equilibrium before a slow step
+5.10 Multistep Reaction Energy Profile
+  059  Multistep_Energy_Profiles      - Reading humps and valleys
+5.11 Catalysis
+  060  Catalysts                      - A new, lower-energy path
+
+====================================================================
+UNIT 6. THERMOCHEMISTRY
+====================================================================
+6.1 Endothermic and Exothermic Processes
+  061  Endo_Vs_Exo                    - Which way heat flows
+6.2 Energy Diagrams
+  062  Energy_Diagrams                - Reactants vs products energy and the sign of delta H
+6.3 Heat Transfer and Thermal Equilibrium
+  063  Thermal_Equilibrium            - Heat flows hot to cold until temperatures match
+6.4 Heat Capacity and Calorimetry
+  064  Specific_Heat                  - q = m c delta T
+  065  Calorimetry                    - Coffee cup calorimeter problems
+6.5 Energy of Phase Changes
+  066  Phase_Change_Energy            - Heating curves and flat lines
+6.6 Introduction to Enthalpy of Reaction
+  067  Enthalpy_Of_Reaction           - delta H per mole of reaction
+6.7 Bond Enthalpies
+  068  Bond_Enthalpies                - Bonds broken minus bonds formed
+6.8 Enthalpy of Formation
+  069  Enthalpy_Of_Formation          - Products minus reactants
+6.9 Hess's Law
+  070  Hess_Law                       - Adding reactions like puzzle pieces
+
+====================================================================
+UNIT 7. EQUILIBRIUM
+====================================================================
+7.1 Introduction to Equilibrium
+  071  What_Is_Equilibrium            - Forward rate equals reverse rate
+7.2 Direction of Reversible Reactions
+  072  Reversible_Reactions           - Reactions can run both ways
+7.3 Reaction Quotient and Equilibrium Constant
+  073  Q_And_K                        - Writing Q and K expressions
+7.4 Calculating the Equilibrium Constant
+  074  Calculating_K                  - Plugging equilibrium amounts into K
+7.5 Magnitude of the Equilibrium Constant
+  075  Big_K_Small_K                  - What a huge or tiny K tells you
+7.6 Properties of the Equilibrium Constant
+  076  Manipulating_K                 - Reverse, multiply, and add reactions
+7.7 Calculating Equilibrium Concentrations
+  077  ICE_Tables                     - Initial, Change, Equilibrium
+  078  Small_X_Approximation          - When you can ignore x
+7.8 Representations of Equilibrium
+  079  Particle_Views_Of_Equilibrium  - Reading equilibrium from particle drawings
+7.9 Introduction to Le Chatelier's Principle
+  080  Le_Chatelier_Concentration     - Adding or removing a chemical
+  081  Le_Chatelier_Pressure_And_Heat - Volume, pressure, and temperature shifts
+7.10 Reaction Quotient and Le Chatelier's Principle
+  082  Q_Predicts_The_Shift           - Compare Q to K to predict direction
+7.11 Introduction to Solubility Equilibria
+  083  Ksp                            - Solubility product and molar solubility
+7.12 Common-Ion Effect
+  084  Common_Ion_Effect              - Why a shared ion lowers solubility
+
+====================================================================
+UNIT 8. ACIDS AND BASES
+====================================================================
+8.1 Introduction to Acids and Bases
+  085  Acids_Bases_And_Water          - Kw and the autoionization of water
+8.2 pH and pOH of Strong Acids and Bases
+  086  pH_Of_Strong_Acids             - pH = -log[H+]; pH + pOH = 14
+8.3 Weak Acid and Base Equilibria
+  087  Weak_Acids_And_Ka              - Partial ionization and Ka
+  088  Weak_Acid_pH                   - ICE table for a weak acid's pH
+8.4 Acid-Base Reactions and Buffers
+  089  Acid_Base_Reactions            - What's left after mixing acid and base
+8.5 Acid-Base Titrations
+  090  Titration_Curves               - Reading a titration curve
+  091  Half_Equivalence_Point         - pH = pKa at half equivalence
+8.6 Molecular Structure of Acids and Bases
+  092  What_Makes_A_Strong_Acid       - Bond strength, electronegativity, resonance
+8.7 pH and pKa
+  093  pH_Vs_pKa                      - Which form wins: protonated or not
+8.8 Properties of Buffers
+  094  Buffers                        - Why buffers resist pH change
+8.9 Henderson-Hasselbalch Equation
+  095  Henderson_Hasselbalch          - pH = pKa + log(base/acid)
+8.10 Buffer Capacity
+  096  Buffer_Capacity                - How much acid or base a buffer can take
+8.11 pH and Solubility
+  097  pH_And_Solubility              - Acid dissolves salts of weak acids
+
+====================================================================
+UNIT 9. THERMODYNAMICS AND ELECTROCHEMISTRY
+====================================================================
+9.1 Introduction to Entropy
+  098  Entropy                        - Spreading out energy and matter
+9.2 Absolute Entropy and Entropy Change
+  099  Entropy_Change                 - Predicting the sign of delta S
+9.3 Gibbs Free Energy and Thermodynamic Favorability
+  100  Gibbs_Free_Energy              - delta G = delta H - T delta S
+  101  Favorability_Four_Cases        - The four sign combinations
+9.4 Thermodynamic and Kinetic Control
+  102  Favorable_But_Slow             - Diamonds and activation energy
+9.5 Free Energy and Equilibrium
+  103  Free_Energy_And_K              - delta G = -RT ln K
+9.6 Free Energy of Dissolution
+  104  Free_Energy_Of_Dissolving      - Why some salts dissolve and others don't
+9.7 Coupled Reactions
+  105  Coupled_Reactions              - Using a favorable reaction to drive another
+9.8 Galvanic (Voltaic) and Electrolytic Cells
+  106  Galvanic_Cells                 - Anode, cathode, salt bridge, electron flow
+  107  Electrolytic_Cells             - Forcing a reaction with a battery
+9.9 Cell Potential and Free Energy
+  108  Cell_Potential                 - E cell and delta G = -nFE
+9.10 Cell Potential Under Nonstandard Conditions
+  109  Nernst_Qualitative             - How concentration changes voltage
+9.11 Electrolysis and Faraday's Law
+  110  Faradays_Law                   - Charge, moles of electrons, and plating metal

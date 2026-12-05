@@ -1,0 +1,51 @@
+Particle Diagrams of Reactions
+Video 39 of 110  |  AP Chemistry  |  Lesson 4.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In 2 H₂ + O₂ → 2 H₂O, how many hydrogen atoms are on each side?
+  A) 4   <-- correct
+  B) 2
+  C) 6
+  D) 8
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A balanced equation is really a picture. Here's what it looks like up close.
+  2. BIG IDEA: Each formula stands for a particle, and each coefficient tells you how many.
+  3. BEFORE AND AFTER: Two hydrogen molecules and one oxygen molecule make two water molecules.
+  4. COUNT ATOMS: Count the atoms before and after. They must match: 4 hydrogens and 2 oxygens on each side.
+  5. LEFTOVERS: If one reactant is left over in the after picture, it was in excess. Draw those leftover molecules too.
+  6. STATES: Show the state too. Gases spread out, solids clump together, and dissolved ions float apart.
+  7. WATCH OUT: The most common mistake is changing the molecules. Two waters are not the same as H2O2.
+  8. REMEMBER: Coefficients count particles, and atoms in must equal atoms out.
+
+PRACTICE QUESTIONS (lesson 4.3)
+P1. N₂ + 3H₂ → 2NH₃. If 2 N₂ and 6 H₂ react completely, how many NH₃ form?
+  A) 4   <-- correct
+  B) 2
+  C) 6
+  D) 8
+  Why: Double the equation: 2N₂ + 6H₂ → 4NH₃.
+P2. A box has 4 H₂ and 3 O₂ before 2H₂ + O₂ → 2H₂O. What is in the box after?
+  A) 4 H₂O and 1 O₂   <-- correct
+  B) 4 H₂O only
+  C) 3 H₂O and 1 H₂
+  D) 2 H₂O and 2 O₂
+  Why: 4 H₂ need 2 O₂, making 4 H₂O; 1 O₂ is left over.
+P3. The 3 in 3CO₂ means...
+  A) 3 molecules (or moles) of CO₂   <-- correct
+  B) 3 oxygen atoms
+  C) 3 carbon atoms per molecule
+  D) CO₂ is heated 3 times
+  Why: A coefficient counts whole particles.
+P4. A correct before-and-after particle diagram must show...
+  A) the same number of each kind of atom   <-- correct
+  B) the same number of molecules
+  C) more atoms after
+  D) fewer atoms after
+  Why: Atoms are conserved; molecules can change in number.
+P5. In N₂ + 3H₂ → 2NH₃, the ratio of H₂ used to NH₃ made is...
+  A) 3 : 2   <-- correct
+  B) 1 : 2
+  C) 2 : 3
+  D) 1 : 1
+  Why: Read the coefficients: 3 H₂ to 2 NH₃.

@@ -1,0 +1,51 @@
+Photoelectron Spectroscopy
+Video 8 of 110  |  AP Chemistry  |  Lesson 1.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In a PES spectrum, the height of a peak shows...
+  A) How fast the electrons move
+  B) How many electrons are in that subshell   <-- correct
+  C) The mass of the atom
+  D) The number of neutrons
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: How do we know electrons sit in shells? We knock them out with light, and measure them.
+  2. BIG IDEA: That's photoelectron spectroscopy, or PES. It shows how much energy it takes to pull out each electron.
+  3. READ THE GRAPH: Each peak is a group of electrons. Peaks on the left need more energy, so those electrons are held tighter.
+  4. PEAK HEIGHT: The height of a peak tells you how many electrons are there. A peak three times taller has three times as many.
+  5. SODIUM: Sodium has four peaks: 1s, 2s, 2p, and 3s. Its lone 3s electron is the easiest one to remove.
+  6. WATCH OUT: On most PES graphs, energy gets bigger to the left. Always read the axis first.
+  7. AP TIP: Compare two elements. More protons pull harder, so the same peak moves to higher energy.
+  8. REMEMBER: In PES, position means energy, and height means how many electrons.
+
+PRACTICE QUESTIONS (lesson 1.6)
+P1. A PES spectrum has peaks with relative heights 2 : 2 : 6 : 2 (1s, 2s, 2p, 3s). Which element is it?
+  A) Sodium
+  B) Magnesium   <-- correct
+  C) Neon
+  D) Aluminum
+  Why: 2 + 2 + 6 + 2 = 12 electrons, which is magnesium.
+P2. Which peak in a PES spectrum needs the most energy?
+  A) The 1s peak   <-- correct
+  B) The 2p peak
+  C) The outermost peak
+  D) They all need the same
+  Why: 1s electrons are closest to the nucleus and held the tightest.
+P3. Compared with sodium, magnesium’s 1s peak is at...
+  A) higher energy   <-- correct
+  B) lower energy
+  C) the same energy
+  D) it has no 1s peak
+  Why: Magnesium has one more proton, so it pulls its 1s electrons harder.
+P4. A PES spectrum shows three peaks with heights 2, 2 and 3. Which element is it?
+  A) Boron
+  B) Carbon
+  C) Nitrogen   <-- correct
+  D) Oxygen
+  Why: 1s² 2s² 2p³ = 7 electrons: nitrogen.
+P5. Why do the 2s and 2p peaks of an atom appear at different energies?
+  A) They are different subshells with different energies   <-- correct
+  B) They have different numbers of protons
+  C) One is in the nucleus
+  D) PES is not accurate
+  Why: Electrons in 2s are held a bit more tightly than 2p electrons, so their peak sits at higher energy.

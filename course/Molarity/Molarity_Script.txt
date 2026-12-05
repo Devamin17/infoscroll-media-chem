@@ -1,0 +1,51 @@
+Molarity
+Video 29 of 110  |  AP Chemistry  |  Lesson 3.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the molarity of 2 moles of sugar in 4 liters of solution?
+  A) 0.5 M   <-- correct
+  B) 2 M
+  C) 8 M
+  D) 4 M
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A sports drink and seawater both have salt in them. What matters is how much is packed into each liter.
+  2. BIG IDEA: Molarity is moles of solute per liter of solution. M equals moles divided by liters.
+  3. EXAMPLE: Dissolve 0.5 moles of salt to make 1 liter of solution, and it is 0.5 molar.
+  4. FROM GRAMS: Have grams? Convert first. 58.44 grams of sodium chloride is 1 mole. In 2 liters, that is 0.5 molar.
+  5. DILUTION: To dilute, add water. The moles stay the same, so M1 V1 equals M2 V2.
+  6. TRY IT: 10 milliliters of 6 molar acid, diluted to 60 milliliters, makes 1 molar acid.
+  7. WATCH OUT: Use liters of solution, not liters of water. Fill the flask up to the line after the solute dissolves.
+  8. REMEMBER: Molarity is moles per liter, and diluting keeps the moles the same.
+
+PRACTICE QUESTIONS (lesson 3.7)
+P1. How many moles of NaCl are in 0.250 L of 2.00 M NaCl?
+  A) 0.500 mol   <-- correct
+  B) 8.00 mol
+  C) 2.25 mol
+  D) 0.125 mol
+  Why: mol = M × L = 2.00 × 0.250 = 0.500 mol.
+P2. 11.7 g of NaCl (58.44 g/mol) is dissolved to make 0.500 L. What is the molarity?
+  A) 0.400 M   <-- correct
+  B) 0.200 M
+  C) 23.4 M
+  D) 0.100 M
+  Why: 11.7 ÷ 58.44 = 0.200 mol; 0.200 ÷ 0.500 = 0.400 M.
+P3. 50.0 mL of 3.0 M HCl is diluted to 150 mL. The new molarity is...
+  A) 1.0 M   <-- correct
+  B) 9.0 M
+  C) 0.33 M
+  D) 3.0 M
+  Why: M₂ = (3.0)(50.0) ÷ 150 = 1.0 M.
+P4. What volume of 12 M HCl is needed to make 1.0 L of 1.2 M HCl?
+  A) 0.10 L   <-- correct
+  B) 1.0 L
+  C) 10 L
+  D) 0.012 L
+  Why: V₁ = (1.2)(1.0) ÷ 12 = 0.10 L.
+P5. When you dilute a solution, what stays the same?
+  A) The moles of solute   <-- correct
+  B) The molarity
+  C) The volume
+  D) The concentration
+  Why: Adding water changes volume and molarity, but not how much solute there is.

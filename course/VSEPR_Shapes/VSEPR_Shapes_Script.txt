@@ -1,0 +1,51 @@
+VSEPR Shapes
+Video 19 of 110  |  AP Chemistry  |  Lesson 2.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the shape of a water molecule?
+  A) Linear
+  B) Bent   <-- correct
+  C) Tetrahedral
+  D) Trigonal planar
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Why is water bent, but carbon dioxide is straight?
+  2. BIG IDEA: VSEPR theory says the electron groups around a center atom push each other as far apart as they can.
+  3. 2 GROUPS: Two groups make a straight line at 180 degrees. That's linear, like CO2.
+  4. 3 AND 4 GROUPS: Three groups make a flat triangle at 120 degrees. Four groups make a tetrahedron at about 109.5 degrees, like methane.
+  5. LONE PAIRS: Lone pairs count as groups too, but they don't show in the shape. Water has 4 groups, 2 of them lone pairs, so it's bent.
+  6. AMMONIA: Ammonia has 3 bonds and 1 lone pair. That makes a trigonal pyramid.
+  7. AP TIP: Five groups make a trigonal bipyramid, and six groups make an octahedron, like SF6.
+  8. REMEMBER: Count the groups to get the angles. Then look only at the atoms to name the shape.
+
+PRACTICE QUESTIONS (lesson 2.7)
+P1. What is the shape of CH₄?
+  A) Tetrahedral   <-- correct
+  B) Square planar
+  C) Trigonal planar
+  D) Bent
+  Why: Four bonding groups and no lone pairs.
+P2. What is the bond angle in BF₃?
+  A) 90°
+  B) 109.5°
+  C) 120°   <-- correct
+  D) 180°
+  Why: Three groups spread out in a flat triangle at 120°.
+P3. What is the shape of NH₃?
+  A) Trigonal planar
+  B) Trigonal pyramidal   <-- correct
+  C) Tetrahedral
+  D) T-shaped
+  Why: Four groups (3 bonds + 1 lone pair) give a pyramid shape.
+P4. What is the hybridization of carbon in CO₂?
+  A) sp   <-- correct
+  B) sp²
+  C) sp³
+  D) sp³d
+  Why: Carbon has two electron groups (two double bonds), so it is sp.
+P5. How many sigma and pi bonds are in N₂?
+  A) 1 sigma, 2 pi   <-- correct
+  B) 3 sigma
+  C) 2 sigma, 1 pi
+  D) 1 sigma, 1 pi
+  Why: A triple bond is one sigma bond plus two pi bonds.

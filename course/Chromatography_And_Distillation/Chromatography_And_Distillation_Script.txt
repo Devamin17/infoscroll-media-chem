@@ -1,0 +1,51 @@
+Separating Mixtures
+Video 31 of 110  |  AP Chemistry  |  Lesson 3.9  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In chromatography, the spot that moves the least is most attracted to...
+  A) The paper   <-- correct
+  B) The solvent
+  C) The air
+  D) The ink bottle
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: How do you pull apart the colors hiding in black ink? Just let it climb up a strip of paper.
+  2. BIG IDEA: Mixtures can be separated because their parts have different properties, like polarity or boiling point.
+  3. CHROMATOGRAPHY: In paper chromatography, a liquid creeps up the paper. Each part of the ink travels a different distance.
+  4. WHY: Parts that stick to the paper more move slowly. Parts that like the liquid more move fast.
+  5. Rf VALUE: The R f value is the distance the spot moved, divided by the distance the solvent moved.
+  6. DISTILLATION: Distillation separates liquids by boiling point. The one with weaker forces boils off first.
+  7. AP TIP: Link it to forces. Stronger attraction to the paper means a smaller R f value.
+  8. REMEMBER: Chromatography sorts by attraction. Distillation sorts by boiling point.
+
+PRACTICE QUESTIONS (lesson 3.9)
+P1. A spot moves 3.0 cm while the solvent moves 6.0 cm. What is the Rf?
+  A) 0.50   <-- correct
+  B) 2.0
+  C) 3.0
+  D) 18
+  Why: Rf = 3.0 ÷ 6.0 = 0.50.
+P2. A mixture of ethanol (boils 78 °C) and water (100 °C) is distilled. What collects first?
+  A) Ethanol   <-- correct
+  B) Water
+  C) Both at once
+  D) Neither
+  Why: Ethanol has the lower boiling point, so it vaporizes first.
+P3. With polar paper and a nonpolar solvent, the most polar dye will move...
+  A) the least   <-- correct
+  B) the most
+  C) the same as others
+  D) off the paper
+  Why: It sticks most to the polar paper.
+P4. Which method separates by boiling point?
+  A) Distillation   <-- correct
+  B) Paper chromatography
+  C) Filtration
+  D) Magnet
+  Why: Distillation boils off the liquid with the lower boiling point.
+P5. A larger Rf value means the substance is...
+  A) more attracted to the solvent   <-- correct
+  B) more attracted to the paper
+  C) heavier
+  D) less soluble
+  Why: It travels farther with the moving liquid.

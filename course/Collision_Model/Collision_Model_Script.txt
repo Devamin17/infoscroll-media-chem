@@ -1,0 +1,51 @@
+The Collision Model
+Video 54 of 110  |  AP Chemistry  |  Lesson 5.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which two things must a collision have to cause a reaction?
+  A) Enough energy and the right orientation   <-- correct
+  B) A catalyst and heat
+  C) A gas and a liquid
+  D) Light and a solvent
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Billions of molecules crash into each other every second. So why do most of them just bounce off?
+  2. BIG IDEA: To react, particles must collide. But a collision only works if two things are true.
+  3. ENERGY: First, they must hit hard enough. The minimum energy needed is called the activation energy.
+  4. ORIENTATION: Second, they must hit in the right direction, so the right atoms touch.
+  5. TEMPERATURE: Heating moves more particles above the activation energy. That is the main reason heat speeds reactions.
+  6. IN NUMBERS: Only a tiny fraction of collisions are successful. Even a few more makes a big difference.
+  7. AP TIP: On the exam, explain speed-ups with collisions: more frequent, or more with enough energy.
+  8. REMEMBER: Hit hard enough, hit the right way. Then they react.
+
+PRACTICE QUESTIONS (lesson 5.5)
+P1. The minimum energy a collision needs to cause a reaction is called...
+  A) activation energy   <-- correct
+  B) bond energy
+  C) kinetic energy
+  D) enthalpy
+  Why: Eₐ is the energy barrier.
+P2. Raising the temperature mainly speeds reactions because...
+  A) more collisions have energy above Eₐ   <-- correct
+  B) Eₐ gets lower
+  C) particles get bigger
+  D) orientation stops mattering
+  Why: A bigger share of particles has enough energy.
+P3. Two molecules collide with plenty of energy but do not react. The likely reason is...
+  A) wrong orientation   <-- correct
+  B) too much energy
+  C) they were gases
+  D) a catalyst was missing
+  Why: The right atoms must meet.
+P4. Adding more reactant particles speeds a reaction by...
+  A) making collisions more frequent   <-- correct
+  B) lowering Eₐ
+  C) raising temperature
+  D) changing orientation
+  Why: More particles, more hits per second.
+P5. On an energy-distribution graph, heating the sample makes the curve...
+  A) flatter and shifted toward higher energy   <-- correct
+  B) taller and narrower
+  C) move left
+  D) disappear
+  Why: More particles spread out to high energy.

@@ -1,0 +1,51 @@
+Types of Chemical Reactions
+Video 44 of 110  |  AP Chemistry  |  Lesson 4.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A reaction where electrons move from one particle to another is...
+  A) Redox   <-- correct
+  B) Acid-base
+  C) Precipitation
+  D) A physical change
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Thousands of reactions happen around you every day. On the AP exam, most fit into just three types.
+  2. BIG IDEA: The three types are acid base, redox, and precipitation.
+  3. ACID-BASE: In an acid base reaction, a proton, H plus, moves from one particle to another.
+  4. REDOX: In a redox reaction, electrons move from one particle to another.
+  5. PRECIPITATION: In a precipitation reaction, two dissolved ions join into a solid that falls out.
+  6. EXAMPLES: Burning fuel is redox. Vinegar with baking soda is acid base. Lead nitrate with potassium iodide is precipitation.
+  7. AP TIP: Ask what moved. A proton means acid base. Electrons mean redox. A new solid means precipitation.
+  8. REMEMBER: Protons, electrons, or a solid. That tells you the type.
+
+PRACTICE QUESTIONS (lesson 4.7)
+P1. Classify: Mg + 2HCl → MgCl₂ + H₂
+  A) Redox   <-- correct
+  B) Acid-base only
+  C) Precipitation
+  D) Physical change
+  Why: Mg goes from 0 to +2 and H from +1 to 0: electrons moved.
+P2. Classify: HCl + NaOH → NaCl + H₂O
+  A) Acid-base   <-- correct
+  B) Redox
+  C) Precipitation
+  D) Combustion
+  Why: A proton moves from HCl to OH⁻.
+P3. Classify: AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)
+  A) Precipitation   <-- correct
+  B) Redox
+  C) Acid-base
+  D) Decomposition only
+  Why: A solid forms from dissolved ions.
+P4. Burning methane in oxygen is a...
+  A) redox reaction   <-- correct
+  B) precipitation reaction
+  C) acid-base reaction
+  D) physical change
+  Why: Carbon is oxidized and oxygen is reduced.
+P5. In an acid-base reaction, what is transferred?
+  A) A proton (H⁺)   <-- correct
+  B) An electron
+  C) A neutron
+  D) A whole molecule
+  Why: Brønsted–Lowry acids donate H⁺ to bases.

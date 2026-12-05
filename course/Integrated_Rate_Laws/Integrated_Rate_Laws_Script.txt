@@ -1,0 +1,51 @@
+Concentration Over Time
+Video 51 of 110  |  AP Chemistry  |  Lesson 5.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A plot of ln[A] versus time is a straight line. What is the order?
+  A) First order   <-- correct
+  B) Zero order
+  C) Second order
+  D) Third order
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Plot your data three different ways. The one that makes a straight line tells you the reaction's order.
+  2. ZERO ORDER: If concentration versus time is a straight line, the reaction is zero order.
+  3. FIRST ORDER: If the natural log of concentration versus time is straight, it is first order.
+  4. SECOND ORDER: If one over concentration versus time is straight, it is second order.
+  5. THE SLOPE: The slope gives you k. For zero and first order, the slope is negative k. For second order, it is positive k.
+  6. EXAMPLE: Concentration alone curves down. But the natural log makes a straight line. So it is first order.
+  7. AP TIP: These equations are on the formula sheet, but you need to know which graph matches which order.
+  8. REMEMBER: Zero, first, second: A, log of A, one over A. Find the straight line.
+
+PRACTICE QUESTIONS (lesson 5.3)
+P1. A plot of 1/[A] vs. time is straight with a positive slope. The reaction is...
+  A) second order   <-- correct
+  B) first order
+  C) zero order
+  D) not possible to tell
+  Why: Second order gives a straight 1/[A] plot with slope +k.
+P2. For a first-order reaction, the slope of ln[A] vs. time equals...
+  A) −k   <-- correct
+  B) k
+  C) 1/k
+  D) the half-life
+  Why: ln[A] = −kt + ln[A]₀.
+P3. A plot of [A] vs. time is a straight line going down. What is the order?
+  A) Zero   <-- correct
+  B) First
+  C) Second
+  D) Third
+  Why: Zero order: [A] = −kt + [A]₀.
+P4. For a first-order reaction, ln[A] vs. time has slope −0.030 s⁻¹. What is k?
+  A) 0.030 s⁻¹   <-- correct
+  B) −0.030 s⁻¹
+  C) 33 s⁻¹
+  D) 0.30 s⁻¹
+  Why: Slope = −k, so k = 0.030 s⁻¹.
+P5. For a zero-order reaction, the rate...
+  A) stays the same as [A] drops   <-- correct
+  B) doubles as [A] doubles
+  C) goes up as [A] drops
+  D) is always zero
+  Why: Rate = k, with no dependence on [A].

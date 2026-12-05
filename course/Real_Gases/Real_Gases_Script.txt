@@ -1,0 +1,51 @@
+Real Gases
+Video 28 of 110  |  AP Chemistry  |  Lesson 3.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Under which conditions does a real gas act most like an ideal gas?
+  A) High temperature, low pressure   <-- correct
+  B) Low temperature, high pressure
+  C) Low temperature, low pressure
+  D) High temperature, high pressure
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: The ideal gas law is great, but it isn't perfect. Real gases don't always follow it.
+  2. BIG IDEA: The ideal gas law assumes particles take up no space, and don't attract each other.
+  3. HIGH PRESSURE: At high pressure, particles are squeezed close, so their own size starts to matter. The real volume is bigger than predicted.
+  4. LOW TEMPERATURE: At low temperature, particles move slowly, so attractions pull them together. The real pressure is lower than predicted.
+  5. MOST IDEAL: So gases act most ideal at high temperature and low pressure.
+  6. WHICH GASES: Small, nonpolar gases like helium act the most ideal. Big or polar gases, like water vapor, stray the most.
+  7. AP TIP: If you are asked why a gas strays from ideal, name the cause: particle volume, or attractions between particles.
+  8. REMEMBER: High temperature and low pressure keep a gas close to ideal.
+
+PRACTICE QUESTIONS (lesson 3.6)
+P1. Which gas strays the most from ideal behavior?
+  A) NH₃   <-- correct
+  B) He
+  C) Ne
+  D) H₂
+  Why: Ammonia is polar and hydrogen bonds, so its particles attract strongly.
+P2. A real gas has a lower pressure than predicted because...
+  A) particles attract each other   <-- correct
+  B) particles have volume
+  C) the container leaks
+  D) particles move faster
+  Why: Attractions soften collisions with the walls.
+P3. At very high pressure, a real gas’s volume is larger than predicted because...
+  A) the particles themselves take up space   <-- correct
+  B) the particles repel strongly
+  C) temperature rises
+  D) R changes
+  Why: When squeezed tight, particle volume is no longer negligible.
+P4. Which conditions make a gas behave most ideally?
+  A) High T and low P   <-- correct
+  B) Low T and high P
+  C) Low T and low P
+  D) High T and high P
+  Why: Fast, spread-out particles feel little attraction and their size hardly matters.
+P5. Why does helium behave almost ideally?
+  A) It is small with very weak London forces   <-- correct
+  B) It forms hydrogen bonds
+  C) It is ionic
+  D) It is very heavy
+  Why: Tiny size and weak attractions match the ideal assumptions.

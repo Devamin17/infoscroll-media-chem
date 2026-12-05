@@ -1,0 +1,19 @@
+Limiting Reactant
+Video 42 of 110  |  AP Chemistry  |  Lesson 4.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In 2 H₂ + O₂ → 2 H₂O, you start with 4 moles of H₂ and 1 mole of O₂. Which is limiting?
+  A) O₂   <-- correct
+  B) H₂
+  C) Neither one
+  D) Water
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: You have 10 hot dogs and 8 buns. You can only make 8 hot dogs in buns. The buns run out first.
+  2. BIG IDEA: The limiting reactant is the one that runs out first. It decides how much product you can make.
+  3. EXAMPLE: Say you have 2 moles of H2 and 2 moles of O2. The equation needs 2 H2 for every 1 O2.
+  4. WHO RUNS OUT: Two moles of hydrogen only need 1 mole of oxygen. So hydrogen runs out first, and 1 mole of oxygen is left over.
+  5. RESULT: Hydrogen is the limiting reactant. It makes 2 moles of water.
+  6. WATCH OUT: The limiting reactant isn't always the one with less mass or fewer moles. Always use the mole ratio.
+  7. AP TIP: Quick trick: divide each reactant's moles by its coefficient. The smallest number is limiting.
+  8. REMEMBER: Whatever runs out first sets the limit.

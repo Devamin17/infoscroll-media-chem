@@ -1,0 +1,51 @@
+The Slow Step Sets the Rate
+Video 57 of 110  |  AP Chemistry  |  Lesson 5.8  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Step 1 (slow): A + B → C. Step 2 (fast): C + D → E. What is the rate law?
+  A) rate = k[A][B]   <-- correct
+  B) rate = k[C][D]
+  C) rate = k[A][B][D]
+  D) rate = k[E]
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A car wash line is only as fast as its slowest station. Reactions work the same way.
+  2. BIG IDEA: In a mechanism, the slowest step controls the overall rate. It is the rate-determining step.
+  3. THE RULE: The rate law of the whole reaction comes from the slow step.
+  4. EXAMPLE: The slow step has two NO2 molecules colliding. So the rate law is k times NO2 squared.
+  5. SURPRISE: Notice that CO is not in the rate law at all, even though it is a reactant. Adding more CO will not speed it up.
+  6. ENERGY: On an energy profile, the slow step is the one with the tallest hill.
+  7. AP TIP: If the slow step is first, its rate law is your answer. If not, watch out for intermediates. That is the next video.
+  8. REMEMBER: The slowest step sets the speed and the rate law.
+
+PRACTICE QUESTIONS (lesson 5.8)
+P1. The rate-determining step is the step that...
+  A) is the slowest   <-- correct
+  B) is the fastest
+  C) comes last
+  D) makes the most product
+  Why: The slowest step limits the whole reaction.
+P2. Step 1 (slow): 2A → B. Step 2 (fast): B + C → D. Rate law?
+  A) rate = k[A]²   <-- correct
+  B) rate = k[A]
+  C) rate = k[B][C]
+  D) rate = k[A]²[C]
+  Why: Use the slow first step: two A particles collide.
+P3. In that mechanism, doubling [C] will make the rate...
+  A) stay the same   <-- correct
+  B) double
+  C) go up 4 times
+  D) drop by half
+  Why: C only shows up after the slow step.
+P4. On a multistep energy profile, the slow step has...
+  A) the highest activation energy hump   <-- correct
+  B) the lowest hump
+  C) no hump
+  D) the lowest products
+  Why: A bigger hill means fewer successful collisions.
+P5. A proposed mechanism gives rate = k[X][Y], but experiments show rate = k[X]². The mechanism is...
+  A) not consistent with the data   <-- correct
+  B) correct
+  C) correct if heated
+  D) correct only with a catalyst
+  Why: A valid mechanism must match the experimental rate law.

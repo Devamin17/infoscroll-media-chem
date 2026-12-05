@@ -1,0 +1,51 @@
+Bond Energy Curve
+Video 13 of 110  |  AP Chemistry  |  Lesson 2.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+On a potential energy curve, the bond length is found at...
+  A) The lowest point of the curve   <-- correct
+  B) The far right edge
+  C) The highest point
+  D) Where the curve starts
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Two atoms coming together are like two magnets. Too far, no pull. Too close, they push back.
+  2. BIG IDEA: Chemists show this with a potential energy graph. The lowest point is where the bond is most stable.
+  3. HOW IT WORKS: The distance at that low point is the bond length. The depth of the dip is the bond energy.
+  4. TOO CLOSE: Push them too close, and the two nuclei repel each other, so the energy shoots up.
+  5. BOND LENGTHS: Bigger atoms make longer bonds. Double and triple bonds are shorter and stronger than single bonds.
+  6. WATCH OUT: Breaking a bond always takes energy. Forming a bond always releases energy.
+  7. AP TIP: On the graph, a deeper well means a stronger bond. A well farther to the right means a longer bond.
+  8. REMEMBER: At the bottom of the well, read the bond length below it and the bond energy in its depth.
+
+PRACTICE QUESTIONS (lesson 2.2)
+P1. Which bond is the shortest?
+  A) C–C
+  B) C=C
+  C) C≡C   <-- correct
+  D) All are equal
+  Why: More shared pairs pull the atoms closer: triple < double < single.
+P2. When a bond forms, energy is...
+  A) released   <-- correct
+  B) absorbed
+  C) neither
+  D) destroyed
+  Why: Atoms drop into the lower-energy well, so energy is given off.
+P3. Why does the curve rise steeply at very short distances?
+  A) The nuclei repel each other   <-- correct
+  B) The electrons leave
+  C) The bond gets stronger
+  D) Gravity pulls them apart
+  Why: At very close range, positive nuclei push each other apart.
+P4. The H–H bond energy is 436 kJ/mol. This means...
+  A) 436 kJ is needed to break 1 mol of H–H bonds   <-- correct
+  B) 436 kJ is absorbed when H₂ forms
+  C) H₂ is 436 pm long
+  D) H₂ weighs 436 g
+  Why: Bond energy is the energy to break one mole of those bonds.
+P5. Which bond is longer, H–Cl or H–I?
+  A) H–I, because iodine is bigger   <-- correct
+  B) H–Cl, because Cl is more electronegative
+  C) They are the same
+  D) H–Cl, because Cl is bigger
+  Why: Iodine has more shells, so its bond to H is longer.

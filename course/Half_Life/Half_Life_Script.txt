@@ -1,0 +1,19 @@
+Half-Life
+Video 52 of 110  |  AP Chemistry  |  Lesson 5.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A first-order reaction has a half-life of 5 s. How much of 80 g is left after 15 s?
+  A) 10 g   <-- correct
+  B) 20 g
+  C) 40 g
+  D) 5 g
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A first-order reaction loses half of what is left every few seconds, every time, like clockwork.
+  2. BIG IDEA: Half-life is the time it takes for half of a reactant to be used up.
+  3. THE PATTERN: For first order, each half-life is the same length. 100 goes to 50, then 25, then 12 and a half.
+  4. FORMULA: The first-order half-life is 0.693 divided by k. It does not depend on how much you start with.
+  5. EXAMPLE: If k is 0.0693 per second, the half-life is 10 seconds.
+  6. COUNT HALVES: After 3 half-lives, one eighth is left. One half, times one half, times one half.
+  7. AP TIP: Radioactive decay is first order. That is why carbon dating works.
+  8. REMEMBER: First order has a constant half-life. Same time, half gone, again and again.

@@ -1,0 +1,19 @@
+IONIZATION ENERGY TREND
+Video 10 of 110  |  AP Chemistry  |  Lesson 1.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which element has the highest electronegativity?
+  A) Fluorine   <-- correct
+  B) Cesium
+  C) Iron
+  D) Sodium
+
+VOICEOVER (one line per caption beat)
+  1. NOTE: Pulling an electron off helium takes almost five times more energy than pulling one off sodium.
+  2. BIG IDEA: The energy needed to remove one electron is called ionization energy.
+  3. ACROSS A PERIOD: It goes up across a period, because the nucleus pulls harder on electrons in the same shell.
+  4. DOWN A GROUP: It goes down a group, because outer electrons are farther away and blocked by inner electrons.
+  5. ELECTRONEGATIVITY: Electronegativity follows the same pattern. It is how hard an atom pulls on shared electrons. Fluorine pulls the hardest.
+  6. WATCH OUT: Look for small dips. Oxygen is a bit easier to ionize than nitrogen, because two electrons share one orbital and push apart.
+  7. AP TIP: A huge jump between one ionization energy and the next shows where the inner electrons start. That tells you the group.
+  8. REMEMBER: Ionization energy and electronegativity both rise up and to the right.

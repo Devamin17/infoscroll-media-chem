@@ -1,0 +1,51 @@
+Drawing Lewis Structures
+Video 16 of 110  |  AP Chemistry  |  Lesson 2.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+How many valence electrons are in the Lewis structure of NH₃?
+  A) 5
+  B) 7
+  C) 8   <-- correct
+  D) 10
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A Lewis structure is a map of where every valence electron goes. You can draw one in four steps.
+  2. STEP 1: Step one: count all the valence electrons. For water, oxygen has 6 and each hydrogen has 1. That makes 8.
+  3. STEP 2: Step two: put the least electronegative atom in the middle, but never hydrogen. Connect them with single bonds.
+  4. STEP 3: Step three: fill the outer atoms first. Hydrogen only needs 2. Then put any leftovers on the center atom.
+  5. STEP 4: Step four: if the center atom has fewer than 8, turn lone pairs into double bonds. Carbon dioxide needs two.
+  6. CHECK IT: Each line is a shared pair of 2 electrons. Always double check your total.
+  7. AP TIP: Hydrogen and the halogens on the outside make 1 bond. Oxygen usually makes 2, nitrogen 3, and carbon 4.
+  8. REMEMBER: Count, connect, fill the outside, and then fix the middle with double bonds.
+
+PRACTICE QUESTIONS (lesson 2.5)
+P1. How many valence electrons are in CO₂?
+  A) 12
+  B) 14
+  C) 16   <-- correct
+  D) 22
+  Why: C has 4 and each O has 6: 4 + 6 + 6 = 16.
+P2. How many lone pairs are on the nitrogen in NH₃?
+  A) 0
+  B) 1   <-- correct
+  C) 2
+  D) 3
+  Why: N has 5 valence electrons: 3 go into bonds and 2 form one lone pair.
+P3. Which molecule has a triple bond?
+  A) N₂   <-- correct
+  B) O₂
+  C) H₂
+  D) Cl₂
+  Why: Each N needs 3 more electrons, so they share three pairs.
+P4. What is the central atom in CH₂O (formaldehyde)?
+  A) C   <-- correct
+  B) O
+  C) H
+  D) There is none
+  Why: Carbon is the least electronegative atom that is not hydrogen.
+P5. Which atom can have more than 8 electrons around it?
+  A) S   <-- correct
+  B) C
+  C) N
+  D) O
+  Why: Sulfur is in period 3, so it can expand its octet.

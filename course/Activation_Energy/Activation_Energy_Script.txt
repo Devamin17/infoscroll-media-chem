@@ -1,0 +1,51 @@
+Reaction Energy Profiles
+Video 55 of 110  |  AP Chemistry  |  Lesson 5.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+On an energy profile, products end lower than reactants. The reaction is...
+  A) exothermic   <-- correct
+  B) endothermic
+  C) zero order
+  D) at equilibrium
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Every reaction has a hill to climb, even reactions that give off heat.
+  2. BIG IDEA: An energy profile shows energy as the reaction happens. Reactants on the left, products on the right.
+  3. THE PEAK: The top of the hill is the transition state. It is where old bonds are breaking and new ones forming.
+  4. Eₐ: The height from the reactants to the peak is the activation energy.
+  5. ΔH: The difference between reactants and products is the energy change. Products lower means heat given off: exothermic.
+  6. ENDOTHERMIC: If products end higher than reactants, the reaction takes in heat. That is endothermic.
+  7. AP TIP: A bigger activation energy means a slower reaction, because fewer collisions make it over the hill.
+  8. REMEMBER: Hill height is activation energy. Start versus end is the energy change.
+
+PRACTICE QUESTIONS (lesson 5.6)
+P1. The highest point on an energy profile is the...
+  A) transition state   <-- correct
+  B) intermediate
+  C) product
+  D) catalyst
+  Why: The peak is where bonds are half-broken and half-formed.
+P2. Reactants at 50 kJ, peak at 120 kJ, products at 20 kJ. What is Eₐ?
+  A) 70 kJ   <-- correct
+  B) 100 kJ
+  C) 30 kJ
+  D) 120 kJ
+  Why: 120 − 50 = 70 kJ.
+P3. Using the same numbers, what is ΔH?
+  A) −30 kJ   <-- correct
+  B) +30 kJ
+  C) −70 kJ
+  D) +100 kJ
+  Why: 20 − 50 = −30 kJ (exothermic).
+P4. Which reaction is fastest at the same temperature?
+  A) Eₐ = 20 kJ   <-- correct
+  B) Eₐ = 60 kJ
+  C) Eₐ = 90 kJ
+  D) Eₐ = 150 kJ
+  Why: A lower hill lets more collisions succeed.
+P5. For an endothermic reaction, the products are...
+  A) higher in energy than the reactants   <-- correct
+  B) lower in energy than the reactants
+  C) at the same energy
+  D) at the transition state
+  Why: Heat is absorbed, so products sit higher.

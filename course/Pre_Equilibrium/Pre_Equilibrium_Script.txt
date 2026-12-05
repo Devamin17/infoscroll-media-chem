@@ -1,0 +1,51 @@
+Pre-Equilibrium
+Video 58 of 110  |  AP Chemistry  |  Lesson 5.9  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Why do we replace an intermediate in a rate law?
+  A) Its concentration is hard to measure, so the rate law uses reactants only   <-- correct
+  B) It is always a catalyst
+  C) It is the fastest species
+  D) It has no charge
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Sometimes the slow step comes second. Then the rate law has a twist.
+  2. THE PROBLEM: If the slow step uses an intermediate, you can not leave it in the rate law. Intermediates are hard to measure.
+  3. EXAMPLE: Step 1 is fast and reversible: two NO make N2O2. Step 2 is slow: N2O2 plus O2.
+  4. THE IDEA: A fast step back and forth reaches equilibrium. So forward rate equals reverse rate.
+  5. SOLVE: Solve for the intermediate. It equals a constant times NO squared.
+  6. SUBSTITUTE: Swap that into the slow step. The rate law becomes k times NO squared times O2.
+  7. AP TIP: The final rate law only has reactants from the overall equation. No intermediates allowed.
+  8. REMEMBER: Fast equilibrium first. Solve for the intermediate, then plug it in.
+
+PRACTICE QUESTIONS (lesson 5.9)
+P1. In a pre-equilibrium mechanism, the first step is...
+  A) fast and reversible   <-- correct
+  B) slow and one-way
+  C) always termolecular
+  D) the rate-determining step
+  Why: The fast step reaches equilibrium before the slow step.
+P2. Step 1 (fast, ⇌): A + B ⇌ C. Step 2 (slow): C + D → E. The rate law is...
+  A) rate = k[A][B][D]   <-- correct
+  B) rate = k[C][D]
+  C) rate = k[A][B]
+  D) rate = k[D]
+  Why: [C] = K[A][B], so rate = k₂K[A][B][D].
+P3. At equilibrium for a fast step, which is true?
+  A) Forward rate = reverse rate   <-- correct
+  B) Forward rate = 0
+  C) Only products exist
+  D) k₁ = 0
+  Why: That is what equilibrium means.
+P4. Which may appear in a final rate law?
+  A) Reactants from the overall reaction   <-- correct
+  B) Intermediates
+  C) Transition states
+  D) Products only
+  Why: Intermediates are replaced by reactant terms.
+P5. Step 1 (fast, ⇌): 2X ⇌ X₂. Step 2 (slow): X₂ + Y → Z. Rate law?
+  A) rate = k[X]²[Y]   <-- correct
+  B) rate = k[X₂][Y]
+  C) rate = k[X][Y]
+  D) rate = k[Y]
+  Why: [X₂] = K[X]², so rate = k[X]²[Y].

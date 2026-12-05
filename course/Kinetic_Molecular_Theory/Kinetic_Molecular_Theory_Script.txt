@@ -1,0 +1,51 @@
+Kinetic Molecular Theory
+Video 27 of 110  |  AP Chemistry  |  Lesson 3.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+At the same temperature, which gas has the fastest average speed?
+  A) Helium   <-- correct
+  B) Neon
+  C) Argon
+  D) Xenon
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Right now, air molecules are hitting your skin at around 500 meters per second.
+  2. BIG IDEA: Kinetic molecular theory describes a gas as tiny particles in constant, random motion.
+  3. TEMPERATURE: Temperature measures their average kinetic energy. Hotter gas means faster particles.
+  4. THE SPREAD: Not every particle has the same speed. A Maxwell Boltzmann graph shows the spread.
+  5. HEAT IT UP: Heat the gas, and the curve flattens and shifts right. More particles move fast.
+  6. MASS: At the same temperature, lighter gases move faster. Helium zooms past carbon dioxide.
+  7. AP TIP: Same temperature means the same average kinetic energy, for any gas. Only the speed changes with mass.
+  8. REMEMBER: Hotter means faster. Lighter means faster. Same temperature, same average energy.
+
+PRACTICE QUESTIONS (lesson 3.5)
+P1. The average kinetic energy of gas particles depends only on...
+  A) temperature   <-- correct
+  B) molar mass
+  C) volume
+  D) the type of gas
+  Why: KE_avg is proportional to kelvin temperature.
+P2. When a gas is heated, its Maxwell-Boltzmann curve...
+  A) gets wider and its peak moves to higher speed   <-- correct
+  B) gets taller and narrower
+  C) does not change
+  D) moves to lower speed
+  Why: More particles have high speeds, so the curve spreads right and flattens.
+P3. At the same temperature, H₂ molecules move ___ than O₂ molecules.
+  A) faster   <-- correct
+  B) slower
+  C) at the same speed
+  D) with less kinetic energy
+  Why: Same average KE, so the lighter molecule must move faster.
+P4. Gas pressure is caused by...
+  A) particles hitting the container walls   <-- correct
+  B) particles attracting each other
+  C) gravity
+  D) particles getting bigger
+  Why: Every collision with a wall pushes on it.
+P5. The kinetic molecular theory assumes gas particles...
+  A) have almost no volume and no attractions   <-- correct
+  B) attract each other strongly
+  C) stand still
+  D) are all the same speed
+  Why: These are the "ideal gas" assumptions.

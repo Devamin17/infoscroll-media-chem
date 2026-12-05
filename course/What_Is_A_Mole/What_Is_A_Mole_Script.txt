@@ -1,0 +1,51 @@
+What Is a Mole?
+Video 1 of 110  |  AP Chemistry  |  Lesson 1.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+One mole of helium and one mole of water have the same...
+  A) Mass
+  B) Number of particles   <-- correct
+  C) Color
+  D) Boiling point
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: One spoonful of water has more molecules than all the grains of sand on Earth.
+  2. BIG IDEA: So chemists don't count atoms one by one. They count them in groups called moles.
+  3. HOW IT WORKS: A mole works like a dozen. A dozen is always 12. A mole is always 6.022 times 10 to the 23rd.
+  4. AVOGADRO'S NUMBER: That number is called Avogadro's number. Written out, it has 24 digits.
+  5. SAME COUNT: One mole of anything has that many particles. A mole of water and a mole of oxygen have the same count.
+  6. WATCH OUT: But a mole of different things can weigh different amounts, like a dozen eggs versus a dozen bowling balls.
+  7. AP TIP: On the AP exam, moles are your bridge. You change grams into moles before almost every calculation.
+  8. REMEMBER: So a mole is just a counting word for a huge number: 6.022 times 10 to the 23rd.
+
+PRACTICE QUESTIONS (lesson 1.1)
+P1. How many atoms are in 0.50 mol of iron?
+  A) 3.0 × 10²³   <-- correct
+  B) 1.2 × 10²⁴
+  C) 6.0 × 10²³
+  D) 28
+  Why: Multiply moles by Avogadro’s number: 0.50 × 6.022 × 10²³ ≈ 3.0 × 10²³ atoms.
+P2. 1 mol of O₂ and 1 mol of He are compared. Which is true?
+  A) They have the same mass
+  B) They have the same number of particles   <-- correct
+  C) O₂ has twice as many particles
+  D) He has more mass
+  Why: A mole is a count. One mole of anything has 6.022 × 10²³ particles, but the masses differ.
+P3. Which is the best way to describe a mole?
+  A) A unit of mass
+  B) A unit of volume
+  C) A counting unit, like a dozen   <-- correct
+  D) The mass of one atom
+  Why: A mole is a counting number (6.022 × 10²³), just like a dozen means 12.
+P4. A sample has 1.2 × 10²⁴ molecules of CO₂. About how many moles is that?
+  A) 0.5 mol
+  B) 1 mol
+  C) 2 mol   <-- correct
+  D) 12 mol
+  Why: Divide by Avogadro’s number: 1.2 × 10²⁴ ÷ 6.022 × 10²³ ≈ 2 mol.
+P5. How many hydrogen atoms are in 1 mol of H₂O?
+  A) 6.022 × 10²³
+  B) 1.2 × 10²⁴   <-- correct
+  C) 3
+  D) 2
+  Why: Each water molecule has 2 H atoms, so 1 mol H₂O has 2 mol H atoms = 1.2 × 10²⁴ atoms.

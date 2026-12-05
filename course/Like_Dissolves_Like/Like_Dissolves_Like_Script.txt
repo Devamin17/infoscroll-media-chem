@@ -1,0 +1,51 @@
+Solubility: Like Dissolves Like
+Video 32 of 110  |  AP Chemistry  |  Lesson 3.10  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which substance dissolves best in water?
+  A) Ethanol   <-- correct
+  B) Vegetable oil
+  C) Hexane
+  D) Candle wax
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Shake oil and water as hard as you want. They always split back apart.
+  2. BIG IDEA: Like dissolves like. Polar substances mix with polar ones, and nonpolar mix with nonpolar.
+  3. WHY: Water molecules hold each other with hydrogen bonds. Oil can't form those, so water squeezes it out.
+  4. EXAMPLE: Salt and sugar dissolve in water. Grease dissolves in nonpolar solvents, like hexane.
+  5. SOAP: Soap has a polar head and a long nonpolar tail, so it can grab both water and grease.
+  6. THE REAL RULE: It is about forces. Something dissolves well when its new attractions are about as strong as the ones it gives up.
+  7. AP TIP: Explain with specific forces. For example, ethanol dissolves in water because both can form hydrogen bonds.
+  8. REMEMBER: Polar with polar. Nonpolar with nonpolar.
+
+PRACTICE QUESTIONS (lesson 3.10)
+P1. Iodine, I₂, dissolves best in...
+  A) hexane   <-- correct
+  B) water
+  C) salt water
+  D) vinegar
+  Why: I₂ is nonpolar, so it dissolves in a nonpolar solvent.
+P2. Why does ethanol mix completely with water?
+  A) Both can hydrogen bond   <-- correct
+  B) Both are ionic
+  C) Ethanol is nonpolar
+  D) Water is nonpolar
+  Why: Ethanol’s O–H group hydrogen bonds with water.
+P3. Oil does not dissolve in water because...
+  A) oil can’t replace the hydrogen bonds water would lose   <-- correct
+  B) oil is too heavy
+  C) oil is ionic
+  D) water is nonpolar
+  Why: Mixing would cost water its strong H-bonds without anything as strong in return.
+P4. Which substance dissolves best in nonpolar CCl₄?
+  A) Br₂   <-- correct
+  B) NaCl
+  C) KNO₃
+  D) Sugar
+  Why: Br₂ is nonpolar, like CCl₄.
+P5. Soap cleans grease because it...
+  A) has a polar head and a nonpolar tail   <-- correct
+  B) is ionic only
+  C) is fully nonpolar
+  D) reacts with water
+  Why: The tail grabs grease and the head stays in water.

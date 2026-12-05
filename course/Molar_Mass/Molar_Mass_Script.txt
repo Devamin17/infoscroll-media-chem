@@ -1,0 +1,51 @@
+Molar Mass
+Video 2 of 110  |  AP Chemistry  |  Lesson 1.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the molar mass of CO₂? Carbon is 12.01 and oxygen is 16.00.
+  A) 28.01 g/mol
+  B) 44.01 g/mol   <-- correct
+  C) 32.00 g/mol
+  D) 60.01 g/mol
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: How do you count atoms you can't even see? You weigh them.
+  2. BIG IDEA: Every element on the periodic table has a molar mass, in grams per mole.
+  3. HOW IT WORKS: For carbon, it is 12.01. So one mole of carbon atoms weighs 12.01 grams.
+  4. EXAMPLE: For a compound, add up all its atoms. Water has two hydrogens and one oxygen.
+  5. ADD IT UP: That gives 18.02 grams per mole for water.
+  6. THE RULE: To go from grams to moles, divide by the molar mass. To go from moles to grams, multiply.
+  7. AP TIP: Try it. 36 grams of water, divided by 18 grams per mole, is 2 moles.
+  8. REMEMBER: So molar mass is the link between the grams you weigh and the moles you count.
+
+PRACTICE QUESTIONS (lesson 1.1)
+P1. What is the molar mass of NaCl? (Na = 22.99, Cl = 35.45)
+  A) 35.45 g/mol
+  B) 58.44 g/mol   <-- correct
+  C) 12.46 g/mol
+  D) 81.43 g/mol
+  Why: Add the atoms: 22.99 + 35.45 = 58.44 g/mol.
+P2. How many moles are in 36.0 g of water (18.0 g/mol)?
+  A) 0.50 mol
+  B) 1.0 mol
+  C) 2.0 mol   <-- correct
+  D) 648 mol
+  Why: Divide grams by molar mass: 36.0 ÷ 18.0 = 2.0 mol.
+P3. What is the mass of 0.250 mol of CO₂ (44.0 g/mol)?
+  A) 11.0 g   <-- correct
+  B) 176 g
+  C) 0.00568 g
+  D) 44.0 g
+  Why: Multiply moles by molar mass: 0.250 × 44.0 = 11.0 g.
+P4. Which 1.0 g sample has the most atoms?
+  A) Hydrogen (1.0 g/mol)   <-- correct
+  B) Carbon (12.0 g/mol)
+  C) Oxygen (16.0 g/mol)
+  D) Iron (55.8 g/mol)
+  Why: The lightest atoms give the most moles per gram: 1.0 g of H is 1.0 mol.
+P5. How many oxygen atoms are in 2.0 mol of CO₂?
+  A) 6.0 × 10²³
+  B) 1.2 × 10²⁴
+  C) 2.4 × 10²⁴   <-- correct
+  D) 4.0
+  Why: Each CO₂ has 2 O, so 2.0 mol CO₂ has 4.0 mol O = 4.0 × 6.022 × 10²³ ≈ 2.4 × 10²⁴ atoms.

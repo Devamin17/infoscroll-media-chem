@@ -1,0 +1,51 @@
+Multistep Energy Profiles
+Video 59 of 110  |  AP Chemistry  |  Lesson 5.10  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+An energy profile has 3 humps. How many steps does the mechanism have?
+  A) 3   <-- correct
+  B) 2
+  C) 4
+  D) 1
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A two-step reaction does not have one hill. It has two, with a valley in between.
+  2. HILLS: Each hill is one step. Each peak is a transition state.
+  3. VALLEY: The valley between the hills is the intermediate. It exists for a moment, then reacts again.
+  4. SLOW STEP: The step with the biggest climb from its own starting point is the slowest step.
+  5. EXAMPLE: Here, step 1 has the bigger climb, so step 1 is the slow, rate-determining step.
+  6. OVERALL ΔH: Overall energy change still compares only the very start and the very end.
+  7. AP TIP: Count the humps to count the steps. Count the valleys to count the intermediates.
+  8. REMEMBER: Hills are steps. Valleys are intermediates. The biggest climb is the slow step.
+
+PRACTICE QUESTIONS (lesson 5.10)
+P1. An energy profile has 2 humps. How many intermediates are there?
+  A) 1   <-- correct
+  B) 2
+  C) 0
+  D) 3
+  Why: One valley between two hills.
+P2. On a multistep profile, the valleys represent...
+  A) intermediates   <-- correct
+  B) transition states
+  C) catalysts
+  D) final products
+  Why: They are short-lived species between steps.
+P3. The rate-determining step on a profile is the one with...
+  A) the largest activation energy for that step   <-- correct
+  B) the lowest peak
+  C) the last hump
+  D) the smallest climb
+  Why: Biggest barrier means slowest.
+P4. Each peak on a multistep profile is a...
+  A) transition state   <-- correct
+  B) intermediate
+  C) reactant
+  D) product
+  Why: Peaks are the highest-energy moments of each step.
+P5. If the final products are below the starting reactants, the overall reaction is...
+  A) exothermic   <-- correct
+  B) endothermic
+  C) zero order
+  D) not possible
+  Why: Overall energy goes down, so heat is released.

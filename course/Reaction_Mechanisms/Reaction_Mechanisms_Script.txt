@@ -1,0 +1,51 @@
+Reaction Mechanisms
+Video 56 of 110  |  AP Chemistry  |  Lesson 5.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In a mechanism, a species is made in step 1 and used up in step 2. It is a...
+  A) intermediate   <-- correct
+  B) catalyst
+  C) product
+  D) transition state
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A recipe has steps. So do most reactions. The list of steps is called a mechanism.
+  2. BIG IDEA: Add the steps together, cancel what shows up on both sides, and you get the overall reaction.
+  3. INTERMEDIATE: NO3 is made in step 1 and used up in step 2. Something made then used is an intermediate.
+  4. CATALYST: A catalyst is the opposite. It is used up first, then made again later.
+  5. EXAMPLE: Here, chlorine is used in step 1 and made again in step 2. So chlorine is a catalyst.
+  6. WATCH OUT: Neither one appears in the overall equation. They cancel out.
+  7. AP TIP: A good mechanism must add up to the overall reaction and match the rate law from experiments.
+  8. REMEMBER: Intermediate: made, then used. Catalyst: used, then made.
+
+PRACTICE QUESTIONS (lesson 5.7)
+P1. Step 1: A + B → C. Step 2: C + D → E. What is the overall reaction?
+  A) A + B + D → E   <-- correct
+  B) A + B → E
+  C) C + D → E
+  D) A + B + C + D → C + E
+  Why: C cancels because it is made then used.
+P2. In the steps above, C is...
+  A) an intermediate   <-- correct
+  B) a catalyst
+  C) a reactant in the overall equation
+  D) the transition state
+  Why: It is made and then used.
+P3. Which species appears in the overall equation?
+  A) Neither intermediates nor catalysts   <-- correct
+  B) Only catalysts
+  C) Only intermediates
+  D) Both
+  Why: Both cancel out.
+P4. A catalyst in a mechanism is...
+  A) used in an early step and remade later   <-- correct
+  B) made early and used later
+  C) never involved in any step
+  D) always the slow step
+  Why: It takes part but comes back unchanged.
+P5. Which is required for a mechanism to be acceptable?
+  A) Its steps add up to the overall reaction   <-- correct
+  B) It has exactly three steps
+  C) It has no intermediates
+  D) Every step is termolecular
+  Why: It must add up and agree with the measured rate law.

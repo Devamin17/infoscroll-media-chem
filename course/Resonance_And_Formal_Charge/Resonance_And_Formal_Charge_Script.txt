@@ -1,0 +1,51 @@
+Resonance and Formal Charge
+Video 18 of 110  |  AP Chemistry  |  Lesson 2.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In ozone, each oxygen to oxygen bond is...
+  A) A single bond
+  B) A double bond
+  C) In between a single and a double bond   <-- correct
+  D) A triple bond
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Ozone, O3, should have one single bond and one double bond. But both of its bonds are exactly the same length.
+  2. BIG IDEA: That is resonance. When you can draw more than one valid structure, the real molecule is a blend of them.
+  3. HOW IT WORKS: The double bond isn't stuck in one place. Its electrons are spread over both bonds.
+  4. EXAMPLE: So each ozone bond acts like one and a half bonds, in between a single and a double bond.
+  5. FORMAL CHARGE: To pick the best structure, use formal charge: valence electrons, minus dots, minus lines.
+  6. BEST STRUCTURE: The best structure has formal charges as close to zero as possible, with any negative charge on the most electronegative atom.
+  7. AP TIP: Resonance structures only move electrons. The atoms never move.
+  8. REMEMBER: More than one valid drawing means resonance, and formal charges near zero win.
+
+PRACTICE QUESTIONS (lesson 2.6)
+P1. In ozone drawn with one double and one single bond, the middle O has one lone pair. Its formal charge is...
+  A) +1   <-- correct
+  B) 0
+  C) −1
+  D) +2
+  Why: 6 valence − 2 dots − 3 lines = +1.
+P2. How many resonance structures does nitrate (NO₃⁻) have?
+  A) 1
+  B) 2
+  C) 3   <-- correct
+  D) 4
+  Why: The double bond can sit on any of the three oxygens.
+P3. Formal charge equals...
+  A) valence electrons − dots − lines   <-- correct
+  B) protons − electrons
+  C) bonds + lone pairs
+  D) valence electrons + bonds
+  Why: Count the atom’s own valence, subtract its lone-pair electrons and its bonds.
+P4. The best Lewis structure usually has...
+  A) formal charges closest to zero   <-- correct
+  B) the most double bonds
+  C) the most lone pairs
+  D) positive charge on oxygen
+  Why: Structures with small formal charges (and − on the most electronegative atom) are most stable.
+P5. Between resonance structures, what changes?
+  A) Only where the electrons are   <-- correct
+  B) Where the atoms are
+  C) The total number of electrons
+  D) The molecular formula
+  Why: Atoms stay put; only electron pairs move.

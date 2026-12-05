@@ -1,0 +1,51 @@
+Acids, Bases, and Proton Transfer
+Video 45 of 110  |  AP Chemistry  |  Lesson 4.8  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the conjugate base of H₂O?
+  A) OH⁻   <-- correct
+  B) H₃O⁺
+  C) H₂
+  D) O²⁻
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Acids and bases are really about passing one tiny particle: a proton.
+  2. BIG IDEA: A Bronsted Lowry acid gives away a proton, H plus. A base accepts it.
+  3. EXAMPLE: When HCl dissolves, it hands its proton to water. Water is the base, and becomes H3O plus.
+  4. CONJUGATES: After the handoff, the acid becomes its conjugate base, and the base becomes its conjugate acid.
+  5. PAIRS: So HCl and chloride are a conjugate pair. They differ by just one proton.
+  6. BOTH WAYS: Water can act as an acid or a base. Substances like that are called amphoteric.
+  7. AP TIP: For a conjugate base, remove one H plus and lower the charge by one. For a conjugate acid, add one H plus.
+  8. REMEMBER: Acids give protons, bases take them, and conjugate pairs differ by one H plus.
+
+PRACTICE QUESTIONS (lesson 4.8)
+P1. In NH₃ + H₂O → NH₄⁺ + OH⁻, which reactant is the acid?
+  A) H₂O   <-- correct
+  B) NH₃
+  C) NH₄⁺
+  D) OH⁻
+  Why: Water gives its proton to ammonia.
+P2. What is the conjugate acid of NH₃?
+  A) NH₄⁺   <-- correct
+  B) NH₂⁻
+  C) N³⁻
+  D) H₃O⁺
+  Why: Add one H⁺: NH₃ → NH₄⁺.
+P3. What is the conjugate base of HSO₄⁻?
+  A) SO₄²⁻   <-- correct
+  B) H₂SO₄
+  C) HSO₄
+  D) SO₃
+  Why: Remove one H⁺ and lower the charge by one.
+P4. Which species is amphoteric?
+  A) HCO₃⁻   <-- correct
+  B) Cl⁻
+  C) Na⁺
+  D) NH₄⁺
+  Why: HCO₃⁻ can give an H⁺ (to make CO₃²⁻) or take one (to make H₂CO₃).
+P5. A Brønsted–Lowry base is a...
+  A) proton acceptor   <-- correct
+  B) proton donor
+  C) electron donor only
+  D) source of OH⁻ only
+  Why: Bases take H⁺.

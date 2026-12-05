@@ -1,0 +1,51 @@
+Reaction Rates
+Video 48 of 110  |  AP Chemistry  |  Lesson 5.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which change would make a reaction go slower?
+  A) Lowering the temperature   <-- correct
+  B) Grinding the solid into powder
+  C) Adding a catalyst
+  D) Raising the concentration
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A sugar cube dissolves slowly, but powdered sugar is gone in a flash. Same stuff. Different speed.
+  2. BIG IDEA: The reaction rate is how fast reactants get used up, or how fast products form.
+  3. MORE PARTICLES: More concentrated reactants means more particles bumping into each other, so the reaction goes faster.
+  4. HOTTER: Higher temperature makes particles move faster. They hit more often and hit harder.
+  5. SURFACE AREA: Breaking a solid into small pieces exposes more surface, so more particles can react at once.
+  6. CATALYST: A catalyst also speeds things up, and it is not used up. More on that later in this unit.
+  7. AP TIP: Rate is usually measured as change in concentration over time, in molar per second.
+  8. REMEMBER: More particles, more heat, more surface, or a catalyst. All of them speed up a reaction.
+
+PRACTICE QUESTIONS (lesson 5.1)
+P1. Why does raising the temperature speed up most reactions?
+  A) Particles collide more often and with more energy   <-- correct
+  B) It adds more reactant
+  C) It lowers the activation energy
+  D) It changes the products
+  Why: Faster particles hit more often, and more hits have enough energy.
+P2. A reactant goes from 0.80 M to 0.20 M in 30 s. What is the average rate it is used up?
+  A) 0.020 M/s   <-- correct
+  B) 0.60 M/s
+  C) 0.027 M/s
+  D) 18 M/s
+  Why: (0.80 − 0.20) / 30 = 0.020 M/s.
+P3. Zinc powder reacts faster with acid than a zinc strip because...
+  A) the powder has more surface area   <-- correct
+  B) the powder is a different element
+  C) the powder is hotter
+  D) the strip is a catalyst
+  Why: Small pieces expose more atoms to the acid.
+P4. Which factor does NOT usually change the rate of a reaction between two gases?
+  A) The color of the container   <-- correct
+  B) Temperature
+  C) Concentration
+  D) A catalyst
+  Why: Color has nothing to do with collisions.
+P5. As a reaction goes on, the rate usually...
+  A) slows down as reactants are used up   <-- correct
+  B) speeds up forever
+  C) stays exactly the same
+  D) drops to zero right away
+  Why: Fewer reactant particles means fewer collisions.

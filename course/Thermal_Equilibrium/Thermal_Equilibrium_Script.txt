@@ -1,0 +1,51 @@
+Heat Flows Hot to Cold
+Video 63 of 110  |  AP Chemistry  |  Lesson 6.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A hot metal is placed in cool water. Heat flows until...
+  A) both are the same temperature   <-- correct
+  B) the water boils
+  C) the metal is colder than the water
+  D) the metal melts
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Drop a hot metal block into cold water. Wait a minute. Now they are the same temperature. What happened?
+  2. BIG IDEA: Heat always flows from the hotter object to the colder one. Never the other way on its own.
+  3. PARTICLES: Fast particles in the hot object bump slow particles in the cold one, and pass on energy.
+  4. UNTIL: The flow stops when both reach the same temperature. That is thermal equilibrium.
+  5. THE RULE: Heat lost by the hot object equals heat gained by the cold object. Energy is never lost.
+  6. TEMPERATURE: Temperature measures the average energy of motion of the particles. It is not the same thing as heat.
+  7. AP TIP: Exam answers should mention collisions: faster particles transfer energy to slower ones when they collide.
+  8. REMEMBER: Hot to cold, until they match.
+
+PRACTICE QUESTIONS (lesson 6.3)
+P1. Heat always flows on its own from...
+  A) hotter to colder   <-- correct
+  B) colder to hotter
+  C) larger to smaller
+  D) liquid to solid
+  Why: Energy spreads toward the colder object.
+P2. At thermal equilibrium, two objects have the same...
+  A) temperature   <-- correct
+  B) mass
+  C) heat content
+  D) specific heat
+  Why: Equal temperatures mean no more net heat flow.
+P3. A metal loses 500 J to water. How much heat does the water gain (no losses)?
+  A) 500 J   <-- correct
+  B) −500 J
+  C) 250 J
+  D) 0 J
+  Why: Heat lost = heat gained.
+P4. Temperature is a measure of the particles’ average...
+  A) kinetic energy   <-- correct
+  B) mass
+  C) potential energy
+  D) size
+  Why: Faster motion means higher temperature.
+P5. On the particle level, heat passes from hot to cold by...
+  A) collisions between particles   <-- correct
+  B) particles changing into new elements
+  C) light only
+  D) mass moving between objects
+  Why: Fast particles bump slow ones and share energy.

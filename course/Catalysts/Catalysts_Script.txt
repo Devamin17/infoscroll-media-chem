@@ -1,0 +1,51 @@
+Catalysts
+Video 60 of 110  |  AP Chemistry  |  Lesson 5.11  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What does a catalyst change?
+  A) The activation energy   <-- correct
+  B) The ΔH of the reaction
+  C) The products formed
+  D) The amount of product at equilibrium
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Your body makes thousands of reactions happen fast at body temperature. The secret is catalysts.
+  2. BIG IDEA: A catalyst speeds up a reaction by giving it a new path with a lower activation energy.
+  3. SAME ENDS: The reactants and products stay at the same energy. So the energy change does not change.
+  4. NOT USED UP: A catalyst takes part in the reaction, but it comes back unchanged at the end.
+  5. TYPES: Some catalysts mix in with the reactants. Others are solid surfaces where molecules stick and react. Enzymes are catalysts made by living things.
+  6. EXAMPLE: Hydrogen peroxide breaks down slowly. Add a pinch of catalyst, and it foams out in seconds.
+  7. AP TIP: A catalyst speeds up both the forward and reverse reactions. It does not change how much product you get at equilibrium.
+  8. REMEMBER: Catalysts lower the hill, not the start or end, and they are never used up.
+
+PRACTICE QUESTIONS (lesson 5.11)
+P1. A catalyst speeds up a reaction by...
+  A) providing a path with lower activation energy   <-- correct
+  B) raising the temperature
+  C) adding more reactant
+  D) making the reaction more exothermic
+  Why: A lower hill lets more collisions succeed.
+P2. How does a catalyst affect ΔH?
+  A) No change   <-- correct
+  B) Makes it more negative
+  C) Makes it positive
+  D) Doubles it
+  Why: Reactant and product energies are unchanged.
+P3. At the end of the reaction, the catalyst is...
+  A) unchanged   <-- correct
+  B) used up
+  C) turned into product
+  D) turned into an intermediate
+  Why: It is regenerated in a later step.
+P4. Enzymes are...
+  A) biological catalysts   <-- correct
+  B) intermediates
+  C) products of combustion
+  D) inhibitors only
+  Why: They are proteins that speed up reactions in living things.
+P5. A catalyst affects the forward reaction rate and the reverse reaction rate how?
+  A) Both speed up   <-- correct
+  B) Only forward speeds up
+  C) Only reverse speeds up
+  D) Neither changes
+  Why: Lowering the hill helps both directions.

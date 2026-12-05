@@ -1,0 +1,51 @@
+Types of Solids
+Video 23 of 110  |  AP Chemistry  |  Lesson 3.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which solid has the highest melting point?
+  A) Diamond   <-- correct
+  B) Ice
+  C) Dry ice
+  D) Sugar
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Diamond and graphite are both pure carbon. One is the hardest natural material. The other is pencil lead.
+  2. BIG IDEA: Solids come in four main types, sorted by what holds their particles together.
+  3. IONIC: Ionic solids are ions in a lattice. They melt at high temperatures, are brittle, and conduct only when melted.
+  4. MOLECULAR: Molecular solids are molecules held by intermolecular forces, like ice and sugar. They melt easily.
+  5. COVALENT NETWORK: Covalent network solids are atoms joined by covalent bonds in one giant web, like diamond and quartz. Super hard, super high melting.
+  6. METALLIC: Metallic solids are metal ions in a sea of electrons. They conduct electricity and bend.
+  7. AP TIP: Graphite is a network solid too, but it is made of flat layers that slide, and it conducts electricity.
+  8. REMEMBER: To predict a solid's properties, first ask what holds it together.
+
+PRACTICE QUESTIONS (lesson 3.2)
+P1. Quartz, SiO₂, is what type of solid?
+  A) Covalent network   <-- correct
+  B) Molecular
+  C) Ionic
+  D) Metallic
+  Why: Si and O atoms are covalently bonded in one huge 3D web.
+P2. Which solid conducts electricity?
+  A) Copper   <-- correct
+  B) Ice
+  C) Sugar
+  D) Solid NaCl
+  Why: Metals have free electrons that carry current.
+P3. Molecular solids usually have...
+  A) low melting points   <-- correct
+  B) very high melting points
+  C) free electrons
+  D) ions in a lattice
+  Why: Only weak intermolecular forces need to be overcome.
+P4. A solid is brittle, melts at a high temperature, and conducts only when melted. It is most likely...
+  A) ionic   <-- correct
+  B) molecular
+  C) metallic
+  D) a noble gas
+  Why: Those are the classic properties of an ionic lattice.
+P5. Why is diamond so hard?
+  A) Every atom is covalently bonded in a 3D network   <-- correct
+  B) It has a sea of electrons
+  C) It is made of ions
+  D) It has hydrogen bonds
+  Why: Breaking diamond means breaking many strong covalent bonds.

@@ -1,0 +1,19 @@
+Finding Order From Data
+Video 50 of 110  |  AP Chemistry  |  Lesson 5.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+When [A] doubles, the rate goes up 2 times. What is the order in A?
+  A) 1   <-- correct
+  B) 0
+  C) 2
+  D) 4
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: The AP exam loves a table of experiments. Here is the trick to crack it in seconds.
+  2. STEP 1: Find two trials where only one concentration changes. Here, from trial 1 to trial 2, A doubles.
+  3. STEP 2: See what the rate did. It went from 2 to 8. That is four times bigger.
+  4. STEP 3: Ask: 2 to what power makes 4? Two squared is 4, so the order in A is 2.
+  5. CHECK: Trial 3 agrees. Tripling A makes the rate nine times bigger, because three squared is nine.
+  6. FIND k: Now plug any trial into the rate law and solve for k. Here, k equals 200.
+  7. AP TIP: If the rate does not change at all when a concentration changes, that reactant is zero order.
+  8. REMEMBER: Pick two trials, compare the change, and find the power.

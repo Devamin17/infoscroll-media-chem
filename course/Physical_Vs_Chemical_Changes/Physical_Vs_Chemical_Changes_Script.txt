@@ -1,0 +1,51 @@
+Physical vs. Chemical Changes
+Video 40 of 110  |  AP Chemistry  |  Lesson 4.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which is a chemical change?
+  A) Iron rusting   <-- correct
+  B) Ice melting
+  C) Sugar dissolving
+  D) Water boiling
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Melting ice and burning wood both change how something looks. Only one makes something new.
+  2. PHYSICAL: In a physical change, the substance stays the same. Only its form or state changes.
+  3. EXAMPLES: Melting, boiling, dissolving sugar, and cutting paper are all physical changes.
+  4. CHEMICAL: In a chemical change, bonds inside the particles break and new bonds form, making a new substance.
+  5. EXAMPLES: Burning, rusting, and cooking are chemical changes.
+  6. GRAY AREA: Dissolving salt is a gray area. Ionic bonds break as the ions separate, but no new substance forms. On the AP exam, explain your reasoning.
+  7. AP TIP: Ask yourself: did the particles themselves change? If yes, it's chemical.
+  8. REMEMBER: Physical: same particles. Chemical: new particles.
+
+PRACTICE QUESTIONS (lesson 4.4)
+P1. When water boils, what is broken?
+  A) Forces between water molecules   <-- correct
+  B) O–H bonds
+  C) Hydrogen atoms
+  D) Nothing
+  Why: Boiling is physical: intermolecular forces are overcome.
+P2. Which is a physical change?
+  A) Cutting wood   <-- correct
+  B) Burning wood
+  C) Rusting iron
+  D) Baking bread
+  Why: The wood is still wood.
+P3. Burning methane is a chemical change because...
+  A) new substances, CO₂ and H₂O, form   <-- correct
+  B) it gets hot
+  C) it is a gas
+  D) it changes state
+  Why: Bonds break and new ones form, making new molecules.
+P4. A diagram shows A₂ and B₂ molecules turning into AB molecules. This is a...
+  A) chemical change   <-- correct
+  B) physical change
+  C) phase change
+  D) mixture
+  Why: The particles themselves changed.
+P5. Dissolving NaCl in water is called a gray area because...
+  A) ionic bonds break but no new substance forms   <-- correct
+  B) it makes a gas
+  C) it is always reversible
+  D) it creates new atoms
+  Why: It has features of both physical and chemical changes.

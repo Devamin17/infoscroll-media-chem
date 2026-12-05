@@ -1,0 +1,19 @@
+Partial Pressures
+Video 26 of 110  |  AP Chemistry  |  Lesson 3.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A mix has 3 moles of helium and 1 mole of argon at 4 atmospheres. What is the partial pressure of argon?
+  A) 1 atm   <-- correct
+  B) 3 atm
+  C) 4 atm
+  D) 0.25 atm
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: The air you breathe is a mix of gases. Each one pushes on your lungs on its own.
+  2. DALTON'S LAW: Dalton's law says the total pressure is the sum of each gas's partial pressure.
+  3. WHY: Each gas acts like it is alone, because gas particles are so far apart.
+  4. EXAMPLE: Air is about 21 percent oxygen. At 1 atmosphere, oxygen's partial pressure is about 0.21 atmospheres.
+  5. MOLE FRACTION: That percent is the mole fraction: moles of one gas divided by the total moles.
+  6. TRY IT: A tank has 2 moles of nitrogen and 1 mole of oxygen at 3 atmospheres. Oxygen's share is one third, so 1 atmosphere.
+  7. AP TIP: In particle drawings, just count. The fraction of particles is the fraction of the pressure.
+  8. REMEMBER: Add the partial pressures for the total. Use mole fraction to split it up.

@@ -1,0 +1,19 @@
+Redox and Half-Reactions
+Video 47 of 110  |  AP Chemistry  |  Lesson 4.9  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In Zn + Cu²⁺ → Zn²⁺ + Cu, which substance is reduced?
+  A) Cu²⁺   <-- correct
+  B) Zn
+  C) Zn²⁺
+  D) Cu
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Drop a zinc strip into blue copper solution. Copper metal coats the zinc, and the blue color fades.
+  2. BIG IDEA: That's a redox reaction. Oxidation is losing electrons. Reduction is gaining electrons.
+  3. OIL RIG: Remember OIL RIG: oxidation is loss, reduction is gain.
+  4. OXIDATION: Zinc loses 2 electrons and becomes a zinc ion. That's oxidation.
+  5. REDUCTION: The copper ion gains those 2 electrons and becomes copper metal. That's reduction.
+  6. BALANCE IT: Electrons lost must equal electrons gained. Add the two half reactions, and the electrons cancel.
+  7. AP TIP: Whatever gets oxidized is the reducing agent. Whatever gets reduced is the oxidizing agent.
+  8. REMEMBER: OIL RIG, and electrons lost always equal electrons gained.

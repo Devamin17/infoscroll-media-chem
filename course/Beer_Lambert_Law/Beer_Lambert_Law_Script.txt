@@ -1,0 +1,51 @@
+Beer-Lambert Law
+Video 35 of 110  |  AP Chemistry  |  Lesson 3.13  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+If the concentration of a solution doubles, its absorbance...
+  A) Doubles   <-- correct
+  B) Halves
+  C) Stays the same
+  D) Drops to zero
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: The darker a drink looks, the more dye is in it. Chemists turn that idea into a measurement.
+  2. BIG IDEA: The Beer Lambert law says absorbance equals a times b times c.
+  3. THE LETTERS: a is how strongly the substance absorbs, b is how far the light travels, and c is the concentration.
+  4. HOW IT WORKS: A spectrophotometer shines light through a sample, and measures how much gets absorbed.
+  5. THE GRAPH: Absorbance rises in a straight line with concentration. That's called a calibration curve.
+  6. FIND THE UNKNOWN: Measure an unknown's absorbance, find it on the line, and read off its concentration.
+  7. AP TIP: Pick the wavelength the sample absorbs most. And smudges or bubbles raise the absorbance, so your answer comes out too high.
+  8. REMEMBER: Absorbance is directly proportional to concentration.
+
+PRACTICE QUESTIONS (lesson 3.13)
+P1. A 0.10 M solution has absorbance 0.40. What is the absorbance of a 0.25 M solution (same cuvette)?
+  A) 1.0   <-- correct
+  B) 0.16
+  C) 0.40
+  D) 2.5
+  Why: A is proportional to c: 0.40 × (0.25 ÷ 0.10) = 1.0.
+P2. Which wavelength should you use for a Beer’s law experiment?
+  A) The one with maximum absorbance   <-- correct
+  B) The one with no absorbance
+  C) Any infrared wavelength
+  D) The shortest one available
+  Why: It gives the biggest, most sensitive signal.
+P3. Switching from a 1 cm to a 2 cm cuvette makes the absorbance...
+  A) double   <-- correct
+  B) halve
+  C) stay the same
+  D) drop to zero
+  Why: A is proportional to path length b.
+P4. On a calibration curve of A vs. c, the slope equals...
+  A) a × b   <-- correct
+  B) c
+  C) 1 ÷ a
+  D) the wavelength
+  Why: A = (ab)c, so ab is the slope.
+P5. A fingerprint on the cuvette makes the calculated concentration...
+  A) too high   <-- correct
+  B) too low
+  C) correct
+  D) zero
+  Why: The smudge absorbs extra light, raising A and the calculated c.

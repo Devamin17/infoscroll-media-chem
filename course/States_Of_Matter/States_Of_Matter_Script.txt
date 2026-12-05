@@ -1,0 +1,51 @@
+Solids, Liquids, and Gases
+Video 24 of 110  |  AP Chemistry  |  Lesson 3.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which state has a fixed volume but no fixed shape?
+  A) Solid
+  B) Liquid   <-- correct
+  C) Gas
+  D) None of them
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Ice, liquid water, and steam are all the same molecule. The only difference is how close the molecules are, and how they move.
+  2. SOLID: In a solid, particles are packed tight and only vibrate in place. It keeps its shape and volume.
+  3. LIQUID: In a liquid, particles are still close, but they slide past each other. It keeps its volume, but takes its container's shape.
+  4. GAS: In a gas, particles are far apart and zoom around. A gas fills any container.
+  5. CHANGING STATE: Melting and boiling don't break molecules apart. They only overcome the forces between molecules.
+  6. WATCH OUT: Ice is unusual. It's less dense than liquid water, because hydrogen bonds hold it in an open pattern. That's why ice floats.
+  7. AP TIP: In particle drawings, keep the molecules the same. Only change their spacing and how ordered they are.
+  8. REMEMBER: Solid: tight and still. Liquid: close and sliding. Gas: far apart and fast.
+
+PRACTICE QUESTIONS (lesson 3.3)
+P1. In which state are particles farthest apart?
+  A) Gas   <-- correct
+  B) Liquid
+  C) Solid
+  D) They are equal
+  Why: Gas particles are spread out with lots of empty space.
+P2. When water boils, what is overcome?
+  A) Hydrogen bonds between molecules   <-- correct
+  B) O–H bonds inside molecules
+  C) Protons in the nucleus
+  D) Ionic bonds
+  Why: Boiling separates whole molecules; the molecules stay intact.
+P3. Why does ice float on liquid water?
+  A) Hydrogen bonds hold ice in an open, less dense pattern   <-- correct
+  B) Ice has air bubbles only
+  C) Ice molecules are lighter
+  D) Ice is a gas
+  Why: The open hydrogen-bonded structure takes up more space than the liquid.
+P4. Which state is easiest to compress?
+  A) Gas   <-- correct
+  B) Liquid
+  C) Solid
+  D) All the same
+  Why: There is a lot of empty space between gas particles.
+P5. A solid turning straight into a gas is called...
+  A) sublimation   <-- correct
+  B) melting
+  C) condensation
+  D) freezing
+  Why: Dry ice (solid CO₂) sublimes at normal pressure.

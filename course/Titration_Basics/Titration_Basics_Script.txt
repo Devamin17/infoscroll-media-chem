@@ -1,0 +1,51 @@
+Introduction to Titration
+Video 43 of 110  |  AP Chemistry  |  Lesson 4.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In a titration, the equivalence point is when...
+  A) The moles added exactly react with the unknown   <-- correct
+  B) The buret is empty
+  C) The solution boils
+  D) The indicator is first added
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: How do you find out exactly how strong an unknown acid is? Add base, drop by drop, until it's just neutralized.
+  2. BIG IDEA: That's a titration. You add a solution of known concentration to one of unknown concentration.
+  3. THE BURET: The known solution goes in a buret, a tall tube with a valve, so you can measure exactly how much you add.
+  4. EQUIVALENCE: The equivalence point is when the moles you added exactly match what the reaction needs.
+  5. INDICATOR: An indicator changes color near that point, so you know when to stop.
+  6. EXAMPLE: If 20 milliliters of 0.1 molar sodium hydroxide neutralizes 10 milliliters of hydrochloric acid, the acid is 0.2 molar.
+  7. AP TIP: Work in moles, not volumes. Moles equals molarity times liters. Then use the mole ratio from the equation.
+  8. REMEMBER: At the equivalence point, the moles react in exactly the right ratio.
+
+PRACTICE QUESTIONS (lesson 4.6)
+P1. 25.0 mL of HCl is neutralized by 20.0 mL of 0.100 M NaOH. What is the HCl concentration?
+  A) 0.0800 M   <-- correct
+  B) 0.125 M
+  C) 0.100 M
+  D) 0.200 M
+  Why: mol NaOH = 0.0200 × 0.100 = 0.00200 = mol HCl; 0.00200 ÷ 0.0250 = 0.0800 M.
+P2. How many moles of NaOH are in 15.0 mL of 0.200 M NaOH?
+  A) 0.00300 mol   <-- correct
+  B) 3.00 mol
+  C) 0.0133 mol
+  D) 0.300 mol
+  Why: 0.0150 L × 0.200 M = 0.00300 mol.
+P3. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. How many moles of NaOH react with 0.010 mol H₂SO₄?
+  A) 0.020 mol   <-- correct
+  B) 0.010 mol
+  C) 0.0050 mol
+  D) 0.040 mol
+  Why: The ratio is 1 : 2.
+P4. You add too much base and overshoot the end point. The calculated acid concentration will be...
+  A) too high   <-- correct
+  B) too low
+  C) correct
+  D) zero
+  Why: You record extra moles of base, so you think there was more acid.
+P5. What does an indicator do in a titration?
+  A) Changes color near the equivalence point   <-- correct
+  B) Speeds up the reaction
+  C) Neutralizes the acid
+  D) Measures volume
+  Why: The color change tells you when to stop.

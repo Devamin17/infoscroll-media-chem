@@ -1,0 +1,51 @@
+Oxidation Numbers
+Video 46 of 110  |  AP Chemistry  |  Lesson 4.9  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the oxidation number of carbon in CO₂?
+  A) +4   <-- correct
+  B) −4
+  C) +2
+  D) 0
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: To track electrons in a reaction, chemists give every atom a number. It's like keeping score.
+  2. BIG IDEA: That number is the oxidation number. It's the charge an atom would have if all its bonds were ionic.
+  3. THE RULES: An element by itself is zero. A simple ion equals its charge. Oxygen is usually minus 2, and hydrogen is usually plus 1.
+  4. ADD IT UP: In a neutral compound, the numbers add up to zero. In an ion, they add up to the ion's charge.
+  5. EXAMPLE: In CO2, each oxygen is minus 2. So carbon must be plus 4.
+  6. EXAMPLE: In sulfate, SO4 2 minus, four oxygens make minus 8. So sulfur is plus 6, giving a total of minus 2.
+  7. AP TIP: If an oxidation number goes up, electrons were lost. If it goes down, electrons were gained.
+  8. REMEMBER: Zero for elements, oxygen minus 2, hydrogen plus 1, and everything adds up to the charge.
+
+PRACTICE QUESTIONS (lesson 4.9)
+P1. What is the oxidation number of Mn in MnO₄⁻?
+  A) +7   <-- correct
+  B) +8
+  C) +6
+  D) −1
+  Why: Mn + 4(−2) = −1, so Mn = +7.
+P2. What is the oxidation number of Cl in Cl₂?
+  A) 0   <-- correct
+  B) −1
+  C) +1
+  D) −2
+  Why: An element by itself is always 0.
+P3. In Zn + Cu²⁺ → Zn²⁺ + Cu, which substance is oxidized?
+  A) Zn   <-- correct
+  B) Cu²⁺
+  C) Zn²⁺
+  D) Cu
+  Why: Zn goes from 0 to +2: it loses electrons.
+P4. In Zn + Cu²⁺ → Zn²⁺ + Cu, what is the oxidizing agent?
+  A) Cu²⁺   <-- correct
+  B) Zn
+  C) Zn²⁺
+  D) Cu
+  Why: Cu²⁺ takes electrons from zinc and gets reduced.
+P5. What is the oxidation number of N in NH₃?
+  A) −3   <-- correct
+  B) +3
+  C) 0
+  D) +5
+  Why: N + 3(+1) = 0, so N = −3.

@@ -1,0 +1,51 @@
+Inside the Atom
+Video 6 of 110  |  AP Chemistry  |  Lesson 1.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which electron is held most tightly?
+  A) One far from the nucleus
+  B) One close to a nucleus with many protons   <-- correct
+  C) One in an outer shell
+  D) Every electron is held the same
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: An atom is almost all empty space. So what holds it together?
+  2. BIG IDEA: An atom has a tiny nucleus of protons and neutrons, with electrons moving around it.
+  3. HOW IT WORKS: Protons are positive, and electrons are negative. Opposite charges pull on each other.
+  4. COULOMB'S LAW: This pull follows Coulomb's law. More charge means a stronger pull. More distance means a weaker pull.
+  5. SHELLS: Electrons sit in shells. Close ones are held tightly. Far ones are held loosely.
+  6. WATCH OUT: The number of protons decides the element. Change it, and you have a whole new element.
+  7. AP TIP: When the AP exam asks you to explain why, the answer is often Coulomb's law: charge and distance.
+  8. REMEMBER: Positive nucleus, negative electrons, and the pull between them explains most of chemistry.
+
+PRACTICE QUESTIONS (lesson 1.5)
+P1. A neutral sodium-23 atom (atomic number 11) has...
+  A) 11 protons, 12 neutrons, 11 electrons   <-- correct
+  B) 11 protons, 11 neutrons, 12 electrons
+  C) 12 protons, 11 neutrons, 12 electrons
+  D) 23 protons, 11 neutrons, 23 electrons
+  Why: Protons = atomic number = 11. Neutrons = 23 − 11 = 12. Neutral, so electrons = 11.
+P2. By Coulomb’s law, the attraction between a nucleus and an electron gets stronger when...
+  A) charges are larger and closer together   <-- correct
+  B) charges are smaller and farther apart
+  C) the atom has more neutrons
+  D) the electron moves faster
+  Why: Force grows with charge and shrinks with distance.
+P3. What is the electron configuration of oxygen (8 electrons)?
+  A) 1s² 2s² 2p⁴   <-- correct
+  B) 1s² 2s² 2p⁶
+  C) 1s² 2p⁶
+  D) 1s² 2s⁴ 2p²
+  Why: Fill 1s (2), 2s (2), then 4 more go into 2p.
+P4. How many valence electrons does phosphorus (1s² 2s² 2p⁶ 3s² 3p³) have?
+  A) 3
+  B) 5   <-- correct
+  C) 15
+  D) 2
+  Why: Valence electrons are in the outer shell (n = 3): 3s² 3p³ = 5.
+P5. Which configuration belongs to Mg²⁺?
+  A) 1s² 2s² 2p⁶   <-- correct
+  B) 1s² 2s² 2p⁶ 3s²
+  C) 1s² 2s² 2p⁶ 3s¹
+  D) 1s² 2s² 2p⁶ 3s² 3p²
+  Why: Mg loses its two 3s electrons, leaving the neon setup.

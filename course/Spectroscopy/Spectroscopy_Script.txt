@@ -1,0 +1,51 @@
+Spectroscopy and Light
+Video 33 of 110  |  AP Chemistry  |  Lesson 3.11  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which type of light makes chemical bonds vibrate?
+  A) Infrared   <-- correct
+  B) Microwave
+  C) Ultraviolet
+  D) Radio
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Your microwave heats food by making water molecules spin.
+  2. BIG IDEA: Different kinds of light do different things to molecules, depending on how much energy they carry.
+  3. MICROWAVES: Microwaves have low energy. They make molecules rotate.
+  4. INFRARED: Infrared light is a bit stronger. It makes bonds stretch and bend, like springs.
+  5. UV AND VISIBLE: Visible and ultraviolet light have even more energy. They push electrons up to higher energy levels.
+  6. REAL LIFE: That is why sunlight can give you a sunburn. UV light has enough energy to damage molecules in your skin.
+  7. AP TIP: Memorize the match. Microwaves rotate, infrared vibrates, and UV or visible light moves electrons.
+  8. REMEMBER: From low energy to high: spin, shake, jump.
+
+PRACTICE QUESTIONS (lesson 3.11)
+P1. Microwave radiation mainly causes molecules to...
+  A) rotate   <-- correct
+  B) vibrate
+  C) lose electrons
+  D) split apart
+  Why: Microwaves have just enough energy to change rotation.
+P2. UV and visible light cause...
+  A) electrons to move to higher energy levels   <-- correct
+  B) molecules to rotate
+  C) nuclei to split
+  D) bonds to vibrate only
+  Why: Their higher energy matches electronic transitions.
+P3. Which type of light has the most energy?
+  A) Ultraviolet   <-- correct
+  B) Infrared
+  C) Visible
+  D) Microwave
+  Why: UV has the shortest wavelength of these, so the highest energy.
+P4. Infrared spectroscopy is used to identify...
+  A) types of bonds in a molecule   <-- correct
+  B) the number of protons
+  C) the mass of a nucleus
+  D) the color of a solution
+  Why: Each bond type vibrates at its own IR frequencies.
+P5. A blue solution looks blue because it...
+  A) absorbs some visible light and lets blue pass   <-- correct
+  B) gives off blue light on its own
+  C) absorbs only blue light
+  D) absorbs infrared
+  Why: We see the colors that are not absorbed.

@@ -1,0 +1,51 @@
+Stoichiometry: Mole Ratios
+Video 41 of 110  |  AP Chemistry  |  Lesson 4.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In N₂ + 3 H₂ → 2 NH₃, how many moles of NH₃ come from 3 moles of N₂?
+  A) 6   <-- correct
+  B) 3
+  C) 2
+  D) 9
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A recipe says 2 eggs for every cup of flour. A balanced equation works the same way, just with moles.
+  2. BIG IDEA: The coefficients give you the mole ratio between any two chemicals in the reaction.
+  3. EXAMPLE: In this reaction, 2 moles of hydrogen make 2 moles of water.
+  4. THE PATH: The path is always the same: grams to moles, moles to moles, then moles back to grams.
+  5. TRY IT: How much water comes from 4 grams of hydrogen? First, 4 grams of H2 is 2 moles.
+  6. FINISH: The ratio is 1 to 1, so you get 2 moles of water. That is 36 grams.
+  7. WATCH OUT: Never put grams into the ratio. Coefficients compare moles, not mass.
+  8. REMEMBER: Grams to moles, use the ratio, then moles to grams.
+
+PRACTICE QUESTIONS (lesson 4.5)
+P1. CH₄ + 2O₂ → CO₂ + 2H₂O. How many moles of O₂ burn 2 mol of CH₄?
+  A) 4   <-- correct
+  B) 2
+  C) 1
+  D) 8
+  Why: The ratio is 1 CH₄ : 2 O₂, so 2 mol CH₄ needs 4 mol O₂.
+P2. How many grams of CO₂ form when 16.0 g of CH₄ burns completely? (CH₄ = 16.0, CO₂ = 44.0 g/mol)
+  A) 44.0 g   <-- correct
+  B) 16.0 g
+  C) 22.0 g
+  D) 88.0 g
+  Why: 16.0 g CH₄ = 1.00 mol → 1.00 mol CO₂ = 44.0 g.
+P3. For 2H₂ + O₂ → 2H₂O, you start with 2 mol H₂ and 2 mol O₂. Which runs out first?
+  A) H₂   <-- correct
+  B) O₂
+  C) Both at once
+  D) Neither
+  Why: 2 mol H₂ only needs 1 mol O₂, so H₂ is limiting.
+P4. In the question above, how many moles of water form?
+  A) 2   <-- correct
+  B) 4
+  C) 1
+  D) 3
+  Why: The limiting 2 mol H₂ makes 2 mol H₂O.
+P5. The most product you could make is 50 g, but you got 40 g. What is the percent yield?
+  A) 80%   <-- correct
+  B) 125%
+  C) 40%
+  D) 90%
+  Why: 40 ÷ 50 × 100 = 80%.

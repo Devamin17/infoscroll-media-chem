@@ -1,0 +1,51 @@
+Metals and Alloys
+Video 15 of 110  |  AP Chemistry  |  Lesson 2.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Steel is iron with small carbon atoms in the gaps. What type of alloy is it?
+  A) Interstitial   <-- correct
+  B) Substitutional
+  C) Ionic
+  D) Covalent network
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Why can you bend a paper clip, but not a salt crystal?
+  2. BIG IDEA: In a metal, positive ions sit in a lattice, inside a sea of loose electrons.
+  3. CONDUCTS: Those free electrons let metals carry electricity and heat really well.
+  4. BENDS: When layers slide, the sea of electrons moves right along with them. So the metal bends instead of breaking.
+  5. SUBSTITUTIONAL: An alloy is a mix of metals. In a substitutional alloy, atoms of similar size swap places, like copper and zinc in brass.
+  6. INTERSTITIAL: In an interstitial alloy, small atoms fill the gaps between big ones, like carbon in iron, which makes steel.
+  7. AP TIP: Interstitial alloys are usually stronger and harder to bend, because the small atoms block the layers from sliding.
+  8. REMEMBER: A sea of electrons lets metals conduct and bend. Alloys either swap atoms, or fill the gaps.
+
+PRACTICE QUESTIONS (lesson 2.4)
+P1. Metals can be hammered into sheets because...
+  A) the electron sea lets layers slide without breaking bonds   <-- correct
+  B) their ions repel when shifted
+  C) they have no bonds
+  D) they are made of molecules
+  Why: Delocalized electrons keep holding the ions together as layers move.
+P2. Brass is copper and zinc, two atoms of similar size. It is a...
+  A) substitutional alloy   <-- correct
+  B) interstitial alloy
+  C) ionic solid
+  D) molecular solid
+  Why: Similar-sized atoms replace each other in the lattice.
+P3. Why is steel harder than pure iron?
+  A) Carbon atoms in the gaps block layers from sliding   <-- correct
+  B) Steel has no electrons
+  C) Steel is an ionic solid
+  D) Carbon makes iron atoms bigger
+  Why: Interstitial carbon atoms pin the layers in place.
+P4. What carries electric current in a metal?
+  A) Delocalized electrons   <-- correct
+  B) Moving ions
+  C) Protons
+  D) Neutrons
+  Why: The free valence electrons move through the lattice.
+P5. Which property is NOT typical of metals?
+  A) Brittle   <-- correct
+  B) Shiny
+  C) Conducts heat
+  D) Malleable
+  Why: Metals bend; brittleness is typical of ionic solids.

@@ -1,0 +1,51 @@
+VALENCE ELECTRONS AND IONS
+Video 11 of 110  |  AP Chemistry  |  Lesson 1.8  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the formula of the compound made from calcium and oxygen?
+  A) CaO   <-- correct
+  B) CaO₂
+  C) Ca₂O
+  D) Ca₂O₃
+
+VOICEOVER (one line per caption beat)
+  1. NOTE: Sodium is a metal that reacts wildly with water. Chlorine is a toxic gas. Together, they make table salt.
+  2. BIG IDEA: It all comes down to valence electrons, the electrons in an atom's outer shell.
+  3. SODIUM: Sodium has one valence electron. It gives it away easily and becomes a positive ion.
+  4. CHLORINE: Chlorine has seven. It grabs one more and becomes a negative ion.
+  5. WHY: Now each one has the same electron setup as a noble gas, which is very stable.
+  6. BALANCE IT: Charges must add up to zero. Magnesium makes a 2 plus ion, so it pairs with two chlorides: MgCl2.
+  7. AP TIP: Use the group number. Group 1 makes plus 1, group 2 makes plus 2, group 16 makes minus 2, and group 17 makes minus 1.
+  8. REMEMBER: Metals lose electrons, nonmetals gain them, and the charges always balance.
+
+PRACTICE QUESTIONS (lesson 1.8)
+P1. What ion does aluminum usually form?
+  A) Al⁺
+  B) Al²⁺
+  C) Al³⁺   <-- correct
+  D) Al³⁻
+  Why: Aluminum has 3 valence electrons and loses them all.
+P2. What is the formula of aluminum oxide?
+  A) AlO
+  B) Al₂O₃   <-- correct
+  C) Al₃O₂
+  D) AlO₃
+  Why: Al³⁺ and O²⁻: two Al (+6) balance three O (−6).
+P3. Which ion has the same electron setup as neon?
+  A) Na⁺   <-- correct
+  B) K⁺
+  C) Cl⁻
+  D) Ca²⁺
+  Why: Na⁺ has 10 electrons, just like neon.
+P4. How many valence electrons does sulfur have?
+  A) 2
+  B) 4
+  C) 6   <-- correct
+  D) 16
+  Why: Sulfur is in group 16: 3s² 3p⁴ = 6 valence electrons.
+P5. What is the formula of magnesium nitride? (nitride is N³⁻)
+  A) MgN
+  B) Mg₂N₃
+  C) Mg₃N₂   <-- correct
+  D) MgN₂
+  Why: Three Mg²⁺ (+6) balance two N³⁻ (−6).

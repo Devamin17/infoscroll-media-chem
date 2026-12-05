@@ -1,0 +1,51 @@
+Atomic Radius Trend
+Video 9 of 110  |  AP Chemistry  |  Lesson 1.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which atom is the largest?
+  A) Lithium
+  B) Sodium
+  C) Potassium
+  D) Cesium   <-- correct
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Why is a cesium atom so much bigger than a fluorine atom?
+  2. BIG IDEA: Two things set the size of an atom: how many shells it has, and how hard the nucleus pulls.
+  3. DOWN A GROUP: Going down a group, atoms add shells. More shells means a bigger atom.
+  4. ACROSS A PERIOD: Going across a period, atoms add protons but stay in the same shell. The stronger pull makes them smaller.
+  5. THE REASON: That pull is called effective nuclear charge. It is the pull an outer electron really feels.
+  6. IONS: Ions change size too. Positive ions shrink when they lose electrons. Negative ions grow when they gain them.
+  7. AP TIP: So the biggest atoms are at the bottom left, and the smallest are at the top right.
+  8. REMEMBER: Down a group, bigger. Across a period, smaller.
+
+PRACTICE QUESTIONS (lesson 1.7)
+P1. Which atom has the smallest radius?
+  A) Li
+  B) C
+  C) O
+  D) F   <-- correct
+  Why: All are in period 2. Fluorine has the most protons pulling on the same shell.
+P2. Why does atomic radius decrease across period 2?
+  A) More protons pull the same shell in tighter   <-- correct
+  B) Atoms lose shells
+  C) Neutrons push electrons inward
+  D) Electrons get heavier
+  Why: Effective nuclear charge rises while the shell stays the same.
+P3. Which has the highest first ionization energy?
+  A) Na
+  B) Mg
+  C) Cl
+  D) Ar   <-- correct
+  Why: Ionization energy rises across a period; argon is at the right end.
+P4. Which is larger, Cl or Cl⁻?
+  A) Cl⁻, because the extra electron adds repulsion   <-- correct
+  B) Cl, because it has more protons
+  C) They are the same size
+  D) Cl⁻, because it has more protons
+  Why: Same protons, one more electron: more electron repulsion spreads the cloud out.
+P5. Electronegativity generally increases...
+  A) up and to the right   <-- correct
+  B) down and to the left
+  C) down a group only
+  D) it does not change
+  Why: Smaller atoms with higher effective nuclear charge pull shared electrons harder.

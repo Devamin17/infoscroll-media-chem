@@ -1,0 +1,19 @@
+Hybridization and Pi Bonds
+Video 20 of 110  |  AP Chemistry  |  Lesson 2.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+How many pi bonds are in a triple bond?
+  A) 0
+  B) 1
+  C) 2   <-- correct
+  D) 3
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A single bond is just one kind of bond. But a double bond is made of two different kinds.
+  2. SIGMA: The first bond between two atoms is a sigma bond. It sits right on the line between the two nuclei.
+  3. PI: Any extra bonds are pi bonds. A double bond is one sigma and one pi. A triple bond is one sigma and two pi.
+  4. HYBRIDIZATION: Hybridization matches the number of electron groups. Two groups is sp. Three is sp2. Four is sp3.
+  5. EXAMPLE: In ethene, each carbon has three groups. So each carbon is sp2, joined by a double bond.
+  6. POLARITY: Shape decides polarity. CO2 has polar bonds, but they point opposite ways and cancel. So the molecule is nonpolar.
+  7. AP TIP: Water's bond pulls don't cancel, because the molecule is bent. So water is polar.
+  8. REMEMBER: Count groups for hybridization, count extra bonds for pi bonds, and check the shape for polarity.

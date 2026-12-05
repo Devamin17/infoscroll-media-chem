@@ -1,0 +1,51 @@
+Net Ionic Equations
+Video 37 of 110  |  AP Chemistry  |  Lesson 4.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+When AgNO₃ and NaCl react, which ions are spectators?
+  A) Na⁺ and NO₃⁻   <-- correct
+  B) Ag⁺ and Cl⁻
+  C) Ag⁺ and Na⁺
+  D) All four ions
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Mix two clear solutions, and a solid suddenly appears. But most of the ions didn't do anything.
+  2. BIG IDEA: Strong electrolytes, like soluble salts, strong acids, and strong bases, split into ions in water.
+  3. EXAMPLE: Mix silver nitrate and sodium chloride. Solid silver chloride forms.
+  4. SPLIT IT: Write every dissolved strong electrolyte as separate ions.
+  5. SPECTATORS: Sodium and nitrate ions show up on both sides, unchanged. They're spectator ions. Cross them out.
+  6. NET IONIC: What's left is the net ionic equation: silver ion plus chloride ion makes solid silver chloride.
+  7. AP TIP: Never split solids, liquids, gases, or weak acids into ions. Only split dissolved strong electrolytes.
+  8. REMEMBER: Split the strong electrolytes, cross out the spectators, and keep what reacts.
+
+PRACTICE QUESTIONS (lesson 4.2)
+P1. What is the net ionic equation for HCl(aq) + NaOH(aq)?
+  A) H⁺ + OH⁻ → H₂O   <-- correct
+  B) Na⁺ + Cl⁻ → NaCl
+  C) HCl + NaOH → NaCl + H₂O
+  D) H⁺ + Cl⁻ → HCl
+  Why: Na⁺ and Cl⁻ are spectators; H⁺ and OH⁻ make water.
+P2. Which substance is written as separate ions in a net ionic equation?
+  A) KNO₃(aq)   <-- correct
+  B) AgCl(s)
+  C) H₂O(l)
+  D) CO₂(g)
+  Why: Dissolved soluble salts are strong electrolytes.
+P3. BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq). The spectator ions are...
+  A) Na⁺ and Cl⁻   <-- correct
+  B) Ba²⁺ and SO₄²⁻
+  C) Ba²⁺ and Cl⁻
+  D) none
+  Why: Na⁺ and Cl⁻ stay dissolved on both sides.
+P4. Which ion makes a compound always soluble in water?
+  A) NO₃⁻   <-- correct
+  B) SO₄²⁻
+  C) CO₃²⁻
+  D) OH⁻
+  Why: All nitrates are soluble.
+P5. What is the net ionic equation for Pb(NO₃)₂(aq) + 2KI(aq)?
+  A) Pb²⁺ + 2I⁻ → PbI₂(s)   <-- correct
+  B) K⁺ + NO₃⁻ → KNO₃
+  C) Pb + I₂ → PbI₂
+  D) Pb²⁺ + 2NO₃⁻ → Pb(NO₃)₂
+  Why: K⁺ and NO₃⁻ are spectators; lead and iodide make solid PbI₂.

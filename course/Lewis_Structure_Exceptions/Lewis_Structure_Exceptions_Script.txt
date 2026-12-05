@@ -1,0 +1,19 @@
+Lewis Structure Exceptions
+Video 17 of 110  |  AP Chemistry  |  Lesson 2.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which atom can have more than 8 electrons around it?
+  A) Sulfur   <-- correct
+  B) Carbon
+  C) Nitrogen
+  D) Oxygen
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: The octet rule says atoms want 8 electrons around them. But some molecules break that rule.
+  2. TOO FEW: Boron is fine with just 6. In BF3, boron makes three bonds and stops.
+  3. SMALL ATOMS: Hydrogen only ever holds 2 electrons, and beryllium is often fine with 4.
+  4. TOO MANY: Atoms in period 3 and below can hold more than 8. In SF6, sulfur has 12 electrons around it.
+  5. EXAMPLE: Phosphorus does it too. PCl5 has five bonds, so phosphorus holds 10 electrons.
+  6. ODD ONES: Some molecules have an odd number of electrons, so one is left unpaired. Nitrogen monoxide is an example.
+  7. AP TIP: Only atoms in period 3 or lower can expand their octet. Carbon, nitrogen, oxygen, and fluorine never do.
+  8. REMEMBER: Boron can have fewer. Period 3 and down can have more. Odd counts leave one electron alone.

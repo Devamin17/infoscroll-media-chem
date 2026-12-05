@@ -1,0 +1,51 @@
+Rate Laws
+Video 49 of 110  |  AP Chemistry  |  Lesson 5.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In rate = k[A]²[B], what happens to the rate if [A] doubles?
+  A) It becomes 4 times faster   <-- correct
+  B) It doubles
+  C) It stays the same
+  D) It is cut in half
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Double one chemical and the reaction goes twice as fast. Double another, and nothing happens. Why?
+  2. BIG IDEA: A rate law shows how the rate depends on each concentration. It looks like this.
+  3. THE PARTS: k is the rate constant. The small numbers m and n are the orders. Square brackets mean concentration in molar.
+  4. ORDERS: Zero order: doubling does nothing. First order: doubling doubles the rate. Second order: doubling makes it four times faster.
+  5. OVERALL: Add the orders to get the overall order. Here, 1 plus 2 makes it third order overall.
+  6. WATCH OUT: The orders come from experiments, not from the balanced equation's coefficients.
+  7. AP TIP: Temperature changes k. Concentration does not. A hotter reaction has a bigger k.
+  8. REMEMBER: Rate equals k times each concentration raised to its order.
+
+PRACTICE QUESTIONS (lesson 5.2)
+P1. What is the overall order of rate = k[A][B]²?
+  A) 3   <-- correct
+  B) 2
+  C) 1
+  D) 4
+  Why: 1 + 2 = 3.
+P2. For rate = k[X]⁰, tripling [X] makes the rate...
+  A) stay the same   <-- correct
+  B) triple
+  C) 9 times faster
+  D) one third as fast
+  Why: Anything to the zero power is 1.
+P3. How are reaction orders found?
+  A) From experimental data   <-- correct
+  B) From the coefficients of the balanced equation
+  C) From the molar masses
+  D) From the color change
+  Why: Only experiments show how rate depends on concentration (unless the step is elementary).
+P4. Which change makes the rate constant k larger?
+  A) Raising the temperature   <-- correct
+  B) Adding more reactant
+  C) Using a bigger flask
+  D) Removing product
+  Why: k depends on temperature (and catalysts), not on concentration.
+P5. For rate = k[A], what are the units of k?
+  A) 1/s   <-- correct
+  B) M/s
+  C) 1/(M·s)
+  D) M
+  Why: k = rate / [A] = (M/s) / M = 1/s.

@@ -1,0 +1,51 @@
+Reactions and Balancing Equations
+Video 36 of 110  |  AP Chemistry  |  Lesson 4.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which is the balanced equation for making water?
+  A) 2 H₂ + O₂ → 2 H₂O   <-- correct
+  B) H₂ + O₂ → H₂O
+  C) H₂ + O₂ → H₂O₂
+  D) 2 H + O → H₂O
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Burning a match, rusting a nail, and baking a cake are all chemical reactions. How can you tell?
+  2. BIG IDEA: A chemical reaction makes new substances. Atoms rearrange, but none are created or destroyed.
+  3. CLUES: Clues include a gas forming, a color change, a solid appearing, or heat and light given off.
+  4. BALANCING: Because atoms are never lost, equations must be balanced. The same atoms must show up on both sides.
+  5. EXAMPLE: Hydrogen plus oxygen makes water. Balanced, it is 2 H2 plus O2 makes 2 H2O.
+  6. WATCH OUT: Only change the big numbers in front, called coefficients. Never change the small subscripts.
+  7. AP TIP: Clues aren't proof. Boiling water makes bubbles too, and that is not a reaction.
+  8. REMEMBER: New substances mean a reaction, and the atoms on both sides must match.
+
+PRACTICE QUESTIONS (lesson 4.1)
+P1. Balance: __Al + __O₂ → __Al₂O₃
+  A) 4, 3, 2   <-- correct
+  B) 2, 3, 1
+  C) 1, 1, 1
+  D) 4, 2, 3
+  Why: 4 Al and 6 O on each side: 4Al + 3O₂ → 2Al₂O₃.
+P2. Which is evidence of a chemical change?
+  A) A gas forms when two solutions mix   <-- correct
+  B) Ice melts
+  C) Sugar dissolves
+  D) Paper is cut
+  Why: A new gas means a new substance formed.
+P3. When balancing an equation, you may change...
+  A) coefficients only   <-- correct
+  B) subscripts only
+  C) both
+  D) neither
+  Why: Changing subscripts would change the substance itself.
+P4. In CH₄ + 2O₂ → CO₂ + 2H₂O, how many oxygen atoms are on each side?
+  A) 4   <-- correct
+  B) 2
+  C) 3
+  D) 6
+  Why: Left: 2 × 2 = 4. Right: 2 + 2 × 1 = 4.
+P5. The law of conservation of mass says...
+  A) total mass of products equals total mass of reactants   <-- correct
+  B) products are always heavier
+  C) gases have no mass
+  D) mass is lost as heat
+  Why: Atoms are rearranged, never created or destroyed.

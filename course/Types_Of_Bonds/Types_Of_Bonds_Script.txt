@@ -1,0 +1,51 @@
+Types of Chemical Bonds
+Video 12 of 110  |  AP Chemistry  |  Lesson 2.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which compound has ionic bonds?
+  A) KCl   <-- correct
+  B) CO₂
+  C) H₂O
+  D) CH₄
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Salt shatters, copper bends, and sugar melts in a pan. It all depends on how their atoms are bonded.
+  2. BIG IDEA: There are three main kinds of bonds: ionic, covalent, and metallic.
+  3. IONIC: Ionic bonds form between a metal and a nonmetal. One atom gives up electrons, and the other takes them.
+  4. COVALENT: Covalent bonds form between nonmetals. Instead of giving electrons away, they share them.
+  5. POLAR: If one atom pulls harder on the shared electrons, the bond is polar. In HCl, chlorine pulls harder.
+  6. METALLIC: In metals, the outer electrons drift freely between all the atoms, like a sea of electrons.
+  7. AP TIP: Use electronegativity difference. A big difference means ionic. A small one, polar covalent. Zero means nonpolar.
+  8. REMEMBER: Metal plus nonmetal: ionic. Nonmetals only: covalent. Metal with metal: metallic.
+
+PRACTICE QUESTIONS (lesson 2.1)
+P1. Which bond is the most polar?
+  A) H–H
+  B) C–H
+  C) H–Cl
+  D) H–F   <-- correct
+  Why: Fluorine is the most electronegative element, so the H–F bond has the biggest difference.
+P2. A bond between two identical atoms is...
+  A) nonpolar covalent   <-- correct
+  B) polar covalent
+  C) ionic
+  D) metallic
+  Why: Same atoms pull equally, so electrons are shared evenly.
+P3. Which pair most likely forms an ionic compound?
+  A) Mg and O   <-- correct
+  B) C and O
+  C) N and H
+  D) Cu and Zn
+  Why: Magnesium is a metal and oxygen is a nonmetal.
+P4. In a polar covalent bond, electrons are...
+  A) shared unequally   <-- correct
+  B) shared equally
+  C) fully transferred
+  D) free to move through the solid
+  Why: The more electronegative atom pulls the shared pair closer.
+P5. Metals conduct electricity because...
+  A) their valence electrons can move freely   <-- correct
+  B) they contain ions that dissolve
+  C) they share electrons in pairs
+  D) they have no electrons
+  Why: The delocalized “sea” of electrons can flow when a voltage is applied.

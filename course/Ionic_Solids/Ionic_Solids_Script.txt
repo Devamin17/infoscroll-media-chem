@@ -1,0 +1,51 @@
+Structure of Ionic Solids
+Video 14 of 110  |  AP Chemistry  |  Lesson 2.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Which has the higher melting point?
+  A) MgO, with 2 plus and 2 minus ions   <-- correct
+  B) NaCl, with 1 plus and 1 minus ions
+  C) They are the same
+  D) Neither one melts
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Hit a salt crystal with a hammer, and it shatters instead of bending. Why?
+  2. BIG IDEA: An ionic solid is a lattice: positive and negative ions packed in a repeating pattern.
+  3. HOW IT WORKS: Every ion is surrounded by ions of the opposite charge, so the whole crystal holds together tightly.
+  4. CRACK!: Strike it, and a layer shifts. Now like charges line up and push each other apart. Crack.
+  5. MELTING POINT: Stronger attraction means a higher melting point. Bigger charges and smaller ions pull harder.
+  6. WATCH OUT: Solid salt doesn't conduct electricity, because its ions are stuck. Melt it or dissolve it, and it does.
+  7. AP TIP: To compare ionic solids, check the charges first, then the ion sizes. Charge usually matters more.
+  8. REMEMBER: Ionic solids are hard, brittle, and high melting, and they conduct only when their ions can move.
+
+PRACTICE QUESTIONS (lesson 2.3)
+P1. Why are ionic solids brittle?
+  A) A shift lines up like charges, which repel   <-- correct
+  B) Their electrons are free to move
+  C) They have weak bonds
+  D) They contain water
+  Why: When a layer slides, + meets + and − meets −, and the crystal splits.
+P2. When does NaCl conduct electricity?
+  A) When melted or dissolved   <-- correct
+  B) Only as a solid
+  C) Never
+  D) Only when cold
+  Why: Ions must be free to move to carry current.
+P3. Which has stronger ionic attractions, NaF or NaCl?
+  A) NaF, because F⁻ is smaller   <-- correct
+  B) NaCl, because Cl⁻ is bigger
+  C) They are equal
+  D) NaCl, because Cl has more protons
+  Why: Same charges, but the smaller F⁻ sits closer to Na⁺, so the pull is stronger.
+P4. Which compound has the strongest ionic attractions?
+  A) MgO   <-- correct
+  B) NaCl
+  C) KBr
+  D) KI
+  Why: MgO has 2+ and 2− ions, and both ions are small.
+P5. In an ionic lattice, each ion is surrounded by...
+  A) ions of the opposite charge   <-- correct
+  B) ions of the same charge
+  C) neutral atoms
+  D) free electrons
+  Why: Alternating charges maximize attraction and minimize repulsion.

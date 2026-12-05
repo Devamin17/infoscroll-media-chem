@@ -1,0 +1,51 @@
+The Ideal Gas Law
+Video 25 of 110  |  AP Chemistry  |  Lesson 3.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+You double the kelvin temperature of a gas in a sealed, rigid container. The pressure...
+  A) Doubles   <-- correct
+  B) Halves
+  C) Stays the same
+  D) Quadruples
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Squeeze a balloon, heat it, or blow in more air. One equation predicts all of it.
+  2. BIG IDEA: It is the ideal gas law: P V equals n R T.
+  3. THE LETTERS: P is pressure, V is volume, n is moles, T is temperature in kelvin, and R is a constant.
+  4. HOW IT WORKS: More moles or more heat means more pressure. Squeeze the volume smaller, and the pressure goes up too.
+  5. EXAMPLE: How many moles of gas are in 22.4 liters at 1 atmosphere and 273 kelvin? Exactly 1.
+  6. WATCH OUT: Always use kelvin. Add 273 to the Celsius temperature. Using Celsius is the most common mistake.
+  7. AP TIP: Match R to your units. With atmospheres and liters, R is 0.08206.
+  8. REMEMBER: P V equals n R T, and temperature is always in kelvin.
+
+PRACTICE QUESTIONS (lesson 3.4)
+P1. How many moles of gas are in 2.0 L at 1.0 atm and 300 K? (R = 0.08206)
+  A) 0.081 mol   <-- correct
+  B) 0.81 mol
+  C) 12 mol
+  D) 49 mol
+  Why: n = PV/RT = (1.0)(2.0)/(0.08206 × 300) ≈ 0.081 mol.
+P2. What is 25 °C in kelvin?
+  A) 298 K   <-- correct
+  B) 248 K
+  C) 25 K
+  D) −248 K
+  Why: Add 273: 25 + 273 = 298 K.
+P3. At constant moles and temperature, halving the volume makes the pressure...
+  A) double   <-- correct
+  B) halve
+  C) stay the same
+  D) drop to zero
+  Why: P and V are inversely related when n and T are fixed.
+P4. At the same temperature and pressure, which gas is densest?
+  A) CO₂   <-- correct
+  B) He
+  C) N₂
+  D) O₂
+  Why: Equal volumes hold equal moles, so the heaviest molar mass (CO₂, 44 g/mol) is densest.
+P5. A gas is heated from 200 K to 400 K at constant pressure. Its volume...
+  A) doubles   <-- correct
+  B) halves
+  C) stays the same
+  D) quadruples
+  Why: V is proportional to kelvin temperature when P and n are fixed.
