@@ -1,0 +1,51 @@
+ICE Tables
+Video 77 of 110  |  AP Chemistry  |  Lesson 7.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In an ICE table for N₂ + 3H₂ ⇌ 2NH₃, if N₂ changes by −x, H₂ changes by...
+  A) −3x   <-- correct
+  B) +3x
+  C) −x
+  D) +2x
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: You know the starting amounts and K. What will the amounts be at equilibrium? Make an ICE table.
+  2. I: I is initial. Write the starting concentrations.
+  3. C: C is change. Use x and the coefficients. A loses x, so B gains 2x.
+  4. E: E is equilibrium. Add the rows: 1 minus x, and 2x.
+  5. SOLVE: Plug the E row into K, and solve for x.
+  6. EXAMPLE: Simple case. For A making B with K equal to 4, and A starting at 1.0 molar: x over 1 minus x is 4, so x is 0.80.
+  7. AP TIP: Only put molar concentrations in an ICE table, and always use the coefficients in the change row.
+  8. REMEMBER: Initial, change, equilibrium. Then plug into K.
+
+PRACTICE QUESTIONS (lesson 7.7)
+P1. What do the letters in ICE stand for?
+  A) Initial, Change, Equilibrium   <-- correct
+  B) Ions, Charge, Energy
+  C) Input, Calculate, End
+  D) Initial, Constant, Exponent
+  Why: Starting amounts, how they change, final amounts.
+P2. For 2A ⇌ B, if A changes by −2x, B changes by...
+  A) +x   <-- correct
+  B) +2x
+  C) −x
+  D) −2x
+  Why: The ratio follows the coefficients 2 : 1.
+P3. A ⇌ B, K = 1, [A]₀ = 2.0 M, [B]₀ = 0. What is [B] at equilibrium?
+  A) 1.0 M   <-- correct
+  B) 2.0 M
+  C) 0.5 M
+  D) 0 M
+  Why: x / (2.0 − x) = 1, so x = 1.0.
+P4. Before using an ICE table with moles, you should...
+  A) convert to molarity   <-- correct
+  B) square the moles
+  C) ignore the volume
+  D) add the moles
+  Why: K uses concentrations.
+P5. The E row is found by...
+  A) adding I and C   <-- correct
+  B) multiplying I and C
+  C) subtracting C from K
+  D) guessing
+  Why: Equilibrium = initial + change.

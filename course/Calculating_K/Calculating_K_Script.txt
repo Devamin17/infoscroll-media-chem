@@ -1,0 +1,51 @@
+Calculating K
+Video 74 of 110  |  AP Chemistry  |  Lesson 7.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+For A ⇌ 2B, at equilibrium [A] = 0.50 M and [B] = 0.10 M. What is K?
+  A) 0.020   <-- correct
+  B) 0.20
+  C) 0.40
+  D) 50
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: You measured the equilibrium amounts. Now turn them into one number.
+  2. STEP 1: Write the K expression from the balanced equation.
+  3. STEP 2: Plug in equilibrium concentrations only. Not starting amounts.
+  4. STEP 3: 0.020 squared is 0.0004. Divide by 0.040, and K equals 0.010.
+  5. MOLES?: If you are given moles, divide by the volume in liters first to get molarity.
+  6. EXAMPLE: 0.10 moles in a 2 liter flask is 0.050 molar.
+  7. AP TIP: Do not forget the powers. A coefficient of 2 means you square that concentration.
+  8. REMEMBER: Write it, plug in equilibrium values, and do the math.
+
+PRACTICE QUESTIONS (lesson 7.4)
+P1. For H₂ + I₂ ⇌ 2HI: [H₂] = 0.10, [I₂] = 0.10, [HI] = 0.80 M. K =
+  A) 64   <-- correct
+  B) 80
+  C) 8.0
+  D) 0.016
+  Why: (0.80)² / (0.10 × 0.10) = 0.64 / 0.010 = 64.
+P2. 0.30 mol of gas in a 1.5 L flask is how many molar?
+  A) 0.20 M   <-- correct
+  B) 0.45 M
+  C) 5.0 M
+  D) 0.30 M
+  Why: 0.30 / 1.5 = 0.20 M.
+P3. When calculating K, you use...
+  A) equilibrium concentrations   <-- correct
+  B) starting concentrations
+  C) molar masses
+  D) any concentrations
+  Why: K is defined at equilibrium.
+P4. For A ⇌ B, at equilibrium [A] = 0.25 M and [B] = 0.75 M. K =
+  A) 3.0   <-- correct
+  B) 0.33
+  C) 0.19
+  D) 1.0
+  Why: 0.75 / 0.25 = 3.0.
+P5. For 2A ⇌ B, [A] = 0.20 M and [B] = 0.40 M. K =
+  A) 10   <-- correct
+  B) 2.0
+  C) 0.10
+  D) 4.0
+  Why: 0.40 / (0.20)² = 0.40 / 0.040 = 10.

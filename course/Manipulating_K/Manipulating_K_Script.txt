@@ -1,0 +1,51 @@
+Changing K With the Equation
+Video 76 of 110  |  AP Chemistry  |  Lesson 7.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A ⇌ B has K = 5. What is K for B ⇌ A?
+  A) 0.20   <-- correct
+  B) 5
+  C) 25
+  D) −5
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Change the equation, and you change K. There are just three rules.
+  2. FLIP: Reverse the reaction, and the new K is 1 over the old K.
+  3. MULTIPLY: Multiply the equation by a number, and K is raised to that power.
+  4. HALF: Multiply by one half, and you take the square root.
+  5. ADD: Add two reactions together, and you multiply their K values.
+  6. COMPARE: This is like Hess's law, but with K you multiply instead of add.
+  7. AP TIP: Make the K table on scratch paper. It saves time on multi-step problems.
+  8. REMEMBER: Flip it, take one over K. Double it, square K. Add them, multiply.
+
+PRACTICE QUESTIONS (lesson 7.6)
+P1. A ⇌ B has K = 3. What is K for 2A ⇌ 2B?
+  A) 9   <-- correct
+  B) 6
+  C) 1.5
+  D) 0.33
+  Why: Doubling the equation squares K.
+P2. Reaction 1: K₁ = 2. Reaction 2: K₂ = 5. Adding them gives K =
+  A) 10   <-- correct
+  B) 7
+  C) 2.5
+  D) 0.4
+  Why: Add reactions, multiply K values.
+P3. A ⇌ B has K = 16. What is K for ½A ⇌ ½B?
+  A) 4   <-- correct
+  B) 8
+  C) 256
+  D) 0.0625
+  Why: K^½ = √16 = 4.
+P4. A ⇌ B has K = 4. What is K for 2B ⇌ 2A?
+  A) 1/16   <-- correct
+  B) 16
+  C) 1/4
+  D) −16
+  Why: Flip (1/4), then square (1/16).
+P5. When two reactions are added, their ΔH values add. Their K values...
+  A) multiply   <-- correct
+  B) add
+  C) subtract
+  D) stay the same
+  Why: K terms multiply when equations add.

@@ -1,0 +1,51 @@
+Big K vs Small K
+Video 75 of 110  |  AP Chemistry  |  Lesson 7.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A reaction has K = 2 × 10⁻⁸. At equilibrium, the mixture is mostly...
+  A) reactants   <-- correct
+  B) products
+  C) equal amounts
+  D) catalyst
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A K of 10 to the 30th and a K of 10 to the negative 30th tell two totally different stories.
+  2. BIG K: A big K, much more than 1, means mostly products at equilibrium. The reaction nearly finishes.
+  3. SMALL K: A small K, much less than 1, means mostly reactants. Hardly anything reacts.
+  4. K NEAR 1: K near 1 means a good mix of both.
+  5. WHY: K is products over reactants. A huge top means lots of products.
+  6. WATCH OUT: K tells you how far a reaction goes, not how fast. A big K reaction can still be very slow.
+  7. AP TIP: Explain with particles: with a big K, most particles at equilibrium are products.
+  8. REMEMBER: Big K, products win. Small K, reactants win.
+
+PRACTICE QUESTIONS (lesson 7.5)
+P1. K = 5 × 10¹² means at equilibrium there are...
+  A) mostly products   <-- correct
+  B) mostly reactants
+  C) equal amounts
+  D) no products
+  Why: A huge K favors products.
+P2. A large K tells you a reaction is...
+  A) product-favored, but not necessarily fast   <-- correct
+  B) always fast
+  C) always slow
+  D) endothermic
+  Why: K is about extent, not speed.
+P3. If K ≈ 1, then at equilibrium...
+  A) significant amounts of both are present   <-- correct
+  B) only products exist
+  C) only reactants exist
+  D) the reaction never starts
+  Why: Neither side is strongly favored.
+P4. Which K value means the least product at equilibrium?
+  A) 1 × 10⁻¹⁵   <-- correct
+  B) 1 × 10⁻²
+  C) 1.0
+  D) 1 × 10⁵
+  Why: The smallest K has the smallest numerator.
+P5. Two reactions have K = 10³ and K = 10⁻³. Which goes further toward products?
+  A) K = 10³   <-- correct
+  B) K = 10⁻³
+  C) They are the same
+  D) Cannot tell
+  Why: Larger K means more products.

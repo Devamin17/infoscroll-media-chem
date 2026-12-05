@@ -1,0 +1,19 @@
+The Small x Shortcut
+Video 78 of 110  |  AP Chemistry  |  Lesson 7.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+When can you use the small x approximation?
+  A) When K is very small compared to the starting concentration   <-- correct
+  B) When K is very large
+  C) Only when x is negative
+  D) Whenever there are gases
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Some ICE problems turn into ugly algebra. When K is tiny, there is a shortcut.
+  2. BIG IDEA: A tiny K means very little reacts. So x is tiny compared to the starting amount.
+  3. THE TRICK: So 0.10 minus x is basically just 0.10. Drop the x on the bottom.
+  4. SOLVE: Now x squared over 0.10 equals 10 to the negative 6. Then x squared is 10 to the negative 7.
+  5. ANSWER: Square root: x is about 3.2 times 10 to the negative 4. Much smaller than 0.10.
+  6. CHECK: Check it. If x is less than 5 percent of the starting amount, the shortcut was fine.
+  7. AP TIP: This trick shows up a lot in weak acid problems in the next unit.
+  8. REMEMBER: Small K, small x. Drop it, solve, then check the 5 percent rule.
