@@ -1,0 +1,51 @@
+Hess's Law
+Video 70 of 110  |  AP Chemistry  |  Lesson 6.9  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In Hess's law, if you multiply a step by 3, its ΔH...
+  A) is multiplied by 3   <-- correct
+  B) stays the same
+  C) changes sign
+  D) is divided by 3
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Some reactions are too hard to measure. So chemists add up other reactions, like puzzle pieces.
+  2. BIG IDEA: Hess's law: if you add reactions together, you add their delta H values too.
+  3. WHY: Delta H only depends on where you start and where you end, not the path. Like climbing a hill by any trail.
+  4. THE MOVES: You can flip a reaction, which flips the sign. Or multiply it, which multiplies delta H.
+  5. EXAMPLE: Need C to CO? Use C to CO2, minus 394. Then flip CO to CO2, which becomes plus 283.
+  6. ADD: Add them. CO2 cancels. C plus half O2 gives CO, with delta H of minus 111 kilojoules.
+  7. AP TIP: Line up each piece so the compounds you want are on the correct side. Then cancel whatever shows up on both sides.
+  8. REMEMBER: Add the reactions, add the delta H. Flip it, flip the sign.
+
+PRACTICE QUESTIONS (lesson 6.9)
+P1. A → B, ΔH = +40 kJ. B → C, ΔH = −90 kJ. What is ΔH for A → C?
+  A) −50 kJ   <-- correct
+  B) +130 kJ
+  C) −130 kJ
+  D) +50 kJ
+  Why: +40 + (−90) = −50 kJ.
+P2. Hess’s law works because enthalpy is...
+  A) a state function: only start and end matter   <-- correct
+  B) always negative
+  C) the same for all reactions
+  D) measured in grams
+  Why: The path does not change ΔH.
+P3. X → Y has ΔH = −30 kJ. What is ΔH for 2Y → 2X?
+  A) +60 kJ   <-- correct
+  B) −60 kJ
+  C) +30 kJ
+  D) −30 kJ
+  Why: Flip (+30), then double (+60).
+P4. When adding reactions, a substance on both sides...
+  A) cancels out   <-- correct
+  B) is doubled
+  C) becomes a catalyst
+  D) must be removed from ΔH
+  Why: Like terms on both sides cancel.
+P5. S + O₂ → SO₂ (−297 kJ). 2SO₂ + O₂ → 2SO₃ (−198 kJ). ΔH for 2S + 3O₂ → 2SO₃?
+  A) −792 kJ   <-- correct
+  B) −495 kJ
+  C) −594 kJ
+  D) +792 kJ
+  Why: 2(−297) + (−198) = −792 kJ.

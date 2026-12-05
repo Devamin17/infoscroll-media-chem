@@ -1,0 +1,51 @@
+Writing Q and K
+Video 73 of 110  |  AP Chemistry  |  Lesson 7.3  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+For CaCO₃(s) ⇌ CaO(s) + CO₂(g), what is K?
+  A) K = [CO₂]   <-- correct
+  B) K = [CaO][CO₂]/[CaCO₃]
+  C) K = [CaCO₃]/[CaO]
+  D) K = 1/[CO₂]
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: One number sums up an entire equilibrium. Here is how to write it.
+  2. THE RULE: Products go on top, reactants on the bottom. Each one is raised to the power of its coefficient.
+  3. EXAMPLE: For nitrogen plus 3 hydrogen making 2 ammonia, K is ammonia squared over nitrogen times hydrogen cubed.
+  4. LEAVE OUT: Leave out pure solids and pure liquids, like water. Only gases and dissolved things count.
+  5. Q VS K: Q uses the same formula, but with amounts at any moment. K uses amounts only at equilibrium.
+  6. Kp: For gases you can also use partial pressures instead of molarity. That is called K p.
+  7. AP TIP: K has no units on the AP exam. And K only changes with temperature.
+  8. REMEMBER: Products over reactants, powers from coefficients, skip solids and liquids.
+
+PRACTICE QUESTIONS (lesson 7.3)
+P1. Write K for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g).
+  A) [SO₃]² / [SO₂]²[O₂]   <-- correct
+  B) [SO₂]²[O₂] / [SO₃]²
+  C) [SO₃] / [SO₂][O₂]
+  D) 2[SO₃] / 2[SO₂][O₂]
+  Why: Products over reactants, coefficients become powers.
+P2. Which is left out of a K expression?
+  A) H₂O(l)   <-- correct
+  B) NH₃(g)
+  C) Cl⁻(aq)
+  D) O₂(g)
+  Why: Pure liquids and solids are left out.
+P3. Q is different from K because Q...
+  A) can be calculated at any moment   <-- correct
+  B) only uses solids
+  C) is always larger
+  D) has no products
+  Why: K is Q at equilibrium.
+P4. What changes the value of K?
+  A) Temperature   <-- correct
+  B) Adding reactant
+  C) Adding a catalyst
+  D) Changing volume
+  Why: Only temperature changes K.
+P5. For H₂(g) + I₂(g) ⇌ 2HI(g), K =
+  A) [HI]² / [H₂][I₂]   <-- correct
+  B) [H₂][I₂] / [HI]²
+  C) 2[HI] / [H₂][I₂]
+  D) [HI] / [H₂][I₂]
+  Why: HI has a coefficient of 2, so it is squared.

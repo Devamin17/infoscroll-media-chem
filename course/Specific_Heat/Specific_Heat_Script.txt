@@ -1,0 +1,51 @@
+Specific Heat: q = mcΔT
+Video 64 of 110  |  AP Chemistry  |  Lesson 6.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+How much heat warms 10 g of water by 5 °C? (c = 4.18 J/g·°C)
+  A) 209 J   <-- correct
+  B) 41.8 J
+  C) 20.9 J
+  D) 2090 J
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: At the beach, the sand burns your feet, but the water stays cool. Same sun. Why?
+  2. BIG IDEA: Specific heat is how much energy it takes to warm 1 gram of something by 1 degree Celsius.
+  3. WATER: Water has a very high specific heat: 4.18 joules per gram per degree. It warms up slowly.
+  4. THE EQUATION: Heat equals mass, times specific heat, times the change in temperature.
+  5. EXAMPLE: Warm 50 grams of water by 10 degrees. 50 times 4.18 times 10 is 2090 joules.
+  6. ΔT: Delta T is the final temperature minus the starting temperature. If it cools, delta T is negative.
+  7. AP TIP: Watch your units. Mass in grams, temperature in degrees, and the answer comes out in joules.
+  8. REMEMBER: q equals m c delta T. High c means slow to heat up.
+
+PRACTICE QUESTIONS (lesson 6.4)
+P1. How much heat is needed to warm 100 g of water from 20 °C to 30 °C?
+  A) 4180 J   <-- correct
+  B) 418 J
+  C) 41,800 J
+  D) 1000 J
+  Why: 100 × 4.18 × 10 = 4180 J.
+P2. Two 50 g samples get the same heat. Which warms up more?
+  A) The one with lower specific heat   <-- correct
+  B) The one with higher specific heat
+  C) Both the same
+  D) Neither warms
+  Why: Lower c means less energy per degree.
+P3. 200 J warms 10 g of a metal by 20 °C. What is its specific heat?
+  A) 1.0 J/g·°C   <-- correct
+  B) 0.10 J/g·°C
+  C) 4.18 J/g·°C
+  D) 40 J/g·°C
+  Why: c = q / (mΔT) = 200 / (10 × 20) = 1.0.
+P4. If a sample cools from 60 °C to 40 °C, ΔT is...
+  A) −20 °C   <-- correct
+  B) +20 °C
+  C) 100 °C
+  D) 0 °C
+  Why: Final minus start: 40 − 60.
+P5. Why does water stay cooler than sand on a sunny day?
+  A) Water has a higher specific heat   <-- correct
+  B) Water gets less sunlight
+  C) Sand has a higher specific heat
+  D) Water has no mass
+  Why: Water needs much more energy per degree.

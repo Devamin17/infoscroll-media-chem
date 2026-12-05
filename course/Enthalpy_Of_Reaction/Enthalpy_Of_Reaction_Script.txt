@@ -1,0 +1,51 @@
+Enthalpy of Reaction
+Video 67 of 110  |  AP Chemistry  |  Lesson 6.6  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A → B has ΔH = −50 kJ. What is ΔH for B → A?
+  A) +50 kJ   <-- correct
+  B) −50 kJ
+  C) −100 kJ
+  D) 0 kJ
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Burning one mole of methane gives off 890 kilojoules. Burn two moles, and you get twice that.
+  2. BIG IDEA: Delta H of a reaction is the heat for the reaction exactly as written, in kilojoules per mole of reaction.
+  3. SCALE IT: Double the equation, and delta H doubles too.
+  4. FLIP IT: Reverse the equation, and the sign of delta H flips.
+  5. EXAMPLE: How much heat from 0.5 moles of methane? Half of 890 is 445 kilojoules released.
+  6. GRAMS FIRST: If you are given grams, change grams to moles first. Then multiply by delta H.
+  7. AP TIP: Pay attention to the coefficients. Delta H matches the moles shown in the balanced equation.
+  8. REMEMBER: Double it, double delta H. Flip it, flip the sign.
+
+PRACTICE QUESTIONS (lesson 6.6)
+P1. If N₂ + 3H₂ → 2NH₃ has ΔH = −92 kJ, what is ΔH for 2N₂ + 6H₂ → 4NH₃?
+  A) −184 kJ   <-- correct
+  B) −92 kJ
+  C) +184 kJ
+  D) −46 kJ
+  Why: Doubling the equation doubles ΔH.
+P2. CH₄ combustion: ΔH = −890 kJ/mol. How much heat from 16 g of CH₄ (1 mol)?
+  A) 890 kJ released   <-- correct
+  B) 890 kJ absorbed
+  C) 55.6 kJ released
+  D) 14,240 kJ released
+  Why: 16 g is 1 mol, so 890 kJ is released.
+P3. What happens to ΔH when you reverse a reaction?
+  A) Its sign changes   <-- correct
+  B) It doubles
+  C) It becomes zero
+  D) Nothing
+  Why: The reverse path has the opposite energy change.
+P4. 2H₂ + O₂ → 2H₂O, ΔH = −572 kJ. Heat from making 1 mol of H₂O?
+  A) 286 kJ released   <-- correct
+  B) 572 kJ released
+  C) 1144 kJ released
+  D) 286 kJ absorbed
+  Why: 572 ÷ 2 = 286 kJ per mole of water.
+P5. ΔH for a reaction is given per...
+  A) mole of reaction as written   <-- correct
+  B) gram of product
+  C) liter of solution
+  D) second
+  Why: It follows the balanced equation’s coefficients.

@@ -1,0 +1,51 @@
+Bond Enthalpies
+Video 68 of 110  |  AP Chemistry  |  Lesson 6.7  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Breaking bonds costs 500 kJ and forming bonds releases 700 kJ. What is ΔH?
+  A) −200 kJ   <-- correct
+  B) +200 kJ
+  C) +1200 kJ
+  D) −1200 kJ
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: You can estimate the heat of a reaction just by counting bonds.
+  2. BIG IDEA: Breaking a bond always takes energy. Making a bond always releases energy.
+  3. THE FORMULA: Delta H equals bonds broken minus bonds formed.
+  4. EXAMPLE: Hydrogen plus chlorine. Break one hydrogen-hydrogen bond, 436, and one chlorine-chlorine bond, 242. That costs 678.
+  5. FORMED: Then form two hydrogen-chlorine bonds, 431 each. That releases 862.
+  6. ANSWER: 678 minus 862 is minus 184 kilojoules. More energy came out than went in, so it is exothermic.
+  7. WATCH OUT: This is the reverse of formation enthalpies, which use products minus reactants. Bonds use reactants minus products.
+  8. REMEMBER: Breaking costs energy, making pays it back.
+
+PRACTICE QUESTIONS (lesson 6.7)
+P1. Breaking a chemical bond is always...
+  A) endothermic   <-- correct
+  B) exothermic
+  C) neither
+  D) faster than forming one
+  Why: You must add energy to pull atoms apart.
+P2. ΔH using bond enthalpies equals...
+  A) bonds broken − bonds formed   <-- correct
+  B) bonds formed − bonds broken
+  C) products − reactants
+  D) bonds broken + bonds formed
+  Why: Energy in minus energy out.
+P3. Bonds broken: 1000 kJ. Bonds formed: 800 kJ. The reaction is...
+  A) endothermic, +200 kJ   <-- correct
+  B) exothermic, −200 kJ
+  C) endothermic, +1800 kJ
+  D) exothermic, −1800 kJ
+  Why: 1000 − 800 = +200 kJ.
+P4. H–H = 436, O=O = 498, O–H = 463. ΔH for 2H₂ + O₂ → 2H₂O?
+  A) −482 kJ   <-- correct
+  B) +482 kJ
+  C) −463 kJ
+  D) +1370 kJ
+  Why: Broken: 2(436) + 498 = 1370. Formed: 4(463) = 1852. 1370 − 1852 = −482.
+P5. A reaction is exothermic when the bonds formed are...
+  A) stronger overall than the bonds broken   <-- correct
+  B) weaker than the bonds broken
+  C) the same as those broken
+  D) only single bonds
+  Why: More energy is released than absorbed.

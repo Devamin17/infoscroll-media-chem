@@ -1,0 +1,19 @@
+Calorimetry
+Video 65 of 110  |  AP Chemistry  |  Lesson 6.4  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+In a calorimeter, the water temperature drops. The reaction is...
+  A) endothermic   <-- correct
+  B) exothermic
+  C) impossible to tell
+  D) neither
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Two foam cups, a lid, and a thermometer. That is all you need to measure the heat of a reaction.
+  2. BIG IDEA: Run a reaction in water. The water catches the heat. Measure the water, and you know the reaction.
+  3. STEP 1: Find the heat the water gained using q equals m c delta T.
+  4. EXAMPLE: 100 grams of water warms by 5 degrees. The water gained 2090 joules.
+  5. STEP 2: Flip the sign. The water gained heat, so the reaction lost 2090 joules. Exothermic.
+  6. STEP 3: Divide by moles to get delta H. If 0.050 moles reacted, delta H is minus 41.8 kilojoules per mole.
+  7. AP TIP: Water warms up means an exothermic reaction. Water cools down means endothermic.
+  8. REMEMBER: Measure the water, flip the sign, divide by moles.

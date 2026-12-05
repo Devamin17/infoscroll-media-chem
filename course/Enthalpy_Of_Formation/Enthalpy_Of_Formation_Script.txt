@@ -1,0 +1,51 @@
+Enthalpy of Formation
+Video 69 of 110  |  AP Chemistry  |  Lesson 6.8  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What is the standard enthalpy of formation of O₂(g)?
+  A) 0 kJ/mol   <-- correct
+  B) −394 kJ/mol
+  C) +498 kJ/mol
+  D) −286 kJ/mol
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: There is a table that lets you find the heat of almost any reaction without doing an experiment.
+  2. BIG IDEA: Enthalpy of formation is the heat to make 1 mole of a compound from its elements in their normal forms.
+  3. ELEMENTS = 0: Elements in their normal state, like oxygen gas or solid carbon, have a formation enthalpy of zero.
+  4. THE FORMULA: Delta H of a reaction equals the products minus the reactants, each times its coefficient.
+  5. EXAMPLE: Burning methane. Products: minus 394 plus 2 times minus 286, that is minus 966.
+  6. FINISH: Reactants: minus 75 plus zero. Minus 966 minus minus 75 gives minus 891 kilojoules.
+  7. AP TIP: Watch the double negative. Subtracting a negative number means adding.
+  8. REMEMBER: Products minus reactants, and elements count as zero.
+
+PRACTICE QUESTIONS (lesson 6.8)
+P1. ΔH using formation enthalpies equals...
+  A) Σ products − Σ reactants   <-- correct
+  B) Σ reactants − Σ products
+  C) bonds broken − bonds formed
+  D) Σ products + Σ reactants
+  Why: Each term is multiplied by its coefficient.
+P2. Which has ΔH°f = 0?
+  A) N₂(g)   <-- correct
+  B) H₂O(l)
+  C) CO₂(g)
+  D) NaCl(s)
+  Why: N₂ gas is an element in its standard state.
+P3. A + B → C. ΔH°f: A = −100, B = 0, C = −250 kJ/mol. ΔH?
+  A) −150 kJ   <-- correct
+  B) −350 kJ
+  C) +150 kJ
+  D) −250 kJ
+  Why: −250 − (−100 + 0) = −150 kJ.
+P4. ΔH°f(CO₂) = −394 kJ/mol means...
+  A) making 1 mol CO₂ from C and O₂ releases 394 kJ   <-- correct
+  B) breaking CO₂ releases 394 kJ
+  C) CO₂ cannot form
+  D) CO₂ has 394 bonds
+  Why: Negative means energy is released when it forms.
+P5. 2H₂(g) + O₂(g) → 2H₂O(l). ΔH°f(H₂O) = −286. ΔH?
+  A) −572 kJ   <-- correct
+  B) −286 kJ
+  C) +572 kJ
+  D) 0 kJ
+  Why: 2(−286) − 0 = −572 kJ.

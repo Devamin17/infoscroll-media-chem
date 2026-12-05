@@ -1,0 +1,51 @@
+Energy of Phase Changes
+Video 66 of 110  |  AP Chemistry  |  Lesson 6.5  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+On a heating curve, what is happening during a flat section?
+  A) A phase change   <-- correct
+  B) The temperature is rising fast
+  C) No heat is being added
+  D) A chemical reaction
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Heat a pot of ice water. The flame is on, but the thermometer stays stuck at zero. Where is the heat going?
+  2. BIG IDEA: During a phase change, the energy goes into pulling particles apart, not into making them faster.
+  3. HEATING CURVE: A heating curve shows this. Slopes are warming. Flat parts are phase changes.
+  4. FLAT LINES: The first flat line is melting. The second, longer one is boiling.
+  5. WHY LONGER: Boiling takes far more energy than melting, because a gas must pull particles completely apart.
+  6. THE MATH: For a phase change, heat equals moles times the enthalpy of that change.
+  7. AP TIP: Melting and boiling are endothermic. Freezing and condensing release the same amount of energy.
+  8. REMEMBER: Slopes heat things up. Flat lines change the phase.
+
+PRACTICE QUESTIONS (lesson 6.5)
+P1. How much heat melts 2.0 mol of ice? (ΔH_fus = 6.01 kJ/mol)
+  A) 12.0 kJ   <-- correct
+  B) 3.0 kJ
+  C) 6.01 kJ
+  D) 81.4 kJ
+  Why: 2.0 × 6.01 = 12.0 kJ.
+P2. Why is the boiling plateau longer than the melting plateau?
+  A) Vaporizing needs more energy than melting   <-- correct
+  B) Boiling happens at a lower temperature
+  C) Liquids have no attractions
+  D) Melting needs more energy
+  Why: Particles must be separated completely to become a gas.
+P3. During melting, the added energy mainly...
+  A) overcomes attractions between particles   <-- correct
+  B) speeds the particles up
+  C) breaks covalent bonds in water molecules
+  D) is lost
+  Why: Temperature (average speed) stays constant.
+P4. Condensing steam is...
+  A) exothermic   <-- correct
+  B) endothermic
+  C) neither
+  D) a chemical change
+  Why: Forming attractions releases energy.
+P5. On a heating curve, a sloped section means...
+  A) one phase is warming up   <-- correct
+  B) a phase change is happening
+  C) the sample is cooling
+  D) no energy is added
+  Why: Energy speeds the particles up.

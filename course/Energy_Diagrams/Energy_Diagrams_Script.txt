@@ -1,0 +1,51 @@
+Energy Diagrams
+Video 62 of 110  |  AP Chemistry  |  Lesson 6.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+Reactants are at 50 kJ and products at 150 kJ. What is ΔH?
+  A) +100 kJ   <-- correct
+  B) −100 kJ
+  C) +200 kJ
+  D) −50 kJ
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: One simple picture tells you if a reaction gives off heat or takes it in.
+  2. BIG IDEA: An energy diagram shows how much energy the reactants have, and how much the products have.
+  3. DOWNHILL: If products sit lower, energy was released. Delta H is negative. Exothermic.
+  4. UPHILL: If products sit higher, energy was absorbed. Delta H is positive. Endothermic.
+  5. THE MATH: Delta H equals the energy of the products minus the energy of the reactants.
+  6. EXAMPLE: Reactants at 300 kilojoules, products at 100. Delta H is minus 200 kilojoules. Exothermic.
+  7. WHY: Lower energy means stronger bonds in the products. Making strong bonds releases energy.
+  8. REMEMBER: Downhill gives off heat. Uphill takes it in.
+
+PRACTICE QUESTIONS (lesson 6.2)
+P1. On an energy diagram, products below reactants means...
+  A) exothermic, ΔH < 0   <-- correct
+  B) endothermic, ΔH > 0
+  C) no reaction
+  D) ΔH = 0
+  Why: Energy went down, so it was released.
+P2. ΔH = H(products) − H(reactants). If products are 80 kJ and reactants 200 kJ, ΔH is...
+  A) −120 kJ   <-- correct
+  B) +120 kJ
+  C) +280 kJ
+  D) −280 kJ
+  Why: 80 − 200 = −120 kJ.
+P3. An endothermic reaction has...
+  A) products higher in energy than reactants   <-- correct
+  B) products lower than reactants
+  C) equal energies
+  D) no activation energy
+  Why: Energy was absorbed.
+P4. Why do exothermic reactions release energy?
+  A) Bonds formed are stronger than bonds broken   <-- correct
+  B) Bonds broken are stronger than bonds formed
+  C) No bonds change
+  D) Atoms are destroyed
+  Why: Net energy is released when stronger bonds form.
+P5. The hump on an energy diagram does NOT change...
+  A) ΔH   <-- correct
+  B) the transition state height
+  C) the reaction rate
+  D) how many collisions succeed
+  Why: ΔH only depends on start and end.

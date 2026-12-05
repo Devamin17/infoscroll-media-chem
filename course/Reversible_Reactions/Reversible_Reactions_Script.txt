@@ -1,0 +1,51 @@
+Reactions Can Run Both Ways
+Video 72 of 110  |  AP Chemistry  |  Lesson 7.2  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+What does the ⇌ arrow mean?
+  A) The reaction can go both forward and reverse   <-- correct
+  B) The reaction is very fast
+  C) The reaction needs heat
+  D) The reaction makes a gas
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: Heat blue copper sulfate and it turns white. Add a drop of water and it turns blue again.
+  2. BIG IDEA: Many reactions are reversible. Products can turn back into reactants.
+  3. THE ARROW: A double arrow shows the reaction can go both ways.
+  4. DIRECTION: Which way it goes depends on conditions, like what is present, the temperature, and the pressure.
+  5. EXAMPLE: Nitrogen dioxide is brown. Two of them join to make colorless N2O4. Warm it, and the brown comes back.
+  6. START ANYWHERE: Start with only reactants or only products. Either way, the same equilibrium is reached.
+  7. AP TIP: Reading an equation right to left is called the reverse reaction. It has its own rate.
+  8. REMEMBER: Double arrow, two directions, one balance.
+
+PRACTICE QUESTIONS (lesson 7.2)
+P1. A reversible reaction can...
+  A) go from reactants to products and back   <-- correct
+  B) only go forward
+  C) only happen once
+  D) never reach equilibrium
+  Why: Both directions are possible.
+P2. Starting with only products, a reversible reaction will...
+  A) make some reactants and reach equilibrium   <-- correct
+  B) stay all products
+  C) explode
+  D) stop instantly
+  Why: The reverse reaction runs until rates match.
+P3. For 2NO₂ ⇌ N₂O₄, the reverse reaction is...
+  A) N₂O₄ → 2NO₂   <-- correct
+  B) 2NO₂ → N₂O₄
+  C) NO₂ → N₂ + O₂
+  D) none
+  Why: Reverse means right to left.
+P4. Which can change the direction a reversible reaction runs?
+  A) Changing temperature   <-- correct
+  B) Changing the color of the room
+  C) Using a bigger label
+  D) Nothing
+  Why: Conditions like temperature, pressure, and amounts matter.
+P5. The same equilibrium mixture can be reached from...
+  A) either side of the equation   <-- correct
+  B) only the reactant side
+  C) only the product side
+  D) neither side
+  Why: Equilibrium does not care where you start.

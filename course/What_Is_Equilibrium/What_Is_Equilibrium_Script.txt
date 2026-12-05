@@ -1,0 +1,51 @@
+What Is Equilibrium?
+Video 71 of 110  |  AP Chemistry  |  Lesson 7.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+At equilibrium, which statement is true?
+  A) Forward and reverse rates are equal   <-- correct
+  B) All reactions have stopped
+  C) Reactant and product amounts are always equal
+  D) Only products are present
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: In a closed soda bottle, nothing seems to happen. But inside, gas is constantly dissolving and escaping at the same time.
+  2. BIG IDEA: Equilibrium is when the forward and reverse reactions run at the same rate.
+  3. STILL MOVING: Particles keep reacting both ways. It is a dynamic balance, not a stop.
+  4. RATES: At the start, the forward rate is fast and the reverse is slow. Then they meet and stay equal.
+  5. AMOUNTS: At equilibrium, the amounts stop changing. They are constant, but usually not equal.
+  6. WATCH OUT: Equal rates does not mean equal amounts. That is the most common mistake.
+  7. AP TIP: Equilibrium needs a closed system. If gas escapes, the reaction just keeps going one way.
+  8. REMEMBER: Equal rates, constant amounts, still moving.
+
+PRACTICE QUESTIONS (lesson 7.1)
+P1. Why is equilibrium called "dynamic"?
+  A) Both reactions keep happening at equal rates   <-- correct
+  B) The amounts keep changing
+  C) The reaction has stopped
+  D) Heat is always added
+  Why: Particles still react both ways.
+P2. On a concentration vs. time graph, equilibrium starts when...
+  A) the lines become flat   <-- correct
+  B) the lines cross
+  C) one line reaches zero
+  D) the lines are equal
+  Why: Flat means amounts no longer change.
+P3. At equilibrium, the concentrations of reactants and products are...
+  A) constant   <-- correct
+  B) always equal
+  C) always zero
+  D) always rising
+  Why: Constant, but usually not equal.
+P4. Which system can reach equilibrium?
+  A) A sealed flask of gases   <-- correct
+  B) An open pot of boiling water
+  C) A burning candle in open air
+  D) Fizzy soda with the cap off
+  Why: A closed system keeps all the particles.
+P5. At the start of a reaction with only reactants, the reverse rate is...
+  A) zero   <-- correct
+  B) larger than the forward rate
+  C) equal to the forward rate
+  D) negative
+  Why: No products yet, so nothing can react backward.

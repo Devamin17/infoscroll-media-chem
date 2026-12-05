@@ -1,0 +1,51 @@
+Endothermic vs Exothermic
+Video 61 of 110  |  AP Chemistry  |  Lesson 6.1  |  Format: 9:16, storybook style
+
+QUIZ QUESTION (for the end card)
+A reaction makes its beaker feel cold. The reaction is...
+  A) endothermic   <-- correct
+  B) exothermic
+  C) neither
+  D) a phase change only
+
+VOICEOVER (one line per caption beat)
+  1. HOOK: A hand warmer gets hot. An instant ice pack gets cold. Both are chemistry, just going opposite ways.
+  2. BIG IDEA: Chemists split the world in two. The system is the reaction. The surroundings are everything else, like the water and your hand.
+  3. EXOTHERMIC: Exothermic means heat flows out of the system. The surroundings warm up.
+  4. ENDOTHERMIC: Endothermic means heat flows into the system. The surroundings cool down.
+  5. EXAMPLE: Burning fuel is exothermic. Melting ice is endothermic, because the ice pulls heat from around it.
+  6. WATCH OUT: If the beaker feels cold, the reaction is absorbing heat. That makes it endothermic, even though your hand feels cold.
+  7. AP TIP: Always ask: which way is heat moving, into the system or out of it?
+  8. REMEMBER: Exo means exit. Endo means enter.
+
+PRACTICE QUESTIONS (lesson 6.1)
+P1. For an exothermic reaction, the sign of ΔH is...
+  A) negative   <-- correct
+  B) positive
+  C) zero
+  D) it depends on mass
+  Why: The system loses heat.
+P2. Which process is endothermic?
+  A) Ice melting   <-- correct
+  B) Wood burning
+  C) Water freezing
+  D) Steam condensing
+  Why: Melting needs heat to break attractions.
+P3. During an exothermic reaction in water, the water temperature...
+  A) rises   <-- correct
+  B) falls
+  C) stays the same
+  D) drops to 0 °C
+  Why: Heat flows from the reaction into the water.
+P4. Water vapor condensing into liquid is...
+  A) exothermic   <-- correct
+  B) endothermic
+  C) neither
+  D) only endothermic at night
+  Why: Forming attractions releases energy.
+P5. In chemistry, the "system" is...
+  A) the reaction itself   <-- correct
+  B) the room
+  C) the thermometer
+  D) the whole universe
+  Why: Everything else is the surroundings.
