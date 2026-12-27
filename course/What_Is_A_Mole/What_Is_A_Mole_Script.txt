@@ -1,51 +1,24 @@
 What Is a Mole?
 Video 1 of 110  |  AP Chemistry  |  Lesson 1.1  |  Format: 9:16, storybook style
+CED essential knowledge covered: 1.1.A.1, 1.1.A.2
 
 QUIZ QUESTION (for the end card)
-One mole of helium and one mole of water have the same...
-  A) Mass
-  B) Number of particles   <-- correct
-  C) Color
-  D) Boiling point
+How many oxygen atoms are in 0.25 mol of CO₂?
+  A) 1.5 × 10²³
+  B) 3.0 × 10²³   <-- correct
+  C) 6.0 × 10²³
+  D) 1.2 × 10²⁴
 
 VOICEOVER (one line per caption beat)
-  1. HOOK: One spoonful of water has more molecules than all the grains of sand on Earth.
-  2. BIG IDEA: So chemists don't count atoms one by one. They count them in groups called moles.
-  3. HOW IT WORKS: A mole works like a dozen. A dozen is always 12. A mole is always 6.022 times 10 to the 23rd.
-  4. AVOGADRO'S NUMBER: That number is called Avogadro's number. Written out, it has 24 digits.
-  5. SAME COUNT: One mole of anything has that many particles. A mole of water and a mole of oxygen have the same count.
-  6. WATCH OUT: But a mole of different things can weigh different amounts, like a dozen eggs versus a dozen bowling balls.
-  7. AP TIP: On the AP exam, moles are your bridge. You change grams into moles before almost every calculation.
-  8. REMEMBER: So a mole is just a counting word for a huge number: 6.022 times 10 to the 23rd.
-
-PRACTICE QUESTIONS (lesson 1.1)
-P1. How many atoms are in 0.50 mol of iron?
-  A) 3.0 × 10²³   <-- correct
-  B) 1.2 × 10²⁴
-  C) 6.0 × 10²³
-  D) 28
-  Why: Multiply moles by Avogadro’s number: 0.50 × 6.022 × 10²³ ≈ 3.0 × 10²³ atoms.
-P2. 1 mol of O₂ and 1 mol of He are compared. Which is true?
-  A) They have the same mass
-  B) They have the same number of particles   <-- correct
-  C) O₂ has twice as many particles
-  D) He has more mass
-  Why: A mole is a count. One mole of anything has 6.022 × 10²³ particles, but the masses differ.
-P3. Which is the best way to describe a mole?
-  A) A unit of mass
-  B) A unit of volume
-  C) A counting unit, like a dozen   <-- correct
-  D) The mass of one atom
-  Why: A mole is a counting number (6.022 × 10²³), just like a dozen means 12.
-P4. A sample has 1.2 × 10²⁴ molecules of CO₂. About how many moles is that?
-  A) 0.5 mol
-  B) 1 mol
-  C) 2 mol   <-- correct
-  D) 12 mol
-  Why: Divide by Avogadro’s number: 1.2 × 10²⁴ ÷ 6.022 × 10²³ ≈ 2 mol.
-P5. How many hydrogen atoms are in 1 mol of H₂O?
-  A) 6.022 × 10²³
-  B) 1.2 × 10²⁴   <-- correct
-  C) 3
-  D) 2
-  Why: Each water molecule has 2 H atoms, so 1 mol H₂O has 2 mol H atoms = 1.2 × 10²⁴ atoms.
+  1. HOOK: Try counting the atoms in one drop of water, one atom per second. You'd still be counting after the Sun burns out.
+  2. NO JOKE: One drop has about 5 sextillion atoms. Counting them would take 160 trillion years.
+  3. THE PROBLEM: Chemists have the same problem. Atoms are way too small to count, but we can weigh them.
+  4. LIKE A BANK: Banks do this with coins. They weigh a big bag of pennies instead of counting every single one.
+  5. BIG IDEA: Chemists count in a unit called the mole. A dozen always means 12. A mole always means 6.022 times 10 to the 23rd.
+  6. AVOGADRO'S NUMBER: That's Avogadro's number. A mole of pennies would give every person on Earth about 700 billion dollars.
+  7. SAME COUNT: One mole of anything has that many particles. A mole of water and a mole of oxygen hold the exact same count.
+  8. WATCH OUT: But particles of what? One mole of water molecules holds three moles of atoms: two hydrogen and one oxygen.
+  9. THE MATH: To go from moles to particles, multiply by Avogadro's number. To go back, divide.
+  10. EXAMPLE: Half a mole of carbon dioxide is 3.0 times 10 to the 23rd molecules. Each one has 3 atoms, so that is 9.0 times 10 to the 23rd atoms.
+  11. AP TIP: On the AP exam, always ask yourself: particles of what? Molecules, atoms, and ions give different answers.
+  12. REMEMBER: A mole is just a counting word for a huge number. It's how chemists count things they can't see.

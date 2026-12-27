@@ -1,51 +1,24 @@
 Empirical Formulas
 Video 4 of 110  |  AP Chemistry  |  Lesson 1.3  |  Format: 9:16, storybook style
+CED essential knowledge covered: 1.3.A.1, 1.3.A.2, 1.3.A.3
 
 QUIZ QUESTION (for the end card)
-What is the empirical formula of glucose, C₆H₁₂O₆?
-  A) C₆H₁₂O₆
-  B) CH₂O   <-- correct
-  C) C₂H₄O₂
-  D) CHO
+A compound is 75 percent carbon and 25 percent hydrogen by mass. What is its empirical formula?
+  A) CH₃
+  B) CH₄   <-- correct
+  C) C₃H
+  D) CH₂
 
 VOICEOVER (one line per caption beat)
-  1. HOOK: Every sample of pure water, from anywhere on Earth, is about 11 percent hydrogen by mass.
-  2. BIG IDEA: That's the law of definite proportions. A pure compound always has the same ratio of elements.
-  3. HOW IT WORKS: An empirical formula is the simplest whole number ratio of atoms in a compound.
-  4. EXAMPLE: Say a compound is 80 percent carbon and 20 percent hydrogen. Pretend you have 100 grams.
-  5. STEP BY STEP: Turn grams into moles, then divide by the smallest number of moles.
-  6. ANSWER: One carbon for every three hydrogens. The empirical formula is CH3.
-  7. WATCH OUT: If you get a ratio like 1 to 1.5, don't round it. Multiply everything by 2 to get whole numbers.
-  8. REMEMBER: Grams to moles, divide by the smallest, and make them whole. That is your empirical formula.
-
-PRACTICE QUESTIONS (lesson 1.3)
-P1. What is the empirical formula of C₂H₄?
-  A) C₂H₄
-  B) CH₂   <-- correct
-  C) CH₄
-  D) C₄H₈
-  Why: Divide both subscripts by 2: CH₂.
-P2. A compound is 40.0% C, 6.7% H and 53.3% O by mass. What is its empirical formula?
-  A) CHO
-  B) CH₂O   <-- correct
-  C) C₂H₃O
-  D) CH₄O
-  Why: Moles in 100 g: C 3.33, H 6.65, O 3.33. Divide by 3.33: 1 : 2 : 1, so CH₂O.
-P3. The law of definite proportions says that...
-  A) A pure compound always has the same mass ratio of elements   <-- correct
-  B) Mixtures always have fixed ratios
-  C) All atoms of an element have the same mass
-  D) Mass is lost in reactions
-  Why: A pure compound has a fixed makeup no matter where it comes from.
-P4. An iron oxide has a mole ratio Fe : O = 1 : 1.33. What is its empirical formula?
-  A) FeO
-  B) Fe₂O₃
-  C) Fe₃O₄   <-- correct
-  D) FeO₂
-  Why: 1.33 is about 4/3. Multiply both by 3: Fe₃O₄.
-P5. Which pair of compounds has the same empirical formula?
-  A) C₂H₂ and C₆H₆   <-- correct
-  B) CH₄ and C₂H₆
-  C) H₂O and H₂O₂
-  D) CO and CO₂
-  Why: Both simplify to CH.
+  1. HOOK: The sugar in your blood and the vinegar in your kitchen share a secret. Their atoms come in the exact same ratio.
+  2. THE REVEAL: Divide glucose by 6 and the acid by 2. Both become CH2O.
+  3. BIG IDEA: That lowest whole number ratio of atoms is called the empirical formula.
+  4. PURE STUFF: A pure compound is the same molecules or formula units, repeated over and over.
+  5. THE LAW: So every sample has the same mass ratio. That's the law of definite proportions. Pure water is always about 11 percent hydrogen by mass.
+  6. MYSTERY: Let's crack a mystery compound. It's 40.0 percent carbon, 6.7 percent hydrogen, and 53.3 percent oxygen.
+  7. STEP 1: Pretend you have 100 grams. Now each percent is just grams.
+  8. STEP 2: Divide each one by its molar mass to get moles.
+  9. STEP 3: Divide by the smallest number of moles. You get 1 to 2 to 1. The formula is CH2O.
+  10. WATCH OUT: Got a ratio like 1 to 1.5? Don't round it. Multiply everything by 2 to make whole numbers.
+  11. AP TIP: To find the real molecular formula, you need the molar mass. CH2O weighs 30. If the compound weighs 180, it has six CH2O units. Glucose!
+  12. REMEMBER: Percent to grams, grams to moles, divide by the smallest, and make it whole.

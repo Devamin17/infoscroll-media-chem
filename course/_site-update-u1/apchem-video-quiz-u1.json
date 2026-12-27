@@ -1,0 +1,123 @@
+{
+ "what_is_a_mole": {
+  "question": "How many oxygen atoms are in 0.25 mol of CO₂?",
+  "options": [
+   "3.0 × 10²³",
+   "1.5 × 10²³",
+   "6.0 × 10²³",
+   "1.2 × 10²⁴"
+  ],
+  "answer": 0,
+  "explain": "0.25 mol CO₂ × 2 O per molecule = 0.50 mol O atoms. 0.50 × 6.022 × 10²³ = 3.0 × 10²³ atoms."
+ },
+ "molar_mass": {
+  "question": "Which 10-gram sample contains the most molecules?",
+  "options": [
+   "H₂O (18.0 g/mol)",
+   "CO₂ (44.0 g/mol)",
+   "O₂ (32.0 g/mol)",
+   "N₂ (28.0 g/mol)"
+  ],
+  "answer": 0,
+  "explain": "Equal masses: the smallest molar mass gives the most moles. 10 ÷ 18.0 = 0.56 mol H₂O, more than any other choice."
+ },
+ "mass_spectra": {
+  "question": "Gallium has isotopes of mass 69 and 71. Its average atomic mass is 69.72. Which is true?",
+  "options": [
+   "Gallium-69 is more common",
+   "Gallium-71 is more common",
+   "They are equally common",
+   "Gallium must have a third isotope"
+  ],
+  "answer": 0,
+  "explain": "69.72 is closer to 69 than to 71, so the weighted average is pulled toward gallium-69 (about 60%)."
+ },
+ "empirical_formulas": {
+  "question": "A compound is 75 percent carbon and 25 percent hydrogen by mass. What is its empirical formula?",
+  "options": [
+   "CH₄",
+   "CH₃",
+   "C₃H",
+   "CH₂"
+  ],
+  "answer": 0,
+  "explain": "C: 75 ÷ 12.01 = 6.2 mol. H: 25 ÷ 1.008 = 24.8 mol. 24.8 ÷ 6.2 = 4, so CH₄."
+ },
+ "percent_composition_of_mixtures": {
+  "question": "A sample labeled NaCl is 65 percent chlorine by mass. Pure NaCl is 60.7 percent. Which impurity could explain this?",
+  "options": [
+   "LiCl",
+   "KCl",
+   "Sugar",
+   "NaBr"
+  ],
+  "answer": 0,
+  "explain": "Only an impurity with a higher percent Cl can raise the result. LiCl is 83.6% Cl. KCl (47.6%), sugar and NaBr (0% Cl) would lower it."
+ },
+ "inside_the_atom": {
+  "question": "An electron moves 3 times farther from the nucleus. The attractive force becomes...",
+  "options": [
+   "1/9 as strong",
+   "1/3 as strong",
+   "3 times stronger",
+   "Unchanged"
+  ],
+  "answer": 0,
+  "explain": "Coulomb’s law: F ∝ 1/r². Tripling r divides the force by 3² = 9."
+ },
+ "electron_configuration": {
+  "question": "Which ground-state atom has exactly two unpaired electrons?",
+  "options": [
+   "Si",
+   "Mg",
+   "P",
+   "Cl"
+  ],
+  "answer": 0,
+  "explain": "Si is [Ne] 3s²3p²: two 3p electrons in separate orbitals. Mg has 0, P has 3, Cl has 1."
+ },
+ "photoelectron_spectroscopy": {
+  "question": "A PES spectrum has 5 peaks with relative heights 2, 2, 6, 2, 1 (from left to right). Which element is it?",
+  "options": [
+   "Al",
+   "Mg",
+   "Si",
+   "Na"
+  ],
+  "answer": 0,
+  "explain": "The peaks are 1s², 2s², 2p⁶, 3s², 3p¹: 13 electrons, aluminum."
+ },
+ "atomic_radius_trend": {
+  "question": "Which of these has the largest radius?",
+  "options": [
+   "O²⁻",
+   "F⁻",
+   "Na⁺",
+   "Mg²⁺"
+  ],
+  "answer": 0,
+  "explain": "All have 10 electrons. O²⁻ has the fewest protons (8) pulling on them, so it is the largest."
+ },
+ "ionization_energy_trend": {
+  "question": "An element has ionization energies of 578, 1817, 2745, and 11,577 kJ/mol. Which group is it most likely in?",
+  "options": [
+   "Group 13",
+   "Group 1",
+   "Group 2",
+   "Group 14"
+  ],
+  "answer": 0,
+  "explain": "The big jump comes after the 3rd electron, so it has 3 valence electrons: group 13 (aluminum)."
+ },
+ "valence_electrons_and_ions": {
+  "question": "Element X forms the oxide X₂O₃. What formula would X most likely form with chlorine?",
+  "options": [
+   "XCl₃",
+   "XCl₂",
+   "XCl",
+   "X₃Cl"
+  ],
+  "answer": 0,
+  "explain": "X₂O₃ means X³⁺ (2 × 3+ balances 3 × 2−). Each Cl⁻ is 1−, so X³⁺ needs three: XCl₃."
+ }
+}

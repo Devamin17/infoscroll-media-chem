@@ -1,19 +1,24 @@
 Electron Configuration
 Video 7 of 110  |  AP Chemistry  |  Lesson 1.5  |  Format: 9:16, storybook style
+CED essential knowledge covered: 1.5.A.3
 
 QUIZ QUESTION (for the end card)
-Which is the electron configuration of neon, with 10 electrons?
-  A) 1s² 2s² 2p⁶   <-- correct
-  B) 1s² 2s⁸
-  C) 1s² 2s² 2p⁴
-  D) 1s² 2p⁸
+Which ground-state atom has exactly two unpaired electrons?
+  A) Mg
+  B) Si   <-- correct
+  C) P
+  D) Cl
 
 VOICEOVER (one line per caption beat)
-  1. HOOK: Electrons don't just float around randomly. They fill seats in a set order, like in a theater.
-  2. BIG IDEA: The seats are called orbitals, in groups named s, p, d, and f. An s holds 2, a p holds 6, and a d holds 10.
-  3. HOW IT WORKS: Electrons fill the lowest energy seats first: 1s, then 2s, then 2p, then 3s.
-  4. EXAMPLE: Oxygen has 8 electrons. So its configuration is 1s2, 2s2, 2p4.
-  5. USE THE TABLE: The periodic table is a map of this. Each block of the table matches s, p, d, or f.
-  6. IONS: For a positive ion, take electrons away from the outermost shell. For a negative ion, add them.
-  7. WATCH OUT: Transition metals lose their 4s electrons before their 3d electrons.
-  8. REMEMBER: Lowest energy first, follow the periodic table, and you can write any configuration.
+  1. HOOK: The periodic table isn't just a list. It's a map. Read it left to right, and it tells you where every electron lives.
+  2. BIG IDEA: Electrons fill the lowest energy spots first. That's called the Aufbau principle.
+  3. SUBSHELLS: Each shell has subshells. An s subshell holds 2 electrons, p holds 6, and d holds 10.
+  4. THE ORDER: The filling order goes 1s, 2s, 2p, 3s, 3p, then 4s, and then 3d.
+  5. THE MAP: The table shows it. The s block is two columns wide, the p block is six, and the d block is ten.
+  6. EXAMPLE: Oxygen has 8 electrons. Its configuration is 1s2, 2s2, 2p4.
+  7. SPREAD OUT: In a p subshell, electrons spread out one per box before they pair up. So oxygen has two unpaired electrons.
+  8. SHORTCUT: Shortcut: start from the noble gas before it. Sodium is the neon core, plus 3s1.
+  9. IONS: For ions, add or remove electrons. Transition metals lose their 4s electrons before their 3d ones.
+  10. GOOD NEWS: Odd exceptions like chromium and copper exist, but the AP exam does not test them.
+  11. AP TIP: Always check: the superscripts must add up to the total number of electrons.
+  12. REMEMBER: Lowest energy first, follow the table like a map, and spread out before pairing up.

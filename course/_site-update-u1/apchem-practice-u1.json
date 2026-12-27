@@ -1,0 +1,1214 @@
+{
+ "1.1": [
+  {
+   "question": "Which of the following samples contains the greatest total number of atoms?",
+   "options": [
+    "1.0 mol of CH₄",
+    "1.0 mol of NH₃",
+    "1.0 mol of CO₂",
+    "2.0 mol of He"
+   ],
+   "answer": 0,
+   "explain": "Count atoms per particle: CH₄ has 5 (5.0 mol atoms), NH₃ has 4 (4.0 mol), CO₂ has 3 (3.0 mol), and 2.0 mol He is 2.0 mol atoms."
+  },
+  {
+   "question": "A 1.00 g sample of which of the following compounds contains the greatest mass of oxygen?",
+   "options": [
+    "Li₂O",
+    "MgO",
+    "CaO",
+    "Na₂O"
+   ],
+   "answer": 0,
+   "explain": "Mass fraction of O: Li₂O 16.00/29.88 = 0.535; MgO 16.00/40.30 = 0.397; CaO 16.00/56.08 = 0.285; Na₂O 16.00/61.98 = 0.258. The lightest partner gives the largest O fraction."
+  },
+  {
+   "question": "A sample of pure aluminum (26.98 g/mol) contains 1.20 × 10²⁴ atoms. What is the mass of the sample?",
+   "options": [
+    "53.8 g",
+    "26.9 g",
+    "13.5 g",
+    "1.99 g"
+   ],
+   "answer": 0,
+   "explain": "1.20 × 10²⁴ ÷ 6.022 × 10²³ = 1.99 mol. 1.99 mol × 26.98 g/mol = 53.8 g. (1.99 g forgets to multiply by molar mass.)"
+  },
+  {
+   "question": "A sample of O₂(g) and a sample of O₃(g) have exactly the same mass. Which of the following statements is correct?",
+   "options": [
+    "The two samples contain the same number of oxygen atoms.",
+    "The O₂ sample contains more oxygen atoms.",
+    "The O₃ sample contains more oxygen atoms.",
+    "The two samples contain the same number of molecules."
+   ],
+   "answer": 0,
+   "explain": "Both samples are made only of O atoms (16.00 g/mol), so equal masses mean equal numbers of O atoms. The O₂ sample has more molecules (1.5 times as many), but the same number of atoms."
+  },
+  {
+   "question": "The mass of a single molecule of a gas is 7.31 × 10⁻²³ g. Which of the following could be the gas?",
+   "options": [
+    "CO₂",
+    "O₂",
+    "N₂",
+    "H₂O"
+   ],
+   "answer": 0,
+   "explain": "Molar mass = mass of one molecule × Avogadro’s number = 7.31 × 10⁻²³ g × 6.022 × 10²³ mol⁻¹ = 44.0 g/mol, which matches CO₂."
+  },
+  {
+   "question": "Liquid ethanol, C₂H₅OH (46.07 g/mol), has a density of 0.789 g/mL. Which is closest to the volume of 1.00 mol of ethanol?",
+   "options": [
+    "58.4 mL",
+    "36.3 mL",
+    "46.1 mL",
+    "0.0171 mL"
+   ],
+   "answer": 0,
+   "explain": "1.00 mol has a mass of 46.07 g. Volume = mass ÷ density = 46.07 g ÷ 0.789 g/mL = 58.4 mL."
+  },
+  {
+   "question": "A student has a 5.0 g sample of a pure molecular compound. In addition to Avogadro’s number, which of the following must the student know to find the number of molecules in the sample?",
+   "options": [
+    "The molar mass of the compound",
+    "The density of the compound",
+    "The volume of the sample",
+    "The melting point of the compound"
+   ],
+   "answer": 0,
+   "explain": "Molecules = (mass ÷ molar mass) × Avogadro’s number. The mass is given, so only the molar mass is missing.",
+   "long": true
+  },
+  {
+   "question": "How many moles of chloride ions are present in 0.40 mol of CaCl₂?",
+   "options": [
+    "0.80 mol",
+    "0.40 mol",
+    "0.20 mol",
+    "1.2 mol"
+   ],
+   "answer": 0,
+   "explain": "Each formula unit of CaCl₂ contains 2 Cl⁻ ions, so 0.40 mol × 2 = 0.80 mol Cl⁻."
+  },
+  {
+   "question": "A 10.0 g sample of a pure compound contains 2.00 × 10²² molecules. What is the molar mass of the compound?",
+   "options": [
+    "301 g/mol",
+    "33.2 g/mol",
+    "3.32 g/mol",
+    "0.0332 g/mol"
+   ],
+   "answer": 0,
+   "explain": "n = 2.00 × 10²² ÷ 6.022 × 10²³ = 0.0332 mol. M = 10.0 g ÷ 0.0332 mol = 301 g/mol."
+  },
+  {
+   "question": "Based on the table, which 4.0 g sample contains the greatest number of atoms?",
+   "options": [
+    "CH₄",
+    "He",
+    "Ar",
+    "All three contain the same number of atoms"
+   ],
+   "answer": 0,
+   "explain": "He: 4.0/4.00 = 1.0 mol atoms. CH₄: 4.0/16.04 = 0.25 mol molecules × 5 atoms = 1.25 mol atoms. Ar: 4.0/39.95 = 0.10 mol. CH₄ wins even though it has fewer molecules than He.",
+   "image": "/apchem-q/1.1-10.svg",
+   "imageAlt": "Table: 4.0 g each of He (4.00 g/mol), CH4 (16.04 g/mol) and Ar (39.95 g/mol)",
+   "fig": true
+  },
+  {
+   "question": "Which of the following best explains why chemists use mass measurements to determine the number of particles in a sample?",
+   "options": [
+    "Particles are far too small and numerous to count directly, but mass can be measured and related to particle number through molar mass.",
+    "The mass of a sample in grams is equal to the number of particles it contains.",
+    "All atoms have the same mass, so mass is proportional to the number of atoms for any substance.",
+    "Counting particles directly would change their mass."
+   ],
+   "answer": 0,
+   "explain": "This is the reason for the mole concept (CED 1.1.A.1). Different atoms have different masses, so molar mass is needed to convert."
+  }
+ ],
+ "1.2": [
+  {
+   "question": "The mass spectrum of a pure element is shown. Which element is it most likely to be?",
+   "options": [
+    "Mg",
+    "Na",
+    "Al",
+    "Cr"
+   ],
+   "answer": 0,
+   "explain": "Average mass = 0.79(24) + 0.10(25) + 0.11(26) = 18.96 + 2.50 + 2.86 = 24.3 amu, which matches magnesium (24.31).",
+   "image": "/apchem-q/1.2-1.svg",
+   "imageAlt": "Mass spectrum with peaks at 24 (79%), 25 (10%) and 26 (11%)",
+   "fig": true
+  },
+  {
+   "question": "Silicon has three stable isotopes: Si-28 (92.2%), Si-29 (4.7%), and Si-30 (3.1%). Which of the following best explains why the average atomic mass of silicon is 28.09 amu?",
+   "options": [
+    "Si-28 is far more abundant than the heavier isotopes, so the weighted average is close to 28.",
+    "Si-30 is the most abundant isotope, so the average is pulled toward 30.",
+    "The simple average of 28, 29, and 30 is 28.09.",
+    "Each isotope of silicon has a different number of protons."
+   ],
+   "answer": 0,
+   "explain": "The average atomic mass is weighted by abundance. With 92.2% at mass 28, the average lands just above 28. (The simple average of 28, 29, 30 would be 29.)",
+   "long": true
+  },
+  {
+   "question": "Element X has two isotopes, X-6 (6.015 amu) and X-7 (7.016 amu). The average atomic mass of X is 6.94 amu. What is the approximate percent abundance of X-7?",
+   "options": [
+    "92.4%",
+    "7.6%",
+    "50.0%",
+    "86.0%"
+   ],
+   "answer": 0,
+   "explain": "Let f = fraction of X-7: 6.015(1 − f) + 7.016f = 6.94 → 1.001f = 0.925 → f ≈ 0.924, or 92.4%. (This is lithium.)",
+   "long": true
+  },
+  {
+   "question": "The mass spectrum of bromine atoms shows two peaks of nearly equal height at 79 amu and 81 amu. Which is the best estimate of the average atomic mass of bromine?",
+   "options": [
+    "80 amu",
+    "79 amu",
+    "81 amu",
+    "160 amu"
+   ],
+   "answer": 0,
+   "explain": "Equal abundances average to the midpoint, about 80 amu (bromine is 79.90). 160 would be the mass of a Br₂ molecule, not an atom.",
+   "long": true
+  },
+  {
+   "question": "In the mass spectrum of neon, the peak at 20 amu is about ten times taller than the peak at 22 amu, and the peak at 21 amu is very small. Which value is closest to the average atomic mass of neon?",
+   "options": [
+    "20.2 amu",
+    "20.0 amu",
+    "21.0 amu",
+    "21.8 amu"
+   ],
+   "answer": 0,
+   "explain": "The average must be a little above 20 because some heavier isotopes are present, but very close to 20 since Ne-20 dominates. Neon is 20.18 amu.",
+   "long": true
+  },
+  {
+   "question": "Which of the following can be determined directly from the mass spectrum of a sample of a pure element?",
+   "options": [
+    "The masses and relative abundances of the element’s isotopes",
+    "The number of electrons in each isotope",
+    "The ground-state electron configuration of the element",
+    "The density of each isotope"
+   ],
+   "answer": 0,
+   "explain": "Each peak’s position gives an isotope’s mass and its height gives the relative abundance (CED 1.2.A.1)."
+  },
+  {
+   "question": "A sample of an element contains a radioactive heavier isotope that slowly decays into a different element, which escapes as a gas. Over time, how does the average atomic mass of the remaining sample of the original element change?",
+   "options": [
+    "It decreases, because the fraction of the heavier isotope decreases.",
+    "It increases, because the remaining atoms become heavier.",
+    "It stays the same, because all isotopes have the same number of protons.",
+    "It decreases, because each remaining atom loses protons."
+   ],
+   "answer": 0,
+   "explain": "The average is weighted by abundance. As the heavy isotope disappears, the lighter isotopes make up a larger fraction, so the weighted average drops.",
+   "long": true
+  },
+  {
+   "question": "The mass spectrum of a pure element is shown. Which is closest to the average atomic mass of the element?",
+   "options": [
+    "108.0 amu",
+    "107.0 amu",
+    "108.5 amu",
+    "109.0 amu"
+   ],
+   "answer": 0,
+   "explain": "0.52(107) + 0.48(109) = 55.64 + 52.32 = 107.96 ≈ 108.0 amu. It is just below the midpoint because the lighter isotope is slightly more common.",
+   "image": "/apchem-q/1.2-8.svg",
+   "imageAlt": "Mass spectrum with peaks at 107 (52%) and 109 (48%)",
+   "fig": true
+  },
+  {
+   "question": "A student claims that because the atomic mass of chlorine is 35.45 amu, every chlorine atom has a mass of 35.45 amu. Which observation best refutes this claim?",
+   "options": [
+    "The mass spectrum of chlorine shows peaks near 35 amu and 37 amu but no peak at 35.45 amu.",
+    "Chlorine atoms can have different numbers of protons.",
+    "Electrons add about 0.45 amu to each chlorine atom.",
+    "Chlorine exists as Cl₂ molecules, so each atom has half the listed mass."
+   ],
+   "answer": 0,
+   "explain": "No individual Cl atom has a mass of 35.45. That value is the abundance-weighted average of the isotopes at about 35 and 37.",
+   "long": true
+  },
+  {
+   "question": "The table describes the nuclei of four atoms. Which two atoms are isotopes of the same element?",
+   "options": [
+    "Atoms 1 and 2",
+    "Atoms 1 and 4",
+    "Atoms 2 and 3",
+    "Atoms 3 and 4"
+   ],
+   "answer": 0,
+   "explain": "Isotopes have the same number of protons but different numbers of neutrons. Atoms 1 and 2 both have 6 protons (carbon). Atoms 1 and 4 share a neutron count, not a proton count.",
+   "image": "/apchem-q/1.2-10.svg",
+   "imageAlt": "Table: atom 1 has 6 p and 6 n, atom 2 has 6 p and 8 n, atom 3 has 7 p and 7 n, atom 4 has 8 p and 6 n",
+   "fig": true
+  }
+ ],
+ "1.3": [
+  {
+   "question": "A compound containing only carbon and oxygen is 27.3% carbon by mass. What is its empirical formula?",
+   "options": [
+    "CO₂",
+    "CO",
+    "C₂O",
+    "C₂O₃"
+   ],
+   "answer": 0,
+   "explain": "Per 100 g: 27.3 g C ÷ 12.01 = 2.27 mol; 72.7 g O ÷ 16.00 = 4.54 mol. Ratio 1 : 2."
+  },
+  {
+   "question": "A 4.86 g sample of magnesium is heated in oxygen and forms 8.06 g of magnesium oxide. What is the empirical formula of the oxide?",
+   "options": [
+    "MgO",
+    "MgO₂",
+    "Mg₂O",
+    "Mg₂O₃"
+   ],
+   "answer": 0,
+   "explain": "Mass of O = 8.06 − 4.86 = 3.20 g = 0.200 mol. Mg: 4.86 ÷ 24.31 = 0.200 mol. Ratio 1 : 1."
+  },
+  {
+   "question": "A compound contains 0.60 mol of iron and 0.90 mol of oxygen. What is its empirical formula?",
+   "options": [
+    "Fe₂O₃",
+    "FeO",
+    "Fe₃O₂",
+    "FeO₂"
+   ],
+   "answer": 0,
+   "explain": "0.90 ÷ 0.60 = 1.5, so Fe : O = 1 : 1.5. Multiply by 2 to get whole numbers: Fe₂O₃."
+  },
+  {
+   "question": "A compound is 52.2% C, 13.0% H, and 34.8% O by mass. What is its empirical formula?",
+   "options": [
+    "C₂H₆O",
+    "CH₃O",
+    "C₂H₅O",
+    "CHO"
+   ],
+   "answer": 0,
+   "explain": "C: 52.2/12.01 = 4.35; H: 13.0/1.008 = 12.9; O: 34.8/16.00 = 2.18. Divide by 2.18: 2 : 5.9 : 1 → C₂H₆O."
+  },
+  {
+   "question": "Which pair of compounds has the same empirical formula?",
+   "options": [
+    "C₂H₂ and C₆H₆",
+    "CH₄ and C₂H₆",
+    "NO₂ and N₂O",
+    "CO and CO₂"
+   ],
+   "answer": 0,
+   "explain": "C₂H₂ and C₆H₆ both reduce to CH. The other pairs have different lowest whole-number ratios."
+  },
+  {
+   "question": "One sample of a pure compound of sulfur and oxygen contains 2.00 g of S and 2.00 g of O. A second sample of the same compound contains 3.00 g of S. What mass of O does the second sample contain?",
+   "options": [
+    "3.00 g",
+    "2.00 g",
+    "1.50 g",
+    "4.50 g"
+   ],
+   "answer": 0,
+   "explain": "By the law of definite proportions, the S : O mass ratio is fixed at 1 : 1 for this compound, so 3.00 g S pairs with 3.00 g O.",
+   "long": true
+  },
+  {
+   "question": "An oxide of chromium is 68.4% chromium by mass. What is its empirical formula?",
+   "options": [
+    "Cr₂O₃",
+    "CrO",
+    "CrO₂",
+    "CrO₃"
+   ],
+   "answer": 0,
+   "explain": "Cr: 68.4/52.00 = 1.32 mol; O: 31.6/16.00 = 1.98 mol. Ratio 1 : 1.5 → Cr₂O₃."
+  },
+  {
+   "question": "In a certain oxide of nitrogen, the mass ratio of nitrogen to oxygen is 7 : 16. What is the empirical formula of the oxide?",
+   "options": [
+    "NO₂",
+    "N₂O",
+    "NO",
+    "N₂O₅"
+   ],
+   "answer": 0,
+   "explain": "N: 7/14.01 = 0.50 mol; O: 16/16.00 = 1.0 mol. Ratio 1 : 2 → NO₂."
+  },
+  {
+   "question": "Complete combustion of a hydrocarbon produces 2 mol of CO₂ for every 3 mol of H₂O. What is the empirical formula of the hydrocarbon?",
+   "options": [
+    "CH₃",
+    "CH₂",
+    "C₂H₃",
+    "C₃H₂"
+   ],
+   "answer": 0,
+   "explain": "All C ends up in CO₂ (2 mol C) and all H in H₂O (3 × 2 = 6 mol H). C : H = 2 : 6 = 1 : 3.",
+   "long": true
+  },
+  {
+   "question": "A compound has the empirical formula CH₂O and a molar mass of 90 g/mol. What is its molecular formula?",
+   "options": [
+    "C₃H₆O₃",
+    "CH₂O",
+    "C₂H₄O₂",
+    "C₆H₁₂O₆"
+   ],
+   "answer": 0,
+   "explain": "CH₂O has a mass of 30 g/mol. 90 ÷ 30 = 3, so the molecular formula is (CH₂O)₃ = C₃H₆O₃."
+  },
+  {
+   "question": "Two pure compounds contain only copper and chlorine. Compound A is 47.3% Cu by mass and compound B is 64.2% Cu by mass. Which conclusion is best supported?",
+   "options": [
+    "They are different compounds: A is CuCl₂ and B is CuCl.",
+    "They are the same compound, and the difference is experimental error.",
+    "Compound A is a mixture of copper and chlorine.",
+    "Compound B has more chlorine atoms per copper atom than compound A."
+   ],
+   "answer": 0,
+   "explain": "A pure compound has a fixed composition, so different percents mean different compounds. CuCl₂ = 63.55/134.45 = 47.3% Cu; CuCl = 63.55/98.99 = 64.2% Cu.",
+   "long": true
+  },
+  {
+   "question": "A 2.50 g sample of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated until all water is removed. The anhydrous CuSO₄ (159.61 g/mol) left behind has a mass of 1.60 g. What is the value of x?",
+   "options": [
+    "5",
+    "4",
+    "9",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "CuSO₄: 1.60 ÷ 159.61 = 0.0100 mol. Water: 0.90 g ÷ 18.02 = 0.0499 mol. 0.0499 ÷ 0.0100 = 5.",
+   "long": true
+  },
+  {
+   "question": "Which of the following substances is best described by a formula unit rather than by discrete molecules?",
+   "options": [
+    "NaCl",
+    "CO₂",
+    "H₂O",
+    "CH₄"
+   ],
+   "answer": 0,
+   "explain": "NaCl is an ionic solid: a lattice of ions in a fixed 1 : 1 ratio, described by a formula unit (CED 1.3.A.1). The others are discrete molecules."
+  },
+  {
+   "question": "FRQ-style (a). A 2.00 g sample of a compound made of only carbon and hydrogen contains 1.60 g of carbon. How many moles of carbon are in the sample?",
+   "options": [
+    "0.133 mol",
+    "1.60 mol",
+    "0.0833 mol",
+    "19.2 mol"
+   ],
+   "answer": 0,
+   "explain": "1.60 g ÷ 12.01 g/mol.",
+   "long": true
+  },
+  {
+   "question": "FRQ-style (b). Same 2.00 g sample (1.60 g C, so 0.40 g H). What is the empirical formula?",
+   "options": [
+    "CH₃",
+    "CH₂",
+    "CH",
+    "C₂H₃"
+   ],
+   "answer": 0,
+   "explain": "H: 0.40 ÷ 1.008 = 0.40 mol. C : H = 0.133 : 0.40 = 1 : 3.",
+   "long": true
+  },
+  {
+   "question": "FRQ-style (c). Same compound (empirical formula CH₃). Its molar mass is 30 g/mol. What is the molecular formula?",
+   "options": [
+    "C₂H₆",
+    "CH₃",
+    "C₃H₉",
+    "C₂H₄"
+   ],
+   "answer": 0,
+   "explain": "CH₃ = 15 g/mol; 30 ÷ 15 = 2.",
+   "long": true
+  }
+ ],
+ "1.4": [
+  {
+   "question": "To find the percent of silver in an alloy, a 0.500 g sample is dissolved and all the Ag⁺ is precipitated as AgCl (143.32 g/mol). The dry AgCl has a mass of 0.574 g. What is the mass percent of silver in the alloy?",
+   "options": [
+    "86.4%",
+    "74.9%",
+    "57.4%",
+    "43.2%"
+   ],
+   "answer": 0,
+   "explain": "Mass of Ag = 0.574 g × (107.87 ÷ 143.32) = 0.432 g. Percent = 0.432 ÷ 0.500 × 100 = 86.4%.",
+   "long": true
+  },
+  {
+   "question": "In the silver analysis above, some of the AgCl precipitate passes through the filter paper and is lost. What is the effect on the calculated percent of silver?",
+   "options": [
+    "It is too low, because less AgCl mass is measured than was actually formed.",
+    "It is too high, because the lost AgCl makes the alloy appear purer.",
+    "It is unchanged, because the mass of the alloy sample is unchanged.",
+    "It is too low, because AgCl has a greater molar mass than Ag."
+   ],
+   "answer": 0,
+   "explain": "The calculated Ag mass comes from the measured AgCl mass. Losing precipitate lowers that mass, so the calculated percent is too low.",
+   "long": true
+  },
+  {
+   "question": "A 1.00 g mixture of NaCl and KCl contains 0.550 g of chlorine. What is the approximate mass percent of NaCl in the mixture? (NaCl is 60.7% Cl; KCl is 47.6% Cl.)",
+   "options": [
+    "57% NaCl",
+    "43% NaCl",
+    "55% NaCl",
+    "61% NaCl"
+   ],
+   "answer": 0,
+   "explain": "Let x = mass of NaCl: 0.607x + 0.476(1.00 − x) = 0.550 → 0.131x = 0.074 → x = 0.57 g, or 57%.",
+   "long": true
+  },
+  {
+   "question": "Pure CaCO₃ is 40.0% calcium by mass. A sample of chalk is 32.0% calcium by mass, and its only impurity contains no calcium. What is the mass percent of CaCO₃ in the chalk?",
+   "options": [
+    "80.0%",
+    "32.0%",
+    "68.0%",
+    "12.8%"
+   ],
+   "answer": 0,
+   "explain": "All the Ca comes from CaCO₃: 32.0% ÷ 40.0% = 0.800, so the chalk is 80.0% CaCO₃.",
+   "long": true
+  },
+  {
+   "question": "Which of the following is true of a mixture but NOT of a pure substance?",
+   "options": [
+    "Its composition by mass can vary from sample to sample.",
+    "It is made of atoms.",
+    "It has a fixed mass ratio of its elements.",
+    "It can exist as a solid."
+   ],
+   "answer": 0,
+   "explain": "A mixture has two or more types of particles in variable proportions (CED 1.4.A.1). A pure compound always has the same composition."
+  },
+  {
+   "question": "A student heats a hydrate to drive off its water, but stops heating before all of the water is removed. What is the effect on the calculated percent of water in the hydrate?",
+   "options": [
+    "It is too low, because less mass is lost than should be.",
+    "It is too high, because the leftover water adds mass.",
+    "It is unchanged, because the original sample mass is unchanged.",
+    "It is too low, because the anhydrous salt decomposes."
+   ],
+   "answer": 0,
+   "explain": "Percent water = mass lost ÷ original mass. If some water stays, the mass lost is too small, so the result is too low.",
+   "long": true
+  },
+  {
+   "question": "A student wants to test whether a white powder labeled KCl is pure. Which measurement would be most useful?",
+   "options": [
+    "The mass percent of chlorine in the powder",
+    "The color of the powder",
+    "The volume of the powder sample",
+    "The total mass of the powder"
+   ],
+   "answer": 0,
+   "explain": "Pure KCl always has the same composition (47.6% Cl). An elemental analysis that gives a different percent shows the sample is impure (CED 1.4.A.2)."
+  },
+  {
+   "question": "A 5.00 g sample of brass, an alloy of copper and zinc, is treated with acid that dissolves only the zinc. The solid copper left behind has a mass of 3.25 g. What is the mass percent of zinc in the brass?",
+   "options": [
+    "35.0%",
+    "65.0%",
+    "1.75%",
+    "53.8%"
+   ],
+   "answer": 0,
+   "explain": "Mass of Zn = 5.00 − 3.25 = 1.75 g. 1.75 ÷ 5.00 × 100 = 35.0%.",
+   "long": true
+  },
+  {
+   "question": "A sample labeled KBr is found to be 70% bromine by mass. Pure KBr is 67.1% bromine. Which impurity could account for this result?",
+   "options": [
+    "NaBr",
+    "KCl",
+    "KI",
+    "Sucrose"
+   ],
+   "answer": 0,
+   "explain": "To raise the Br percent, the impurity must have a higher percent Br than KBr. NaBr is 79.90/102.89 = 77.7% Br. KCl, KI and sucrose contain no Br, so they would lower it."
+  },
+  {
+   "question": "A student has a 1.0 g sample of each of NaCl, KCl, and LiCl. Which lists the samples in order of decreasing mass of chlorine?",
+   "options": [
+    "LiCl > NaCl > KCl",
+    "KCl > NaCl > LiCl",
+    "NaCl > LiCl > KCl",
+    "All are equal, since each has one Cl per formula unit"
+   ],
+   "answer": 0,
+   "explain": "Percent Cl: LiCl 35.45/42.39 = 83.6%, NaCl 60.7%, KCl 47.6%. The lighter the metal, the larger the share of the mass that is chlorine."
+  },
+  {
+   "question": "Samples from three bottles labeled NaCl are analyzed and contain 39.3%, 39.4%, and 31.0% sodium by mass. Pure NaCl is 39.3% sodium. Which conclusion is best supported?",
+   "options": [
+    "The third bottle contains a mixture, while the first two are consistent with pure NaCl.",
+    "All three bottles are pure NaCl, since each contains sodium.",
+    "The first two bottles contain a mixture, while the third is pure.",
+    "NaCl does not have a fixed composition."
+   ],
+   "answer": 0,
+   "explain": "Pure NaCl has a fixed composition (39.3% Na). A sample far from that value must contain another substance.",
+   "long": true
+  }
+ ],
+ "1.5": [
+  {
+   "question": "Which of the following is the ground-state electron configuration of a sulfur atom?",
+   "options": [
+    "1s²2s²2p⁶3s²3p⁴",
+    "1s²2s²2p⁶3s²3p⁶",
+    "1s²2s²2p⁶3s²3d⁴",
+    "1s²2s²2p⁴3s²3p⁶"
+   ],
+   "answer": 0,
+   "explain": "S has 16 electrons: fill 1s, 2s, 2p, 3s, then put the last 4 in 3p."
+  },
+  {
+   "question": "Which of the following species has the ground-state electron configuration 1s²2s²2p⁶3s²3p⁶?",
+   "options": [
+    "S²⁻",
+    "Na⁺",
+    "O²⁻",
+    "Al³⁺"
+   ],
+   "answer": 0,
+   "explain": "That configuration has 18 electrons. S²⁻ has 16 + 2 = 18. Na⁺, O²⁻ and Al³⁺ each have 10 electrons."
+  },
+  {
+   "question": "Which of the following is the ground-state electron configuration of the Fe³⁺ ion?",
+   "options": [
+    "[Ar] 3d⁵",
+    "[Ar] 4s² 3d³",
+    "[Ar] 4s¹ 3d⁴",
+    "[Ar] 3d⁶"
+   ],
+   "answer": 0,
+   "explain": "Fe is [Ar] 4s² 3d⁶. Transition metals lose 4s electrons first, then 3d: removing 2 from 4s and 1 from 3d gives [Ar] 3d⁵."
+  },
+  {
+   "question": "Which of the following atoms in the ground state has exactly three unpaired electrons?",
+   "options": [
+    "P",
+    "S",
+    "Al",
+    "Mg"
+   ],
+   "answer": 0,
+   "explain": "P is [Ne] 3s²3p³. The three 3p electrons occupy separate orbitals, so all three are unpaired. S has 2, Al has 1, Mg has 0."
+  },
+  {
+   "question": "Which of the following electron configurations represents an atom in an excited state?",
+   "options": [
+    "1s²2s²2p⁵3s¹",
+    "1s²2s²2p⁶",
+    "1s²2s¹",
+    "1s²2s²2p⁶3s²3p¹"
+   ],
+   "answer": 0,
+   "explain": "In 1s²2s²2p⁵3s¹ one electron has jumped to 3s even though 2p is not full. The others fill the lowest available subshells."
+  },
+  {
+   "question": "Assuming the same distance between them, which pair of ions has the strongest attraction?",
+   "options": [
+    "A 3+ ion and a 2− ion",
+    "A 1+ ion and a 1− ion",
+    "A 2+ ion and a 1− ion",
+    "A 1+ ion and a 2− ion"
+   ],
+   "answer": 0,
+   "explain": "By Coulomb’s law, F ∝ q₁q₂/r². At equal r, the force depends on the product of the charges: 3 × 2 = 6 is the largest."
+  },
+  {
+   "question": "Which of the following best explains why more energy is required to remove a 1s electron from a sodium atom than a 3s electron?",
+   "options": [
+    "The 1s electron is much closer to the nucleus and is shielded by fewer electrons, so it is attracted more strongly.",
+    "The 1s electron has a greater negative charge than the 3s electron.",
+    "The 3s electron is paired with another electron that repels it.",
+    "The 3s electron is in a lower energy level than the 1s electron."
+   ],
+   "answer": 0,
+   "explain": "Coulomb’s law: smaller distance and less shielding give a stronger attraction, so more energy is needed (CED 1.5.A.4)."
+  },
+  {
+   "question": "The first ionization energy of He is much greater than that of H. Which of the following best explains this?",
+   "options": [
+    "He has a nuclear charge of +2, and both of its electrons are in the 1s subshell at about the same distance from the nucleus.",
+    "He has two electrons that shield each other strongly.",
+    "The electron in H is in the second shell, farther from the nucleus.",
+    "He is a noble gas, so its electrons are not attracted to its nucleus."
+   ],
+   "answer": 0,
+   "explain": "Both atoms remove a 1s electron, but He’s nucleus has twice the charge. Electrons in the same shell shield each other very little, so the attraction is much stronger in He."
+  },
+  {
+   "question": "How many core electrons and how many valence electrons does a ground-state chlorine atom have?",
+   "options": [
+    "10 core and 7 valence",
+    "7 core and 10 valence",
+    "2 core and 15 valence",
+    "17 core and 0 valence"
+   ],
+   "answer": 0,
+   "explain": "Cl is [Ne] 3s²3p⁵. The 10 electrons of the neon core are core electrons; the 7 in the third shell are valence electrons."
+  },
+  {
+   "question": "A ground-state atom of element X has the electron configuration [Ne] 3s²3p³. Which of the following is correct about X?",
+   "options": [
+    "It is in group 15 and typically forms X³⁻ ions.",
+    "It is in group 13 and typically forms X³⁺ ions.",
+    "It is in group 5 and typically forms X⁵⁺ ions.",
+    "It is in group 15 and typically forms X³⁺ ions."
+   ],
+   "answer": 0,
+   "explain": "Five valence electrons (3s²3p³) puts X in group 15 (phosphorus). Gaining 3 electrons gives a noble-gas configuration, so X³⁻."
+  },
+  {
+   "question": "According to the Aufbau principle, which subshell fills immediately after the 4s subshell?",
+   "options": [
+    "3d",
+    "4p",
+    "4d",
+    "5s"
+   ],
+   "answer": 0,
+   "explain": "The order is … 3p, 4s, 3d, 4p … This is why the d block appears in period 4 between groups 2 and 13."
+  },
+  {
+   "question": "Which of the following best explains why the valence electrons in Mg experience a greater effective nuclear charge than the valence electron in Na?",
+   "options": [
+    "Mg has one more proton, and its added electron goes into the same shell, which adds little shielding.",
+    "Mg has more core electrons than Na.",
+    "Mg’s valence electrons are in a higher shell than Na’s.",
+    "Mg’s valence electrons are paired, which pulls them closer to the nucleus."
+   ],
+   "answer": 0,
+   "explain": "Both have a [Ne] core (10 core electrons). Mg has 12 protons vs 11, so its valence electrons feel about +2 instead of +1.",
+   "long": true
+  },
+  {
+   "question": "Which of the following is the ground-state electron configuration of the Zn²⁺ ion?",
+   "options": [
+    "[Ar] 3d¹⁰",
+    "[Ar] 4s² 3d⁸",
+    "[Ar] 4s² 3d¹⁰",
+    "[Kr]"
+   ],
+   "answer": 0,
+   "explain": "Zn is [Ar] 4s² 3d¹⁰. It loses its two 4s electrons first, leaving [Ar] 3d¹⁰."
+  },
+  {
+   "question": "FRQ-style. K⁺ and Ar have the same electron configuration. Which has the larger radius, and why, in terms of Coulomb’s law?",
+   "options": [
+    "Ar, because it has 18 protons attracting 18 electrons, while K⁺ has 19 protons pulling on the same 18 electrons.",
+    "K⁺, because it has more protons and therefore more particles.",
+    "Ar, because it has more electrons than K⁺.",
+    "They are the same size because they have the same electron configuration."
+   ],
+   "answer": 0,
+   "explain": "Isoelectronic species: the one with the greater nuclear charge pulls the same electrons closer, so K⁺ is smaller and Ar is larger.",
+   "long": true
+  },
+  {
+   "question": "How many valence electrons does a ground-state selenium atom have?",
+   "options": [
+    "6",
+    "4",
+    "16",
+    "34"
+   ],
+   "answer": 0,
+   "explain": "Se is [Ar] 4s² 3d¹⁰ 4p⁴. Its valence electrons are the outermost shell (n = 4): 2 + 4 = 6. The filled 3d electrons are not valence electrons."
+  }
+ ],
+ "1.6": [
+  {
+   "question": "The photoelectron spectrum of an element is shown. Which element is it?",
+   "options": [
+    "Si",
+    "Mg",
+    "S",
+    "C"
+   ],
+   "answer": 0,
+   "explain": "Reading peaks left to right (high to low binding energy): 1s², 2s², 2p⁶, 3s², 3p². That is 14 electrons: silicon.",
+   "image": "/apchem-q/1.6-1.svg",
+   "imageAlt": "PES with five peaks, left to right: 184 (height 2), 14.9 (2), 10.3 (6), 1.46 (2), 0.79 (2) MJ/mol",
+   "fig": true
+  },
+  {
+   "question": "In the photoelectron spectrum shown, which peak corresponds to the electrons that are, on average, farthest from the nucleus?",
+   "options": [
+    "The peak at 0.79 MJ/mol",
+    "The peak at 184 MJ/mol",
+    "The peak at 10.3 MJ/mol",
+    "The tallest peak"
+   ],
+   "answer": 0,
+   "explain": "The lowest binding energy means the weakest attraction, which comes from the greatest distance (the 3p electrons).",
+   "image": "/apchem-q/1.6-2.svg",
+   "imageAlt": "PES with five peaks, left to right: 184 (height 2), 14.9 (2), 10.3 (6), 1.46 (2), 0.79 (2) MJ/mol",
+   "fig": true
+  },
+  {
+   "question": "In photoelectron spectra, the 1s peak of fluorine appears at a higher binding energy than the 1s peak of oxygen. Which of the following best explains this?",
+   "options": [
+    "F has a greater nuclear charge, so its 1s electrons are attracted more strongly to the nucleus.",
+    "F has more electrons in its 1s subshell than O.",
+    "The 1s electrons of F are farther from the nucleus than those of O.",
+    "The 1s electrons of F are shielded by more electrons than those of O."
+   ],
+   "answer": 0,
+   "explain": "Both are 1s electrons, but F has 9 protons vs 8 for O. The greater charge pulls harder, so more energy is needed to remove them.",
+   "long": true
+  },
+  {
+   "question": "What are the relative heights of the peaks in the photoelectron spectrum of sodium, from highest to lowest binding energy?",
+   "options": [
+    "2 : 2 : 6 : 1",
+    "2 : 8 : 1",
+    "1 : 1 : 3 : 1",
+    "2 : 2 : 6 : 2"
+   ],
+   "answer": 0,
+   "explain": "Na is 1s²2s²2p⁶3s¹. Each subshell gives one peak whose height is proportional to the number of electrons in it."
+  },
+  {
+   "question": "In a photoelectron spectrum, what does the height of a peak indicate?",
+   "options": [
+    "The relative number of electrons in that subshell",
+    "The energy needed to remove an electron from that subshell",
+    "The distance of the subshell from the nucleus",
+    "The number of protons in the atom"
+   ],
+   "answer": 0,
+   "explain": "Peak position gives the binding energy; peak height is proportional to the number of electrons in the subshell (CED 1.6.A.1)."
+  },
+  {
+   "question": "The photoelectron spectrum of a first-row transition metal has seven peaks with relative heights 2, 2, 6, 2, 6, 3, 2 (from highest to lowest binding energy). Which element is it?",
+   "options": [
+    "V",
+    "Sc",
+    "Ti",
+    "Cr"
+   ],
+   "answer": 0,
+   "explain": "The peaks are 1s², 2s², 2p⁶, 3s², 3p⁶, 3d³, 4s². In PES the 3d peak appears at higher binding energy than 4s. Total = 23 electrons: vanadium.",
+   "long": true
+  },
+  {
+   "question": "How does the 2p peak in the photoelectron spectrum of argon compare with the 2p peak in the spectrum of neon?",
+   "options": [
+    "Argon’s 2p peak is at a higher binding energy, because argon has more protons attracting its 2p electrons.",
+    "Argon’s 2p peak is at a lower binding energy, because argon has more electrons shielding the 2p electrons.",
+    "The peaks are at the same binding energy, because both are 2p electrons.",
+    "Argon’s 2p peak is shorter, because argon has fewer 2p electrons."
+   ],
+   "answer": 0,
+   "explain": "Ar (18 protons) and Ne (10 protons) both have 2p⁶. The 2p electrons are core electrons in Ar and are not shielded by the n = 3 electrons, so the larger nuclear charge holds them much more tightly.",
+   "long": true
+  },
+  {
+   "question": "The photoelectron spectrum of an element has four peaks. The peak with the lowest binding energy is for an s subshell and has half the height of each of the other s peaks. Which element is it?",
+   "options": [
+    "Na",
+    "Li",
+    "K",
+    "Mg"
+   ],
+   "answer": 0,
+   "explain": "Four peaks: 1s, 2s, 2p, 3s. A half-height 3s peak means 3s¹. That is 1s²2s²2p⁶3s¹, sodium. Li has 2 peaks; K has 6; Mg’s 3s peak would be full height.",
+   "long": true
+  },
+  {
+   "question": "Which ground-state electron configuration matches the photoelectron spectrum shown?",
+   "options": [
+    "1s²2s²2p⁵",
+    "1s²2s²2p⁶",
+    "1s²2s⁵",
+    "1s²2s²2p³"
+   ],
+   "answer": 0,
+   "explain": "Three peaks with heights 2, 2 and 5: 1s², 2s², 2p⁵. This is fluorine.",
+   "image": "/apchem-q/1.6-9.svg",
+   "imageAlt": "PES with three peaks, left to right: 67.2 (height 2), 3.88 (2), 1.68 (5) MJ/mol",
+   "fig": true
+  },
+  {
+   "question": "In a PES experiment, a photon with an energy of 2.00 MJ/mol ejects an electron that has a kinetic energy of 1.28 MJ/mol. What is the binding energy of that electron?",
+   "options": [
+    "0.72 MJ/mol",
+    "3.28 MJ/mol",
+    "1.28 MJ/mol",
+    "2.00 MJ/mol"
+   ],
+   "answer": 0,
+   "explain": "Photon energy = binding energy + kinetic energy, so binding energy = 2.00 − 1.28 = 0.72 MJ/mol.",
+   "long": true
+  }
+ ],
+ "1.7": [
+  {
+   "question": "Which of the following elements has the greatest first ionization energy?",
+   "options": [
+    "N",
+    "O",
+    "C",
+    "B"
+   ],
+   "answer": 0,
+   "explain": "IE generally increases across period 2, but O is lower than N: O’s fourth 2p electron is paired, and repulsion between paired electrons makes it easier to remove."
+  },
+  {
+   "question": "The first ionization energy of Al is lower than that of Mg. Which of the following best explains this?",
+   "options": [
+    "Al’s highest-energy electron is in a 3p subshell, which is higher in energy than Mg’s 3s subshell, so it is easier to remove.",
+    "Al has fewer protons than Mg.",
+    "Al’s 3p electrons are paired and repel each other.",
+    "Mg has more shielding than Al."
+   ],
+   "answer": 0,
+   "explain": "Al removes a 3p electron, which is higher in energy (and a little more shielded) than a 3s electron, even though Al has more protons."
+  },
+  {
+   "question": "The table shows the first four ionization energies of element X. Which element is X most likely to be?",
+   "options": [
+    "Be",
+    "Li",
+    "B",
+    "C"
+   ],
+   "answer": 0,
+   "explain": "The huge jump comes between the 2nd and 3rd ionization energies, so X has 2 valence electrons. Among the choices, that is beryllium (group 2).",
+   "image": "/apchem-q/1.7-3.svg",
+   "imageAlt": "Table: ionization energies 900, 1757, 14849, 21007 kJ/mol",
+   "fig": true
+  },
+  {
+   "question": "Which list arranges the atoms in order of increasing atomic radius?",
+   "options": [
+    "Cl < S < Mg < Na",
+    "Na < Mg < S < Cl",
+    "S < Cl < Na < Mg",
+    "Mg < Na < Cl < S"
+   ],
+   "answer": 0,
+   "explain": "All are in period 3. Radius decreases left to right as effective nuclear charge increases, so Cl is smallest and Na is largest."
+  },
+  {
+   "question": "Which of the following atoms has the largest atomic radius?",
+   "options": [
+    "Rb",
+    "K",
+    "Br",
+    "Kr"
+   ],
+   "answer": 0,
+   "explain": "Rb is in period 5, so its valence electron is in the n = 5 shell, the farthest from the nucleus of these choices."
+  },
+  {
+   "question": "Which of the following best explains why the atomic radius of K is greater than that of Ca?",
+   "options": [
+    "K has one fewer proton, so its valence electron in the same shell experiences a weaker attraction to the nucleus.",
+    "K has more electron shells than Ca.",
+    "K’s valence electron is shielded by more core electrons than Ca’s.",
+    "K has more valence electrons than Ca."
+   ],
+   "answer": 0,
+   "explain": "K and Ca have the same core ([Ar]) and valence shell (n = 4). Ca’s extra proton gives a larger effective nuclear charge, pulling its electrons closer."
+  },
+  {
+   "question": "Which of the following best explains why the electronegativity of S is less than that of Cl?",
+   "options": [
+    "S has fewer protons, so the bonding electrons in its valence shell experience a smaller effective nuclear charge.",
+    "S has more electron shells than Cl.",
+    "S has a larger nuclear charge than Cl.",
+    "S’s valence electrons are less shielded than Cl’s."
+   ],
+   "answer": 0,
+   "explain": "S and Cl have valence electrons in the same shell with the same core. Cl’s extra proton gives a stronger pull on shared electrons."
+  },
+  {
+   "question": "Which of the following species has the smallest radius?",
+   "options": [
+    "Al³⁺",
+    "Mg²⁺",
+    "Na⁺",
+    "F⁻"
+   ],
+   "answer": 0,
+   "explain": "All four have 10 electrons. Al³⁺ has the most protons (13), so it pulls those 10 electrons in the closest."
+  },
+  {
+   "question": "Which of the following atoms releases the most energy when it gains an electron (has the greatest magnitude of electron affinity)?",
+   "options": [
+    "Cl",
+    "Na",
+    "Ar",
+    "Mg"
+   ],
+   "answer": 0,
+   "explain": "Cl has a high effective nuclear charge and one open spot in its 3p subshell, so the added electron is strongly attracted. Ar and Mg would have to put the electron in a higher-energy subshell."
+  },
+  {
+   "question": "The table gives atomic radii for some group 1 elements. Which is the best estimate for the atomic radius of Rb?",
+   "options": [
+    "248 pm",
+    "200 pm",
+    "290 pm",
+    "180 pm"
+   ],
+   "answer": 0,
+   "explain": "Radius increases down a group, so Rb must fall between K (227 pm) and Cs (265 pm). 248 pm is the only choice in that range (CED 1.7.A.3).",
+   "image": "/apchem-q/1.7-10.svg",
+   "imageAlt": "Table: atomic radius Na 186, K 227, Rb unknown, Cs 265 pm",
+   "fig": true
+  },
+  {
+   "question": "Tennessine, Ts (element 117), is in group 17 below astatine. Based on periodic trends, which is most likely true of Ts?",
+   "options": [
+    "Its first ionization energy is lower than that of iodine.",
+    "Its atomic radius is smaller than that of fluorine.",
+    "It typically forms ions with a 1+ charge.",
+    "Its electronegativity is greater than that of chlorine."
+   ],
+   "answer": 0,
+   "explain": "Going down group 17, valence electrons are in higher shells, farther away and more shielded, so ionization energy decreases. Ts would be larger and less electronegative than lighter halogens."
+  },
+  {
+   "question": "The second ionization energy of sodium is about nine times its first. Which of the following best explains this?",
+   "options": [
+    "The second electron is removed from the 2p subshell, which is much closer to the nucleus and less shielded.",
+    "The second electron is also removed from the 3s subshell.",
+    "The Na⁺ ion has more protons than the Na atom.",
+    "The second electron is in a higher energy level than the first."
+   ],
+   "answer": 0,
+   "explain": "After the 3s electron leaves, the next electron comes from the n = 2 core, which is much closer and feels a much larger effective nuclear charge."
+  },
+  {
+   "question": "Which of the following best explains why the radius of Na⁺ is smaller than the radius of a Na atom?",
+   "options": [
+    "Na⁺ has lost its only n = 3 electron, so its outermost electrons are in the n = 2 shell, closer to the nucleus.",
+    "Na⁺ has more protons than Na.",
+    "Na⁺ has more electron–electron repulsion than Na.",
+    "Na⁺ gained a proton when it lost an electron."
+   ],
+   "answer": 0,
+   "explain": "Removing the 3s electron removes the entire third shell. The ion is now the size of the n = 2 shell, held by the same 11 protons."
+  },
+  {
+   "question": "Which correctly identifies the element with the higher first ionization energy, P or S, and gives the best explanation?",
+   "options": [
+    "P; the electron removed from S comes from a 3p orbital that holds two electrons, and the repulsion makes it easier to remove.",
+    "S; S has more protons, so it always holds its electrons more tightly.",
+    "P; P has a smaller atomic radius than S.",
+    "S; S has a half-filled 3p subshell, which is especially stable."
+   ],
+   "answer": 0,
+   "explain": "P is 3p³ (one electron per orbital). S is 3p⁴, so one orbital has a pair. Electron–electron repulsion in that pair lowers S’s first ionization energy below P’s.",
+   "long": true
+  },
+  {
+   "question": "Based on the data in the table, which best explains why the first ionization energy of B is lower than that of Be, even though B has a smaller radius?",
+   "options": [
+    "B’s electron is removed from a 2p subshell, which is higher in energy than the 2s subshell of Be.",
+    "B has fewer protons than Be.",
+    "B’s outermost electron is paired with another electron.",
+    "Be has more core electrons than B."
+   ],
+   "answer": 0,
+   "explain": "Be removes a 2s electron; B removes a 2p electron. The 2p electron is higher in energy and slightly better shielded, so it takes less energy to remove.",
+   "long": true,
+   "image": "/apchem-q/1.7-15.svg",
+   "imageAlt": "Table: Li 520 kJ/mol 152 pm; Be 900, 112; B 801, 85; C 1086, 77",
+   "fig": true
+  },
+  {
+   "question": "Which of the following best explains why the first ionization energy of Ca is less than that of Mg?",
+   "options": [
+    "Ca’s valence electrons are in a higher shell, farther from the nucleus and more shielded.",
+    "Ca has fewer protons than Mg.",
+    "Ca has a smaller atomic radius than Mg.",
+    "Mg has more valence electrons than Ca."
+   ],
+   "answer": 0,
+   "explain": "Both have 2 valence electrons, but Ca’s are in n = 4 vs n = 3 for Mg. Greater distance and more core shielding mean weaker attraction."
+  },
+  {
+   "question": "Which list is in order of increasing electronegativity?",
+   "options": [
+    "Na < Mg < P < Cl",
+    "Cl < P < Mg < Na",
+    "Mg < Na < Cl < P",
+    "Na < P < Mg < Cl"
+   ],
+   "answer": 0,
+   "explain": "Across period 3, effective nuclear charge increases, so electronegativity increases from Na to Cl."
+  },
+  {
+   "question": "The first ionization energies of Na and Rb are 496 kJ/mol and 403 kJ/mol. Which element most likely has a first ionization energy of about 420 kJ/mol?",
+   "options": [
+    "K",
+    "Mg",
+    "Ca",
+    "Cl"
+   ],
+   "answer": 0,
+   "explain": "Ionization energy decreases down group 1, so K, between Na and Rb, should fall between 403 and 496 kJ/mol (actual: 419). Mg, Ca and Cl are all higher.",
+   "long": true
+  },
+  {
+   "question": "FRQ-style. The first three ionization energies of Mg are 738, 1,451, and 7,733 kJ/mol. Which statement best explains the large increase from the 2nd to the 3rd value?",
+   "options": [
+    "The 3rd electron is removed from the 2p subshell, a core shell that is much closer to the nucleus and experiences a much larger effective nuclear charge.",
+    "The 3rd electron is removed from the 3s subshell, which is paired.",
+    "Mg²⁺ has more protons than Mg⁺.",
+    "Removing electrons increases the shielding of the remaining electrons."
+   ],
+   "answer": 0,
+   "explain": "Mg has 2 valence electrons (3s²). After they are gone, the next electron comes from the n = 2 core, so the energy needed jumps sharply.",
+   "long": true
+  },
+  {
+   "question": "Atom X has the configuration [Ne] 3s²3p⁵ and atom Y has the configuration [Ne] 3s¹. Which statement is correct?",
+   "options": [
+    "Y has the larger radius and the lower first ionization energy.",
+    "X has the larger radius and the lower first ionization energy.",
+    "Y has the larger radius but the higher first ionization energy.",
+    "X and Y have the same radius because their valence electrons are in the same shell."
+   ],
+   "answer": 0,
+   "explain": "Y is Na and X is Cl, in the same period. Na has a much smaller effective nuclear charge, so its valence electron is farther out and easier to remove."
+  }
+ ],
+ "1.8": [
+  {
+   "question": "Atoms of Mg combine with atoms of O in a 1 : 1 ratio. Atoms of which element also combine with O in a 1 : 1 ratio?",
+   "options": [
+    "Ca",
+    "Na",
+    "Al",
+    "Cl"
+   ],
+   "answer": 0,
+   "explain": "Elements in the same group form analogous compounds. Ca is in group 2 like Mg, so it forms CaO (CED 1.8.A.2)."
+  },
+  {
+   "question": "A period 4 metal X forms a chloride with the formula XCl₂. Which element is X most likely to be?",
+   "options": [
+    "Ca",
+    "K",
+    "Ga",
+    "Se"
+   ],
+   "answer": 0,
+   "explain": "XCl₂ means X²⁺. A group 2 metal in period 4 is calcium. K forms KCl, Ga forms GaCl₃, and Se is a nonmetal."
+  },
+  {
+   "question": "What charge does gallium typically have in ionic compounds, and why?",
+   "options": [
+    "3+, because it loses its three valence electrons (4s² 4p¹) to reach a stable configuration.",
+    "1+, because it loses only its single 4p electron.",
+    "3−, because it gains three electrons to fill its 4p subshell.",
+    "2+, because it loses only its two 4s electrons."
+   ],
+   "answer": 0,
+   "explain": "Ga is in group 13 with 3 valence electrons. Losing all three leaves a filled [Ar] 3d¹⁰ configuration."
+  },
+  {
+   "question": "What is the formula of the ionic compound formed between strontium and nitrogen?",
+   "options": [
+    "Sr₃N₂",
+    "SrN",
+    "Sr₂N₃",
+    "SrN₂"
+   ],
+   "answer": 0,
+   "explain": "Sr forms Sr²⁺ and N forms N³⁻. Charges cancel with 3 Sr²⁺ (+6) and 2 N³⁻ (−6)."
+  },
+  {
+   "question": "Sodium sulfide has the formula Na₂S. Based on periodic properties, which of the following compounds is most likely to exist?",
+   "options": [
+    "K₂Se",
+    "KSe₂",
+    "K₂Cl",
+    "KS"
+   ],
+   "answer": 0,
+   "explain": "K is in the same group as Na (1+ ion) and Se is in the same group as S (2− ion), so they combine in a 2 : 1 ratio, just like Na₂S."
+  },
+  {
+   "question": "Which of the following elements forms monatomic ions with a 2− charge in ionic compounds?",
+   "options": [
+    "Se",
+    "Br",
+    "P",
+    "Mg"
+   ],
+   "answer": 0,
+   "explain": "Se is in group 16 with 6 valence electrons, so it gains 2 to reach a noble-gas configuration. Br forms 1−, P forms 3−, and Mg forms 2+."
+  },
+  {
+   "question": "Element Q has first, second, and third ionization energies of 520, 7,300, and 11,800 kJ/mol. What is the most likely formula of the oxide of Q?",
+   "options": [
+    "Q₂O",
+    "QO",
+    "QO₂",
+    "Q₂O₃"
+   ],
+   "answer": 0,
+   "explain": "The jump after the 1st ionization energy means Q has 1 valence electron and forms Q⁺. Two Q⁺ balance one O²⁻: Q₂O.",
+   "long": true
+  },
+  {
+   "question": "Which of the following best explains why group 1 metals react vigorously with many substances while noble gases are nearly unreactive?",
+   "options": [
+    "Group 1 metals have one loosely held valence electron with a low ionization energy, while noble gases have filled valence shells with very high ionization energies.",
+    "Group 1 metals have more protons than noble gases in the same period.",
+    "Noble gases have no valence electrons at all.",
+    "Group 1 metals have filled valence shells, so they react to become unstable."
+   ],
+   "answer": 0,
+   "explain": "Reactivity follows how easily valence electrons are lost or gained (CED 1.8.A.1). Noble gases hold their full valence shells very tightly."
+  },
+  {
+   "question": "Aluminum combines with element X to form a compound with the formula AlX₃. Which of the following could be element X?",
+   "options": [
+    "Br",
+    "O",
+    "N",
+    "S"
+   ],
+   "answer": 0,
+   "explain": "Al³⁺ needs three 1− ions to balance its charge, so X must form X⁻ (group 17). O and S form 2− ions (Al₂O₃, Al₂S₃) and N forms 3− (AlN)."
+  },
+  {
+   "question": "Which pair of elements is most likely to form an ionic compound?",
+   "options": [
+    "Ca and Cl",
+    "C and O",
+    "N and H",
+    "Cl and O"
+   ],
+   "answer": 0,
+   "explain": "Ca (a metal with low ionization energy) easily loses electrons to Cl (a nonmetal with high electron affinity). The other pairs are nonmetals that share electrons."
+  }
+ ]
+}
